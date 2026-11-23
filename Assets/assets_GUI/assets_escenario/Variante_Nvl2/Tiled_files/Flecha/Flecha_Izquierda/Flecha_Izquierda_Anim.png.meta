@@ -1,0 +1,496 @@
+fileFormatVersion: 2
+guid: a13e1673f9a23f043994a72c3171a832
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 812223795045508950
+    second: Flecha_Izquierda_Anim_0
+  - first:
+      213: 592435423593983783
+    second: Flecha_Izquierda_Anim_1
+  - first:
+      213: -5917729673544030738
+    second: Flecha_Izquierda_Anim_2
+  - first:
+      213: -2307731406090080102
+    second: Flecha_Izquierda_Anim_3
+  - first:
+      213: 7093592366769777490
+    second: Flecha_Izquierda_Anim_4
+  - first:
+      213: 8011954249441171608
+    second: Flecha_Izquierda_Anim_5
+  - first:
+      213: -4780038132801299387
+    second: Flecha_Izquierda_Anim_6
+  - first:
+      213: 7290678323181338970
+    second: Flecha_Izquierda_Anim_7
+  - first:
+      213: -4390900101069193118
+    second: Flecha_Izquierda_Anim_8
+  - first:
+      213: -4283810843630862786
+    second: Flecha_Izquierda_Anim_9
+  - first:
+      213: -6667702064810128051
+    second: Flecha_Izquierda_Anim_10
+  - first:
+      213: 559018761572019717
+    second: Flecha_Izquierda_Anim_11
+  - first:
+      213: -1261182429669346037
+    second: Flecha_Izquierda_Anim_12
+  - first:
+      213: -3690566743592252110
+    second: Flecha_Izquierda_Anim_13
+  - first:
+      213: -3346789422138195991
+    second: Flecha_Izquierda_Anim_14
+  - first:
+      213: -6360825091237076104
+    second: Flecha_Izquierda_Anim_15
+  - first:
+      213: 1698756358768681080
+    second: Flecha_Izquierda_Anim_16
+  - first:
+      213: 3535439316401851728
+    second: Flecha_Izquierda_Anim_17
+  - first:
+      213: 6383403529335188402
+    second: Flecha_Izquierda_Anim_18
+  - first:
+      213: -3956367050412669310
+    second: Flecha_Izquierda_Anim_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Flecha_Izquierda_Anim_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 159
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657aecdfc39954b00800000000000000
+      internalID: 812223795045508950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flecha_Izquierda_Anim_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 159
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f6daff0e0c83800800000000000000
+      internalID: 592435423593983783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flecha_Izquierda_Anim_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 159
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5ae93273000eda0800000000000000
+      internalID: -5917729673544030738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flecha_Izquierda_Anim_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 159
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90fcf6538a49ffd0800000000000000
+      internalID: -2307731406090080102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flecha_Izquierda_Anim_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 159
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b2cb29ca0817260800000000000000
+      internalID: 7093592366769777490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flecha_Izquierda_Anim_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 159
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8985f92d0fd203f60800000000000000
+      internalID: 8011954249441171608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flecha_Izquierda_Anim_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 159
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c9e89d4a4e9adb0800000000000000
+      internalID: -4780038132801299387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flecha_Izquierda_Anim_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 159
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a514dd8ae41bd2560800000000000000
+      internalID: 7290678323181338970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flecha_Izquierda_Anim_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 159
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2604b8f3f936013c0800000000000000
+      internalID: -4390900101069193118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flecha_Izquierda_Anim_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 159
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e7a6cfbb8dc84c0800000000000000
+      internalID: -4283810843630862786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flecha_Izquierda_Anim_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 159
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d8ade8c409773a0800000000000000
+      internalID: -6667702064810128051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flecha_Izquierda_Anim_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 159
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e67421a9802c700800000000000000
+      internalID: 559018761572019717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6bfbda183642f3d42a02769a8c77557d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":12.0},"gridSpriteSize":{"x":159.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Flecha_Izquierda_Anim_0: 812223795045508950
+      Flecha_Izquierda_Anim_1: 592435423593983783
+      Flecha_Izquierda_Anim_10: -6667702064810128051
+      Flecha_Izquierda_Anim_11: 559018761572019717
+      Flecha_Izquierda_Anim_2: -5917729673544030738
+      Flecha_Izquierda_Anim_3: -2307731406090080102
+      Flecha_Izquierda_Anim_4: 7093592366769777490
+      Flecha_Izquierda_Anim_5: 8011954249441171608
+      Flecha_Izquierda_Anim_6: -4780038132801299387
+      Flecha_Izquierda_Anim_7: 7290678323181338970
+      Flecha_Izquierda_Anim_8: -4390900101069193118
+      Flecha_Izquierda_Anim_9: -4283810843630862786
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

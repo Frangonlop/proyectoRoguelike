@@ -1,0 +1,120 @@
+using System.Collections;
+using UnityEngine;
+
+public class EnemyHealth : MonoBehaviour
+{
+    [Header("Estadísticas")]
+    [SerializeField] private int vidaMaxima = 60;
+    private int vidaActual;
+
+    [Header("Feedback Visual y Físico")]
+    [SerializeField] private float fuerzaEmpuje = 6f;
+    [SerializeField] private float duracionParpadeo = 0.12f;
+    [SerializeField] private float tiempoDesaparecer = 1.2f;
+
+    private SpriteRenderer spriteRenderer;
+    private Rigidbody2D rb;
+    private EnemyAI enemyAI;
+    private Animator animator;
+    private Color colorOriginal;
+    private bool estaMuerto = false;
+
+    private void Awake()
+    {
+        vidaActual = vidaMaxima;
+        spriteRenderer = GetComponent<SpriteRenderer>();
+        rb = GetComponent<Rigidbody2D>();
+        enemyAI = GetComponent<EnemyAI>();
+        animator = GetComponent<Animator>();
+
+        if (spriteRenderer != null)
+            colorOriginal = spriteRenderer.color;
+    }
+
+    public void RecibirDano(int cantidad, Vector2 posicionAtacante)
+    {
+        if (estaMuerto) return;
+
+        vidaActual -= cantidad;
+
+        if (spriteRenderer != null)
+        {
+            StopCoroutine(nameof(EfectoParpadeo));
+            StartCoroutine(nameof(EfectoParpadeo));
+        }
+
+        // Si la vida llega a 0, ejecuta directamente la muerte (prioridad sobre Hurt)
+        if (vidaActual <= 0)
+        {
+            Morir();
+            return;
+        }
+
+        // Si sigue vivo, reproducimos la animación de dolor/impacto
+        if (animator != null)
+        {
+            Vector2 diferencia = posicionAtacante - (Vector2)transform.position;
+            if (diferencia.sqrMagnitude > 0.001f)
+            {
+                Vector2 dir = diferencia.normalized;
+                animator.SetFloat("Horizontal", dir.x);
+                animator.SetFloat("Vertical", dir.y);
+            }
+
+            animator.ResetTrigger("RecibirGolpe");
+            animator.SetTrigger("RecibirGolpe");
+        }
+
+        // Aplicamos el empuje hacia atrás
+        if (rb != null)
+        {
+            Vector2 direccionEmpuje = ((Vector2)transform.position - posicionAtacante).normalized;
+            StopCoroutine(nameof(AplicarEmpuje));
+            StartCoroutine(nameof(AplicarEmpuje), direccionEmpuje);
+        }
+    }
+
+    private IEnumerator EfectoParpadeo()
+    {
+        spriteRenderer.color = Color.red;
+        yield return new WaitForSeconds(duracionParpadeo);
+        spriteRenderer.color = colorOriginal;
+    }
+
+    private IEnumerator AplicarEmpuje(Vector2 direccion)
+    {
+        if (enemyAI != null) enemyAI.estaAturdido = true;
+
+        rb.linearVelocity = direccion * fuerzaEmpuje;
+        yield return new WaitForSeconds(0.15f);
+        rb.linearVelocity = Vector2.zero;
+
+        if (enemyAI != null) enemyAI.estaAturdido = false;
+    }
+
+    private void Morir()
+    {
+        estaMuerto = true;
+
+        if (enemyAI != null) enemyAI.enabled = false;
+        if (rb != null)
+        {
+            rb.linearVelocity = Vector2.zero;
+            rb.simulated = false;
+        }
+
+        foreach (Collider2D col in GetComponentsInChildren<Collider2D>())
+        {
+            col.enabled = false;
+        }
+
+        if (animator != null)
+        {
+            // Limpiamos el trigger de dolor por si acaso y lanzamos el de muerte
+            animator.ResetTrigger("RecibirGolpe");
+            animator.SetTrigger("Morir");
+        }
+
+        Destroy(gameObject, tiempoDesaparecer);
+    }
+}
