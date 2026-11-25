@@ -1,0 +1,693 @@
+fileFormatVersion: 2
+guid: f634d358663fdf441a07de6fde50598d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3142809612355607263
+    second: Pinchos_Retractiles_Cruz_0
+  - first:
+      213: -19311492686912564
+    second: Pinchos_Retractiles_Cruz_1
+  - first:
+      213: -3454329282364748351
+    second: Pinchos_Retractiles_Cruz_2
+  - first:
+      213: -8732895857442710258
+    second: Pinchos_Retractiles_Cruz_3
+  - first:
+      213: -5550622022269859203
+    second: Pinchos_Retractiles_Cruz_4
+  - first:
+      213: -208093064618183703
+    second: Pinchos_Retractiles_Cruz_5
+  - first:
+      213: 3214121664602200000
+    second: Pinchos_Retractiles_Cruz_6
+  - first:
+      213: 2604260015346471724
+    second: Pinchos_Retractiles_Cruz_7
+  - first:
+      213: 8715172958532841132
+    second: Pinchos_Retractiles_Cruz_8
+  - first:
+      213: 363975902626432975
+    second: Pinchos_Retractiles_Cruz_9
+  - first:
+      213: -3332428405070243431
+    second: Pinchos_Retractiles_Cruz_10
+  - first:
+      213: 6138109332845780432
+    second: Pinchos_Retractiles_Cruz_11
+  - first:
+      213: 6961926662873896688
+    second: Pinchos_Retractiles_Cruz_12
+  - first:
+      213: 4940371662909941371
+    second: Pinchos_Retractiles_Cruz_13
+  - first:
+      213: -2859541201057413092
+    second: Pinchos_Retractiles_Cruz_14
+  - first:
+      213: 7598066696359223877
+    second: Pinchos_Retractiles_Cruz_15
+  - first:
+      213: -2911292332626454998
+    second: Pinchos_Retractiles_Cruz_16
+  - first:
+      213: 1241747002436863308
+    second: Pinchos_Retractiles_Cruz_17
+  - first:
+      213: 4992868650378071095
+    second: Pinchos_Retractiles_Cruz_18
+  - first:
+      213: -1834395756481715087
+    second: Pinchos_Retractiles_Cruz_19
+  - first:
+      213: 4273539444762785702
+    second: Pinchos_Retractiles_Cruz_20
+  - first:
+      213: 8629825750690711905
+    second: Pinchos_Retractiles_Cruz_21
+  - first:
+      213: 5703898503150038486
+    second: Pinchos_Retractiles_Cruz_22
+  - first:
+      213: -4940091359524403090
+    second: Pinchos_Retractiles_Cruz_23
+  - first:
+      213: 1475214335200198700
+    second: Pinchos_Retractiles_Cruz_24
+  - first:
+      213: 459389347153401377
+    second: Pinchos_Retractiles_Cruz_25
+  - first:
+      213: -1972316522955541970
+    second: Pinchos_Retractiles_Cruz_26
+  - first:
+      213: -6586334675411622819
+    second: Pinchos_Retractiles_Cruz_27
+  - first:
+      213: -4743592343499580307
+    second: Pinchos_Retractiles_Cruz_28
+  - first:
+      213: -813556969858001656
+    second: Pinchos_Retractiles_Cruz_29
+  - first:
+      213: 8553661861210068445
+    second: Pinchos_Retractiles_Cruz_30
+  - first:
+      213: 4860459690930865991
+    second: Pinchos_Retractiles_Cruz_31
+  - first:
+      213: -8772019915765519930
+    second: Pinchos_Retractiles_Cruz_32
+  - first:
+      213: 4309458860742270605
+    second: Pinchos_Retractiles_Cruz_33
+  - first:
+      213: -7009122360165215254
+    second: Pinchos_Retractiles_Cruz_34
+  - first:
+      213: 6308397843468816238
+    second: Pinchos_Retractiles_Cruz_35
+  - first:
+      213: -3258034484381439208
+    second: Pinchos_Retractiles_Cruz_36
+  - first:
+      213: -6186943359859643276
+    second: Pinchos_Retractiles_Cruz_37
+  - first:
+      213: 6677982476998445835
+    second: Pinchos_Retractiles_Cruz_38
+  - first:
+      213: -6530713065881161119
+    second: Pinchos_Retractiles_Cruz_39
+  - first:
+      213: 6959888760578633743
+    second: Pinchos_Retractiles_Cruz_40
+  - first:
+      213: -8621813547179780486
+    second: Pinchos_Retractiles_Cruz_41
+  - first:
+      213: 2955320467407640941
+    second: Pinchos_Retractiles_Cruz_42
+  - first:
+      213: 7835559678542369672
+    second: Pinchos_Retractiles_Cruz_43
+  - first:
+      213: -3825284012619124164
+    second: Pinchos_Retractiles_Cruz_44
+  - first:
+      213: 2021508655711483554
+    second: Pinchos_Retractiles_Cruz_45
+  - first:
+      213: -3340387307652270201
+    second: Pinchos_Retractiles_Cruz_46
+  - first:
+      213: -4566765352381192101
+    second: Pinchos_Retractiles_Cruz_47
+  - first:
+      213: 4753198568699931024
+    second: Pinchos_Retractiles_Cruz_48
+  - first:
+      213: -5273440205023381180
+    second: Pinchos_Retractiles_Cruz_49
+  - first:
+      213: -6455721917513576781
+    second: Pinchos_Retractiles_Cruz_50
+  - first:
+      213: -879218967830511077
+    second: Pinchos_Retractiles_Cruz_51
+  - first:
+      213: 3502524889377971335
+    second: Pinchos_Retractiles_Cruz_52
+  - first:
+      213: -1641210507697067054
+    second: Pinchos_Retractiles_Cruz_53
+  - first:
+      213: 5146960842353358260
+    second: Pinchos_Retractiles_Cruz_54
+  - first:
+      213: 5708925463483421532
+    second: Pinchos_Retractiles_Cruz_55
+  - first:
+      213: -5057330460633353583
+    second: Pinchos_Retractiles_Cruz_56
+  - first:
+      213: -6119553712318013477
+    second: Pinchos_Retractiles_Cruz_57
+  - first:
+      213: -5184819097619685413
+    second: Pinchos_Retractiles_Cruz_58
+  - first:
+      213: -3503807442140308497
+    second: Pinchos_Retractiles_Cruz_59
+  - first:
+      213: 7027462797599301903
+    second: Pinchos_Retractiles_Cruz_60
+  - first:
+      213: -6257649705171187561
+    second: Pinchos_Retractiles_Cruz_61
+  - first:
+      213: 8013508723169344036
+    second: Pinchos_Retractiles_Cruz_62
+  - first:
+      213: 661732676831661746
+    second: Pinchos_Retractiles_Cruz_63
+  - first:
+      213: -4337102630519541582
+    second: Pinchos_Retractiles_Cruz_64
+  - first:
+      213: 8798112739574729826
+    second: Pinchos_Retractiles_Cruz_65
+  - first:
+      213: 7311830129004794872
+    second: Pinchos_Retractiles_Cruz_66
+  - first:
+      213: 3515292019328125096
+    second: Pinchos_Retractiles_Cruz_67
+  - first:
+      213: 7197494914263638694
+    second: Pinchos_Retractiles_Cruz_68
+  - first:
+      213: 7358112493363935279
+    second: Pinchos_Retractiles_Cruz_69
+  - first:
+      213: 833087841619860205
+    second: Pinchos_Retractiles_Cruz_70
+  - first:
+      213: 2911357627026928477
+    second: Pinchos_Retractiles_Cruz_71
+  - first:
+      213: -2379980380888750126
+    second: Pinchos_Retractiles_Cruz_72
+  - first:
+      213: 6243072351885096745
+    second: Pinchos_Retractiles_Cruz_73
+  - first:
+      213: 5974313653449431096
+    second: Pinchos_Retractiles_Cruz_74
+  - first:
+      213: 6301360219887390445
+    second: Pinchos_Retractiles_Cruz_75
+  - first:
+      213: 5085973475852352774
+    second: Pinchos_Retractiles_Cruz_76
+  - first:
+      213: 7668655159954935644
+    second: Pinchos_Retractiles_Cruz_77
+  - first:
+      213: 4988390202546033835
+    second: Pinchos_Retractiles_Cruz_78
+  - first:
+      213: 2953885357262659270
+    second: Pinchos_Retractiles_Cruz_79
+  - first:
+      213: 5091829655970024733
+    second: Pinchos_Retractiles_Cruz_80
+  - first:
+      213: -1035477143334502256
+    second: Pinchos_Retractiles_Cruz_81
+  - first:
+      213: -8298251339691548425
+    second: Pinchos_Retractiles_Cruz_82
+  - first:
+      213: -4062915540536329431
+    second: Pinchos_Retractiles_Cruz_83
+  - first:
+      213: -6993981391244321903
+    second: Pinchos_Retractiles_Cruz_84
+  - first:
+      213: 4704165124498495434
+    second: Pinchos_Retractiles_Cruz_85
+  - first:
+      213: 5295611306027418003
+    second: Pinchos_Retractiles_Cruz_86
+  - first:
+      213: -4322571373308475543
+    second: Pinchos_Retractiles_Cruz_87
+  - first:
+      213: 8915295457495701707
+    second: Pinchos_Retractiles_Cruz_88
+  - first:
+      213: -6803119178825122916
+    second: Pinchos_Retractiles_Cruz_89
+  - first:
+      213: 4194220699679490398
+    second: Pinchos_Retractiles_Cruz_90
+  - first:
+      213: 96175458892114224
+    second: Pinchos_Retractiles_Cruz_91
+  - first:
+      213: -2943338540599553905
+    second: Pinchos_Retractiles_Cruz_92
+  - first:
+      213: -8480376440883264738
+    second: Pinchos_Retractiles_Cruz_93
+  - first:
+      213: -3254062364647062594
+    second: Pinchos_Retractiles_Cruz_94
+  - first:
+      213: 8399867366135164656
+    second: Pinchos_Retractiles_Cruz_95
+  - first:
+      213: -2017990199352240980
+    second: Pinchos_Retractiles_Cruz_96
+  - first:
+      213: -3659296611828888030
+    second: Pinchos_Retractiles_Cruz_97
+  - first:
+      213: -2999277272601601381
+    second: Pinchos_Retractiles_Cruz_98
+  - first:
+      213: 1477797987289248391
+    second: Pinchos_Retractiles_Cruz_99
+  - first:
+      213: -1061789780261951191
+    second: Pinchos_Retractiles_Cruz_100
+  - first:
+      213: 5399731535619445738
+    second: Pinchos_Retractiles_Cruz_101
+  - first:
+      213: -6849201781889232604
+    second: Pinchos_Retractiles_Cruz_102
+  - first:
+      213: 6045525443739911920
+    second: Pinchos_Retractiles_Cruz_103
+  - first:
+      213: 7313244850957865594
+    second: Pinchos_Retractiles_Cruz_104
+  - first:
+      213: -7397026755163527705
+    second: Pinchos_Retractiles_Cruz_105
+  - first:
+      213: 1154372618824799151
+    second: Pinchos_Retractiles_Cruz_106
+  - first:
+      213: -9130878179619078480
+    second: Pinchos_Retractiles_Cruz_107
+  - first:
+      213: -8805609821485110723
+    second: Pinchos_Retractiles_Cruz_108
+  - first:
+      213: -6593567281269406995
+    second: Pinchos_Retractiles_Cruz_109
+  - first:
+      213: 5165276805860286817
+    second: Pinchos_Retractiles_Cruz_110
+  - first:
+      213: 5614669507836050864
+    second: Pinchos_Retractiles_Cruz_111
+  - first:
+      213: -2054576740006888434
+    second: Pinchos_Retractiles_Cruz_112
+  - first:
+      213: 7362037149705305378
+    second: Pinchos_Retractiles_Cruz_113
+  - first:
+      213: -9195753012891042003
+    second: Pinchos_Retractiles_Cruz_114
+  - first:
+      213: -6799247093465647918
+    second: Pinchos_Retractiles_Cruz_115
+  - first:
+      213: -6933100852217169089
+    second: Pinchos_Retractiles_Cruz_116
+  - first:
+      213: -6475317001351250546
+    second: Pinchos_Retractiles_Cruz_117
+  - first:
+      213: 1768718035123945172
+    second: Pinchos_Retractiles_Cruz_118
+  - first:
+      213: -4254239370662942624
+    second: Pinchos_Retractiles_Cruz_119
+  - first:
+      213: -1427922727491997808
+    second: Pinchos_Retractiles_Cruz_120
+  - first:
+      213: 126428404691743607
+    second: Pinchos_Retractiles_Cruz_121
+  - first:
+      213: -4308354240032114908
+    second: Pinchos_Retractiles_Cruz_122
+  - first:
+      213: 6414480555671662632
+    second: Pinchos_Retractiles_Cruz_123
+  - first:
+      213: 3423961619209945597
+    second: Pinchos_Retractiles_Cruz_124
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pinchos_Retractiles_Cruz_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 0
+        width: 45
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1256cd21f4f7264d0800000000000000
+      internalID: -3142809612355607263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pinchos_Retractiles_Cruz_1
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 0
+        width: 45
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3605abc446bbff0800000000000000
+      internalID: -19311492686912564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pinchos_Retractiles_Cruz_2
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 0
+        width: 45
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd4b6bc1d1cf00d0800000000000000
+      internalID: -3454329282364748351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pinchos_Retractiles_Cruz_3
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 0
+        width: 45
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d95ac8c758ec680800000000000000
+      internalID: -8732895857442710258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pinchos_Retractiles_Cruz_4
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 0
+        width: 45
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a0520edaa38f2b0800000000000000
+      internalID: -5550622022269859203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pinchos_Retractiles_Cruz_5
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 0
+        width: 45
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3f533d574bc1df0800000000000000
+      internalID: -208093064618183703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pinchos_Retractiles_Cruz_6
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 0
+        width: 45
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c75083ff9ada9c20800000000000000
+      internalID: 3214121664602200000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pinchos_Retractiles_Cruz_7
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 0
+        width: 45
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23da7d9fa0342420800000000000000
+      internalID: 2604260015346471724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dde8511988bcdd544b3802bb6740219b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":1.0},"gridSpriteSize":{"x":56.0,"y":96.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Pinchos_Retractiles_Cruz_0: -3142809612355607263
+      Pinchos_Retractiles_Cruz_1: -19311492686912564
+      Pinchos_Retractiles_Cruz_2: -3454329282364748351
+      Pinchos_Retractiles_Cruz_3: -8732895857442710258
+      Pinchos_Retractiles_Cruz_4: -5550622022269859203
+      Pinchos_Retractiles_Cruz_5: -208093064618183703
+      Pinchos_Retractiles_Cruz_6: 3214121664602200000
+      Pinchos_Retractiles_Cruz_7: 2604260015346471724
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
