@@ -133,12 +133,12 @@ TextureImporter:
       name: Sierra_Pequena_Estatica_Frente_Anim_0
       rect:
         serializedVersion: 2
-        x: 17
-        y: 175
-        width: 31
-        height: 17
+        x: 18
+        y: 176
+        width: 30
+        height: 15
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -155,12 +155,12 @@ TextureImporter:
       name: Sierra_Pequena_Estatica_Frente_Anim_1
       rect:
         serializedVersion: 2
-        x: 17
-        y: 143
-        width: 32
-        height: 17
+        x: 18
+        y: 144
+        width: 30
+        height: 15
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -177,12 +177,12 @@ TextureImporter:
       name: Sierra_Pequena_Estatica_Frente_Anim_2
       rect:
         serializedVersion: 2
-        x: 17
-        y: 111
-        width: 32
-        height: 17
+        x: 18
+        y: 112
+        width: 30
+        height: 15
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -199,12 +199,12 @@ TextureImporter:
       name: Sierra_Pequena_Estatica_Frente_Anim_3
       rect:
         serializedVersion: 2
-        x: 17
-        y: 79
-        width: 32
-        height: 17
+        x: 18
+        y: 80
+        width: 30
+        height: 15
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -221,12 +221,12 @@ TextureImporter:
       name: Sierra_Pequena_Estatica_Frente_Anim_4
       rect:
         serializedVersion: 2
-        x: 17
-        y: 47
-        width: 32
-        height: 17
+        x: 18
+        y: 48
+        width: 30
+        height: 15
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -243,12 +243,12 @@ TextureImporter:
       name: Sierra_Pequena_Estatica_Frente_Anim_5
       rect:
         serializedVersion: 2
-        x: 17
-        y: 15
-        width: 32
-        height: 17
+        x: 18
+        y: 16
+        width: 30
+        height: 15
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -265,7 +265,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: c8ea18a29ac452e4686d6eb9844a928a
     internalID: 0
     vertices: []
     indices: 
