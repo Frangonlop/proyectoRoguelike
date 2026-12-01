@@ -109,13 +109,20 @@ public class EnemyAI : MonoBehaviour
 
     private void OnDrawGizmosSelected()
     {
+        // Punto blanco: posición real del Transform
+        Gizmos.color = Color.white;
+        Gizmos.DrawSphere(transform.position, 0.1f);
+
+        // Círculo de detección
         Gizmos.color = Color.yellow;
         Gizmos.DrawWireSphere(transform.position, rangoDeteccion);
 
-        Gizmos.color = new Color(1f, 0.5f, 0f); // Naranja: rango ataque corriendo
+        // Ataque corriendo
+        Gizmos.color = new Color(1f, 0.5f, 0f);
         Gizmos.DrawWireSphere(transform.position, rangoAtaqueCorriendo);
 
-        Gizmos.color = Color.red; // Rojo: rango ataque parado
+        // Ataque parado
+        Gizmos.color = Color.red;
         Gizmos.DrawWireSphere(transform.position, rangoAtaqueParado);
     }
 }

@@ -127,8 +127,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   velocidad: 3
   rangoDeteccion: 6
-  rangoAtaqueCorriendo: 1.6
-  rangoAtaqueParado: 1.5
+  rangoAtaqueCorriendo: 1.92
+  rangoAtaqueParado: 1.85
   tiempoEntreAtaques: 0.8
   velocidadEmbestida: 3.5
   estaAturdido: 0
