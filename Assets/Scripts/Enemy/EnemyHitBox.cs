@@ -6,11 +6,12 @@ public class EnemyHitbox : MonoBehaviour
     [SerializeField] private int dano = 15;
 
     private Collider2D hitbox;
-    private bool yaHaGolpeado = false;
+    private bool yaHaGolpeado;
 
     private void Awake()
     {
         hitbox = GetComponent<Collider2D>();
+        hitbox.isTrigger = true;
         hitbox.enabled = false;
     }
 
@@ -31,8 +32,7 @@ public class EnemyHitbox : MonoBehaviour
 
         if (collision.CompareTag("Player"))
         {
-            PlayerHealth salud =
-                collision.GetComponent<PlayerHealth>();
+            PlayerHealth salud = collision.GetComponent<PlayerHealth>();
 
             if (salud != null)
             {
