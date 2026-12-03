@@ -12,6 +12,10 @@ public class EnemyHealth : MonoBehaviour
     [SerializeField] private float duracionParpadeo = 0.12f;
     [SerializeField] private float tiempoDesaparecer = 1.2f;
 
+    [Header("Drop de objetos")]
+    [SerializeField] private GameObject prefabPocion;
+    [SerializeField, Range(0f, 1f)] private float probabilidadDrop = 0.20f;
+
     private SpriteRenderer spriteRenderer;
     private Rigidbody2D rb;
     private EnemyAI enemyAI;
@@ -92,9 +96,43 @@ public class EnemyHealth : MonoBehaviour
         if (enemyAI != null) enemyAI.estaAturdido = false;
     }
 
+    private void SoltarPocion()
+    {
+        if (prefabPocion == null) return;
+
+        float probabilidad = Random.value;
+
+        if (probabilidad <= probabilidadDrop)
+        {
+            Instantiate(
+                prefabPocion,
+                transform.position,
+                Quaternion.identity
+            );
+
+            Debug.Log("¡El enemigo ha soltado una poción!");
+        }
+    }
+
+    public void SoltarPocionAlFinal()
+    {
+        if (prefabPocion != null && Random.value <= probabilidadDrop)
+        {
+            Instantiate(prefabPocion, transform.position, Quaternion.identity);
+        }
+
+        Destroy(gameObject);
+    }
+
     private void Morir()
     {
+        if (estaMuerto) return;
+
+
         estaMuerto = true;
+
+ 
+
 
         if (enemyAI != null) enemyAI.enabled = false;
         if (rb != null)
@@ -115,6 +153,5 @@ public class EnemyHealth : MonoBehaviour
             animator.SetTrigger("Morir");
         }
 
-        Destroy(gameObject, tiempoDesaparecer);
     }
 }
