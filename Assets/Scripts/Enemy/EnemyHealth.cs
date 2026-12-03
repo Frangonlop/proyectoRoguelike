@@ -16,6 +16,10 @@ public class EnemyHealth : MonoBehaviour
     [SerializeField] private GameObject prefabPocion;
     [SerializeField, Range(0f, 1f)] private float probabilidadDrop = 0.20f;
 
+    [SerializeField] private GameObject prefabMoneda;
+    [SerializeField, Range(0f, 1f)] private float probabilidadMoneda = 0.50f;
+    [SerializeField] private int cantidadMonedas = 5;
+
     private SpriteRenderer spriteRenderer;
     private Rigidbody2D rb;
     private EnemyAI enemyAI;
@@ -116,9 +120,28 @@ public class EnemyHealth : MonoBehaviour
 
     public void SoltarPocionAlFinal()
     {
+        Debug.Log("EVENTO DE MUERTE EJECUTADO");
+
+        // Posibilidad de soltar una poción
         if (prefabPocion != null && Random.value <= probabilidadDrop)
         {
             Instantiate(prefabPocion, transform.position, Quaternion.identity);
+            Debug.Log("¡Poción soltada!");
+        }
+
+        // Posibilidad de soltar monedas
+        if (prefabMoneda != null && Random.value <= probabilidadMoneda)
+        {
+            int cantidadDrops = Random.Range(1, 4);
+
+            for (int i = 0; i < cantidadDrops; i++)
+            {
+                Vector2 posicion = (Vector2)transform.position + Random.insideUnitCircle * 0.3f;
+
+                Instantiate(prefabMoneda, posicion, Quaternion.identity);
+            }
+
+            Debug.Log("¡Se han soltado " + cantidadDrops + " monedas!");
         }
 
         Destroy(gameObject);

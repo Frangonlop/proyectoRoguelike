@@ -151,6 +151,17 @@ public class PlayerHealth : MonoBehaviour
         ActualizarBarraVida();
     }
 
+    public void UpgradeMaxHealth(int amount)
+    {
+        vidaMaxima += amount;
+        vidaActual += amount;
+
+        vidaActual = Mathf.Min(vidaActual, vidaMaxima);
+
+        ActualizarBarraVida();
+
+        Debug.Log("Max health: " + vidaMaxima);
+    }
 
     private void ReiniciarNivel()
     {

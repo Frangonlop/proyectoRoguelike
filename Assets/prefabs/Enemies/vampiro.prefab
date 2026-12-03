@@ -117,6 +117,9 @@ MonoBehaviour:
   tiempoDesaparecer: 0.5
   prefabPocion: {fileID: 1894678107814009740, guid: f042d8bd60737a6409c1b6f49ab2677d, type: 3}
   probabilidadDrop: 1
+  prefabMoneda: {fileID: 0}
+  probabilidadMoneda: 0.5
+  cantidadMonedas: 5
 --- !u!114 &2039597730082309664
 MonoBehaviour:
   m_ObjectHideFlags: 0
