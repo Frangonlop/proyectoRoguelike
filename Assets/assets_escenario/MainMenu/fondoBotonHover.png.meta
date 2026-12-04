@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: c7446c5211afc9c4ab9b9d69c6b6a73f
+guid: 92e5789f362302d40a8bf237197855e4
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4822282995014217800
-    second: masVida_0
+      213: 2198249717519638501
+    second: fondoBotonHover_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -112,6 +112,19 @@ TextureImporter:
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
     buildTarget: WindowsStoreApps
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -128,13 +141,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: masVida_0
+      name: fondoBotonHover_0
       rect:
         serializedVersion: 2
-        x: 373
-        y: 124
-        width: 721
-        height: 522
+        x: 28
+        y: 26
+        width: 2008
+        height: 461
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -143,8 +156,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8bf45c36a2fc31db0800000000000000
-      internalID: -4822282995014217800
+      spriteID: 5ef5c54a870c18e10800000000000000
+      internalID: 2198249717519638501
       vertices: []
       indices: 
       edges: []
@@ -163,7 +176,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      masVida_0: -4822282995014217800
+      fondoBotonHover_0: 2198249717519638501
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

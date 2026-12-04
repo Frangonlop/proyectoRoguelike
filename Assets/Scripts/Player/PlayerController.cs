@@ -72,9 +72,12 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
+        // Si el juego está pausado, no actualizamos la dirección
+        if (Time.timeScale == 0f)
+            return;
+
         bool estaAtacando = EstaAtacando();
 
-        // Solo permitimos cambiar de dirección si NO está atacando
         bool estaMoviendo = movement.sqrMagnitude > 0.01f && !estaAtacando;
         animator.SetBool("Moviendo", estaMoviendo);
 

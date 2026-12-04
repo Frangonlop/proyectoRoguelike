@@ -12,6 +12,7 @@ public class MerchantInteraction : MonoBehaviour
     private bool jugadorCerca = false;
     private bool dialogoAbierto = false;
     private bool tiendaAbierta = false;
+    public bool InterfazAbierta => dialogoAbierto || tiendaAbierta;
 
     private float escalaTiempoAnterior = 1f;
 
