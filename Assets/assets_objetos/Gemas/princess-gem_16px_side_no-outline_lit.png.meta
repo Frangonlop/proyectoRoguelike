@@ -1,0 +1,1276 @@
+fileFormatVersion: 2
+guid: 07df5d9ee9bf0e1458d3016ce5ac26f6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -63350665671759628
+    second: princess-gem_16px_side_no-outline_lit_0
+  - first:
+      213: -8903949753423967813
+    second: princess-gem_16px_side_no-outline_lit_1
+  - first:
+      213: -886178051485707360
+    second: princess-gem_16px_side_no-outline_lit_2
+  - first:
+      213: 1688344260526955652
+    second: princess-gem_16px_side_no-outline_lit_3
+  - first:
+      213: 6468481874569068155
+    second: princess-gem_16px_side_no-outline_lit_4
+  - first:
+      213: 4946661806274338942
+    second: princess-gem_16px_side_no-outline_lit_5
+  - first:
+      213: -6758597936730540264
+    second: princess-gem_16px_side_no-outline_lit_6
+  - first:
+      213: -5304420883294729315
+    second: princess-gem_16px_side_no-outline_lit_7
+  - first:
+      213: -2307874743808764891
+    second: princess-gem_16px_side_no-outline_lit_8
+  - first:
+      213: -5949636228727460081
+    second: princess-gem_16px_side_no-outline_lit_9
+  - first:
+      213: 2327061344026434562
+    second: princess-gem_16px_side_no-outline_lit_10
+  - first:
+      213: -6035316955244568476
+    second: princess-gem_16px_side_no-outline_lit_11
+  - first:
+      213: 2753164778499455407
+    second: princess-gem_16px_side_no-outline_lit_12
+  - first:
+      213: 7368593803956921063
+    second: princess-gem_16px_side_no-outline_lit_13
+  - first:
+      213: 7223412317823172521
+    second: princess-gem_16px_side_no-outline_lit_14
+  - first:
+      213: 6283041625169207072
+    second: princess-gem_16px_side_no-outline_lit_15
+  - first:
+      213: -3080592809966699094
+    second: princess-gem_16px_side_no-outline_lit_16
+  - first:
+      213: -4212626934276892012
+    second: princess-gem_16px_side_no-outline_lit_17
+  - first:
+      213: -8438037894920477363
+    second: princess-gem_16px_side_no-outline_lit_18
+  - first:
+      213: 8282636836911121498
+    second: princess-gem_16px_side_no-outline_lit_19
+  - first:
+      213: 3339884399093813490
+    second: princess-gem_16px_side_no-outline_lit_20
+  - first:
+      213: -4510737473408148953
+    second: princess-gem_16px_side_no-outline_lit_21
+  - first:
+      213: -2478674583716494062
+    second: princess-gem_16px_side_no-outline_lit_22
+  - first:
+      213: 1382184885263023236
+    second: princess-gem_16px_side_no-outline_lit_23
+  - first:
+      213: -7650608719991016635
+    second: princess-gem_16px_side_no-outline_lit_24
+  - first:
+      213: -2742423582105588426
+    second: princess-gem_16px_side_no-outline_lit_25
+  - first:
+      213: -8699398877368128110
+    second: princess-gem_16px_side_no-outline_lit_26
+  - first:
+      213: 6942447863468426854
+    second: princess-gem_16px_side_no-outline_lit_27
+  - first:
+      213: -6918789843090171871
+    second: princess-gem_16px_side_no-outline_lit_28
+  - first:
+      213: -451893033917859692
+    second: princess-gem_16px_side_no-outline_lit_29
+  - first:
+      213: 1762693199871213763
+    second: princess-gem_16px_side_no-outline_lit_30
+  - first:
+      213: 4284839340013861611
+    second: princess-gem_16px_side_no-outline_lit_31
+  - first:
+      213: 31172649163291791
+    second: princess-gem_16px_side_no-outline_lit_32
+  - first:
+      213: -334977919223845147
+    second: princess-gem_16px_side_no-outline_lit_33
+  - first:
+      213: 2985659618754792528
+    second: princess-gem_16px_side_no-outline_lit_34
+  - first:
+      213: -2365091648033323244
+    second: princess-gem_16px_side_no-outline_lit_35
+  - first:
+      213: -6947799091442494306
+    second: princess-gem_16px_side_no-outline_lit_36
+  - first:
+      213: 2078428210636215567
+    second: princess-gem_16px_side_no-outline_lit_37
+  - first:
+      213: 3229966989531085261
+    second: princess-gem_16px_side_no-outline_lit_38
+  - first:
+      213: 2621600733583727454
+    second: princess-gem_16px_side_no-outline_lit_39
+  - first:
+      213: -4619718474292265562
+    second: princess-gem_16px_side_no-outline_lit_40
+  - first:
+      213: 6069483070018688610
+    second: princess-gem_16px_side_no-outline_lit_41
+  - first:
+      213: 1791516303107588219
+    second: princess-gem_16px_side_no-outline_lit_42
+  - first:
+      213: 6671376522327930925
+    second: princess-gem_16px_side_no-outline_lit_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 58
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f8a95cb7eeee1ff0800000000000000
+      internalID: -63350665671759628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_1
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 58
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9cc39dfd0de6480800000000000000
+      internalID: -8903949753423967813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_2
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 58
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a35271e1c9a3b3f0800000000000000
+      internalID: -886178051485707360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_3
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 58
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c5743e8243e6710800000000000000
+      internalID: 1688344260526955652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_4
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 58
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7efdb15ef9a4c950800000000000000
+      internalID: 6468481874569068155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_5
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 58
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7069fa44b216a440800000000000000
+      internalID: 4946661806274338942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_6
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 58
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817fc713cf2a432a0800000000000000
+      internalID: -6758597936730540264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_7
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 58
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9bcd088f49e266b0800000000000000
+      internalID: -5304420883294729315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_8
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 58
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524de2de528c8ffd0800000000000000
+      internalID: -2307874743808764891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_9
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 58
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0fa7eb5f55ae6da0800000000000000
+      internalID: -5949636228727460081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_10
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 59
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c1d3d86f16b4020800000000000000
+      internalID: 2327061344026434562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_11
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 59
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46061c7a43f3e3ca0800000000000000
+      internalID: -6035316955244568476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_12
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 59
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9b39677c4353620800000000000000
+      internalID: 2753164778499455407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_13
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 59
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e22ff23601824660800000000000000
+      internalID: 7368593803956921063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_14
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 59
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aff7065b37be3460800000000000000
+      internalID: 7223412317823172521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_15
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 58
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f1431b119d13750800000000000000
+      internalID: 6283041625169207072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_16
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 58
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aadff4839298f35d0800000000000000
+      internalID: -3080592809966699094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_17
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 58
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ade2b6f1eb985c0800000000000000
+      internalID: -4212626934276892012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_18
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 58
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45eaffbd3116ea80800000000000000
+      internalID: -8438037894920477363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_19
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 58
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5407a3e156d1f270800000000000000
+      internalID: 8282636836911121498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_20
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 58
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f01bde5a27a95e20800000000000000
+      internalID: 3339884399093813490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_21
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 58
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ad676ba24a661c0800000000000000
+      internalID: -4510737473408148953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_22
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 58
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2150ac3499af99dd0800000000000000
+      internalID: -2478674583716494062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_23
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 58
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c340c74d18e2310800000000000000
+      internalID: 1382184885263023236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_24
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 32
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543fd6167e393d590800000000000000
+      internalID: -7650608719991016635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_25
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 40
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d21f43844f0f9d0800000000000000
+      internalID: -2742423582105588426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_26
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 41
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d6a0bffc6854780800000000000000
+      internalID: -8699398877368128110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_27
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 40
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66684b59c87885060800000000000000
+      internalID: 6942447863468426854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_28
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 36
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12897078b458bff90800000000000000
+      internalID: -6918789843090171871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_29
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 33
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4983adc0ead8ab9f0800000000000000
+      internalID: -451893033917859692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_30
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 34
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0025a4028567810800000000000000
+      internalID: 1762693199871213763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_31
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 36
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea352d7daec67b30800000000000000
+      internalID: 4284839340013861611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_32
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 34
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8cf518fb5fbe6000800000000000000
+      internalID: 31172649163291791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_33
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 33
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee20157b5be95bf0800000000000000
+      internalID: -334977919223845147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_34
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 4
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c8b14ca913f6920800000000000000
+      internalID: 2985659618754792528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_35
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 5
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4170bb94da18d2fd0800000000000000
+      internalID: -2365091648033323244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_36
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 5
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94d9cf8985749f90800000000000000
+      internalID: -6947799091442494306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_37
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 6
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f055f12127f08dc10800000000000000
+      internalID: 2078428210636215567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_38
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 7
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9fc372dd523dc20800000000000000
+      internalID: 3229966989531085261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_39
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 9
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5b59243afbc16420800000000000000
+      internalID: 2621600733583727454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_40
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 11
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6adff71268673efb0800000000000000
+      internalID: -4619718474292265562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_41
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 11
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26616b6d1b22b3450800000000000000
+      internalID: 6069483070018688610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_42
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 11
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b708c08f59ebcd810800000000000000
+      internalID: 1791516303107588219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: princess-gem_16px_side_no-outline_lit_43
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 12
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28bc30c99d759c50800000000000000
+      internalID: 6671376522327930925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      princess-gem_16px_side_no-outline_lit_0: -63350665671759628
+      princess-gem_16px_side_no-outline_lit_1: -8903949753423967813
+      princess-gem_16px_side_no-outline_lit_10: 2327061344026434562
+      princess-gem_16px_side_no-outline_lit_11: -6035316955244568476
+      princess-gem_16px_side_no-outline_lit_12: 2753164778499455407
+      princess-gem_16px_side_no-outline_lit_13: 7368593803956921063
+      princess-gem_16px_side_no-outline_lit_14: 7223412317823172521
+      princess-gem_16px_side_no-outline_lit_15: 6283041625169207072
+      princess-gem_16px_side_no-outline_lit_16: -3080592809966699094
+      princess-gem_16px_side_no-outline_lit_17: -4212626934276892012
+      princess-gem_16px_side_no-outline_lit_18: -8438037894920477363
+      princess-gem_16px_side_no-outline_lit_19: 8282636836911121498
+      princess-gem_16px_side_no-outline_lit_2: -886178051485707360
+      princess-gem_16px_side_no-outline_lit_20: 3339884399093813490
+      princess-gem_16px_side_no-outline_lit_21: -4510737473408148953
+      princess-gem_16px_side_no-outline_lit_22: -2478674583716494062
+      princess-gem_16px_side_no-outline_lit_23: 1382184885263023236
+      princess-gem_16px_side_no-outline_lit_24: -7650608719991016635
+      princess-gem_16px_side_no-outline_lit_25: -2742423582105588426
+      princess-gem_16px_side_no-outline_lit_26: -8699398877368128110
+      princess-gem_16px_side_no-outline_lit_27: 6942447863468426854
+      princess-gem_16px_side_no-outline_lit_28: -6918789843090171871
+      princess-gem_16px_side_no-outline_lit_29: -451893033917859692
+      princess-gem_16px_side_no-outline_lit_3: 1688344260526955652
+      princess-gem_16px_side_no-outline_lit_30: 1762693199871213763
+      princess-gem_16px_side_no-outline_lit_31: 4284839340013861611
+      princess-gem_16px_side_no-outline_lit_32: 31172649163291791
+      princess-gem_16px_side_no-outline_lit_33: -334977919223845147
+      princess-gem_16px_side_no-outline_lit_34: 2985659618754792528
+      princess-gem_16px_side_no-outline_lit_35: -2365091648033323244
+      princess-gem_16px_side_no-outline_lit_36: -6947799091442494306
+      princess-gem_16px_side_no-outline_lit_37: 2078428210636215567
+      princess-gem_16px_side_no-outline_lit_38: 3229966989531085261
+      princess-gem_16px_side_no-outline_lit_39: 2621600733583727454
+      princess-gem_16px_side_no-outline_lit_4: 6468481874569068155
+      princess-gem_16px_side_no-outline_lit_40: -4619718474292265562
+      princess-gem_16px_side_no-outline_lit_41: 6069483070018688610
+      princess-gem_16px_side_no-outline_lit_42: 1791516303107588219
+      princess-gem_16px_side_no-outline_lit_43: 6671376522327930925
+      princess-gem_16px_side_no-outline_lit_5: 4946661806274338942
+      princess-gem_16px_side_no-outline_lit_6: -6758597936730540264
+      princess-gem_16px_side_no-outline_lit_7: -5304420883294729315
+      princess-gem_16px_side_no-outline_lit_8: -2307874743808764891
+      princess-gem_16px_side_no-outline_lit_9: -5949636228727460081
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

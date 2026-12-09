@@ -1,0 +1,1736 @@
+{
+  "frames": [
+    {
+      "duration": 83,
+      "filename": "princess-gem_Idle_South_00.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "e41adf4f4415fd2e",
+        "index": 0,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "princess-gem_Idle_South_01.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 20,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "467b92ddd8eae113",
+        "index": 1,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Idle_South_02.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 40,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "fb480afd5b312fa7",
+        "index": 2,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Idle_South_03.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 60,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "04ddf6e4fea4c3d0",
+        "index": 3,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "princess-gem_Idle_South_04.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 80,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "935bdc3d31a76cb8",
+        "index": 4,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Idle_South_05.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 100,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "4c547c14a88cb3ec",
+        "index": 5,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Idle_South_06.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 120,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "d42e0a1c7a749f3f",
+        "index": 6,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "princess-gem_Idle_South_07.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 140,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "046bf8eeef7cb9e9",
+        "index": 7,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Idle_South_08.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 160,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "83debc1d6f9a686d",
+        "index": 8,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Idle_South_09.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 180,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "db19faedc3a4cc02",
+        "index": 9,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "princess-gem_Idle_South_10.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 200,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "9945625f267ea65a",
+        "index": 10,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Idle_South_11.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 220,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "04f95f937dbd093e",
+        "index": 11,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Idle_South_12.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 240,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "616e40a7d992d145",
+        "index": 12,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "princess-gem_Idle_South_13.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 260,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "4ac0604043442b57",
+        "index": 13,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Idle_South_14.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 280,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "a3fd155e8f85e153",
+        "index": 14,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Idle_South_15.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 300,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "61a3803939a46f44",
+        "index": 15,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "princess-gem_Idle_South_16.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 320,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "72748d92295b606c",
+        "index": 16,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Idle_South_17.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 340,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "c6bd8e48886afc88",
+        "index": 17,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Idle_South_18.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 360,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "f48ca23e93ad3d6b",
+        "index": 18,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "princess-gem_Idle_South_19.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 380,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "6ed8e16701274365",
+        "index": 19,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Idle_South_20.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 400,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "5902aa5615c81101",
+        "index": 20,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Idle_South_21.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 420,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "a58245bac089e84e",
+        "index": 21,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "princess-gem_Idle_South_22.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 440,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "5a1bcfeb6f6a5786",
+        "index": 22,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Idle_South_23.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 460,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "130a5ec11bf66902",
+        "index": 23,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Drop_South_00.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Drop",
+        "degrees": 0.0,
+        "id": "457ea0f601f25ddd",
+        "index": 0,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Drop_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "princess-gem_Drop_South_01.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 20,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Drop",
+        "degrees": 0.0,
+        "id": "7f22c0ca9d8d24dc",
+        "index": 1,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Drop_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Drop_South_02.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 40,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Drop",
+        "degrees": 0.0,
+        "id": "41678787560b5d98",
+        "index": 2,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Drop_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Drop_South_03.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 60,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Drop",
+        "degrees": 0.0,
+        "id": "9431c2caeac0faff",
+        "index": 3,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Drop_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "princess-gem_Drop_South_04.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 80,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Drop",
+        "degrees": 0.0,
+        "id": "ef85e34e36776b73",
+        "index": 4,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Drop_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Drop_South_05.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 100,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Drop",
+        "degrees": 0.0,
+        "id": "d3358273d44082ef",
+        "index": 5,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Drop_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Drop_South_06.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 120,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Drop",
+        "degrees": 0.0,
+        "id": "f33c5160a7a3be3c",
+        "index": 6,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Drop_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "princess-gem_Drop_South_07.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 140,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Drop",
+        "degrees": 0.0,
+        "id": "c103159749a84056",
+        "index": 7,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Drop_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Drop_South_08.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 160,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Drop",
+        "degrees": 0.0,
+        "id": "5dbd7558356da3b2",
+        "index": 8,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Drop_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Drop_South_09.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 180,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Drop",
+        "degrees": 0.0,
+        "id": "4efa17e01af3e17d",
+        "index": 9,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Drop_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "princess-gem_Drop_South_10.png",
+      "frame": {
+        "h": 25,
+        "w": 20,
+        "x": 200,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Drop",
+        "degrees": 0.0,
+        "id": "ae76158b9f878511",
+        "index": 10,
+        "pivot": {
+          "x": 10,
+          "y": 20
+        },
+        "side": "South",
+        "tag": "Drop_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Collect_South_00.png",
+      "frame": {
+        "h": 29,
+        "w": 20,
+        "x": 0,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Collect",
+        "cell": {
+          "h": 29,
+          "w": 20
+        },
+        "degrees": 0.0,
+        "id": "1879f894c0403499",
+        "index": 0,
+        "pivot": {
+          "x": 10,
+          "y": 24
+        },
+        "side": "South",
+        "tag": "Collect_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 29,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 29,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "princess-gem_Collect_South_01.png",
+      "frame": {
+        "h": 29,
+        "w": 20,
+        "x": 20,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Collect",
+        "cell": {
+          "h": 29,
+          "w": 20
+        },
+        "degrees": 0.0,
+        "id": "436c214768f3bb08",
+        "index": 1,
+        "pivot": {
+          "x": 10,
+          "y": 24
+        },
+        "side": "South",
+        "tag": "Collect_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 29,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 29,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Collect_South_02.png",
+      "frame": {
+        "h": 29,
+        "w": 20,
+        "x": 40,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Collect",
+        "cell": {
+          "h": 29,
+          "w": 20
+        },
+        "degrees": 0.0,
+        "id": "3e95f4bf5445bf2c",
+        "index": 2,
+        "pivot": {
+          "x": 10,
+          "y": 24
+        },
+        "side": "South",
+        "tag": "Collect_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 29,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 29,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Collect_South_03.png",
+      "frame": {
+        "h": 29,
+        "w": 20,
+        "x": 60,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Collect",
+        "cell": {
+          "h": 29,
+          "w": 20
+        },
+        "degrees": 0.0,
+        "id": "3c2122c079a17c7b",
+        "index": 3,
+        "pivot": {
+          "x": 10,
+          "y": 24
+        },
+        "side": "South",
+        "tag": "Collect_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 29,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 29,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "princess-gem_Collect_South_04.png",
+      "frame": {
+        "h": 29,
+        "w": 20,
+        "x": 80,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Collect",
+        "cell": {
+          "h": 29,
+          "w": 20
+        },
+        "degrees": 0.0,
+        "id": "9e685003e30d55f7",
+        "index": 4,
+        "pivot": {
+          "x": 10,
+          "y": 24
+        },
+        "side": "South",
+        "tag": "Collect_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 29,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 29,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Collect_South_05.png",
+      "frame": {
+        "h": 29,
+        "w": 20,
+        "x": 100,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Collect",
+        "cell": {
+          "h": 29,
+          "w": 20
+        },
+        "degrees": 0.0,
+        "id": "f06ce2682a935aeb",
+        "index": 5,
+        "pivot": {
+          "x": 10,
+          "y": 24
+        },
+        "side": "South",
+        "tag": "Collect_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 29,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 29,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Collect_South_06.png",
+      "frame": {
+        "h": 29,
+        "w": 20,
+        "x": 120,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Collect",
+        "cell": {
+          "h": 29,
+          "w": 20
+        },
+        "degrees": 0.0,
+        "id": "bcc34f89eaa4f360",
+        "index": 6,
+        "pivot": {
+          "x": 10,
+          "y": 24
+        },
+        "side": "South",
+        "tag": "Collect_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 29,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 29,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "princess-gem_Collect_South_07.png",
+      "frame": {
+        "h": 29,
+        "w": 20,
+        "x": 140,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Collect",
+        "cell": {
+          "h": 29,
+          "w": 20
+        },
+        "degrees": 0.0,
+        "id": "1e358034f35ef61a",
+        "index": 7,
+        "pivot": {
+          "x": 10,
+          "y": 24
+        },
+        "side": "South",
+        "tag": "Collect_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 29,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 29,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Collect_South_08.png",
+      "frame": {
+        "h": 29,
+        "w": 20,
+        "x": 160,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Collect",
+        "cell": {
+          "h": 29,
+          "w": 20
+        },
+        "degrees": 0.0,
+        "id": "7af8d54c8bc0e86e",
+        "index": 8,
+        "pivot": {
+          "x": 10,
+          "y": 24
+        },
+        "side": "South",
+        "tag": "Collect_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 29,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 29,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Collect_South_09.png",
+      "frame": {
+        "h": 29,
+        "w": 20,
+        "x": 180,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Collect",
+        "cell": {
+          "h": 29,
+          "w": 20
+        },
+        "degrees": 0.0,
+        "id": "5ecd87c58f7c1871",
+        "index": 9,
+        "pivot": {
+          "x": 10,
+          "y": 24
+        },
+        "side": "South",
+        "tag": "Collect_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 29,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 29,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "princess-gem_Collect_South_10.png",
+      "frame": {
+        "h": 29,
+        "w": 20,
+        "x": 200,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Collect",
+        "cell": {
+          "h": 29,
+          "w": 20
+        },
+        "degrees": 0.0,
+        "id": "4d8e68edf9a01e1d",
+        "index": 10,
+        "pivot": {
+          "x": 10,
+          "y": 24
+        },
+        "side": "South",
+        "tag": "Collect_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 29,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 29,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "princess-gem_Collect_South_11.png",
+      "frame": {
+        "h": 29,
+        "w": 20,
+        "x": 220,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Collect",
+        "cell": {
+          "h": 29,
+          "w": 20
+        },
+        "degrees": 0.0,
+        "id": "130d476d406cb0a1",
+        "index": 11,
+        "pivot": {
+          "x": 10,
+          "y": 24
+        },
+        "side": "South",
+        "tag": "Collect_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 29,
+        "w": 20
+      },
+      "spriteSourceSize": {
+        "h": 29,
+        "w": 20,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    }
+  ],
+  "meta": {
+    "app": "Pixor",
+    "format": "I8",
+    "frameTags": [
+      {
+        "color": "#000000ff",
+        "direction": "forward",
+        "from": 0,
+        "name": "Idle_South",
+        "to": 23
+      },
+      {
+        "color": "#000000ff",
+        "direction": "forward",
+        "from": 24,
+        "name": "Drop_South",
+        "to": 34
+      },
+      {
+        "color": "#000000ff",
+        "direction": "forward",
+        "from": 35,
+        "name": "Collect_South",
+        "to": 46
+      }
+    ],
+    "image": "princess-gem_16px_side_outline_lit.png",
+    "layers": [
+      {
+        "blendMode": "normal",
+        "name": "final",
+        "opacity": 255
+      }
+    ],
+    "pixor": {
+      "cell": {
+        "h": 25,
+        "w": 20
+      },
+      "emission": "s_emission.png",
+      "pivot": {
+        "x": 10,
+        "y": 20
+      }
+    },
+    "scale": "1",
+    "size": {
+      "h": 79,
+      "w": 480
+    },
+    "slices": [
+      {
+        "color": "#0000ffff",
+        "keys": [
+          {
+            "bounds": {
+              "h": 25,
+              "w": 20,
+              "x": 0,
+              "y": 0
+            },
+            "frame": 0,
+            "pivot": {
+              "x": 10,
+              "y": 20
+            }
+          },
+          {
+            "bounds": {
+              "h": 29,
+              "w": 20,
+              "x": 0,
+              "y": 0
+            },
+            "frame": 35,
+            "pivot": {
+              "x": 10,
+              "y": 24
+            }
+          }
+        ],
+        "name": "pivot"
+      }
+    ],
+    "version": "2.4.0"
+  }
+}
