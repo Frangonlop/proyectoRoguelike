@@ -231,7 +231,7 @@ MonoBehaviour:
   tiempoDesaparecer: 1.2
   prefabPocion: {fileID: 1894678107814009740, guid: f042d8bd60737a6409c1b6f49ab2677d, type: 3}
   probabilidadDrop: 0.2
-  prefabMoneda: {fileID: 0}
+  prefabMoneda: {fileID: 442684444852145290, guid: fc6c7ddab949bca4995519430f5cc9f2, type: 3}
   probabilidadMoneda: 0.5
   cantidadMonedas: 5
 --- !u!114 &2033499681208347274
@@ -247,11 +247,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   velocidad: 2.5
+  velocidadCorrer: 4
+  distanciaParaCorrer: 4
   rangoDeteccion: 6
-  rangoAtaqueCorriendo: 2
-  rangoAtaqueParado: 2
+  rangoAtaqueCorriendo: 1.7
+  rangoAtaqueParado: 1.7
   tiempoEntreAtaques: 1.5
   velocidadEmbestida: 3.5
+  usarEmbestida: 0
+  usarAtaqueDistancia: 0
+  esferaPrefab: {fileID: 0}
+  puntoEsferaIzq: {fileID: 0}
+  puntoEsferaDer: {fileID: 0}
+  rangoDisparoEsferas: 7
+  tiempoEntreDisparos: 3
   estaAturdido: 0
 --- !u!50 &4463955224826041518
 Rigidbody2D:

@@ -1,16 +1,33 @@
+
 using UnityEngine;
 
 public class EnemyAI : MonoBehaviour
 {
     [Header("Distancias")]
     [SerializeField] private float velocidad = 2.5f;
-    [SerializeField] private float rangoDeteccion = 6f;
-    [SerializeField] private float rangoAtaqueCorriendo = 2.2f; // Distancia para embestir corriendo
-    [SerializeField] private float rangoAtaqueParado = 1.1f;    // Distancia para golpear quieto
+    [SerializeField] private float velocidadCorrer = 4f;
+    [SerializeField] private float distanciaParaCorrer = 4f;
+    [SerializeField] private float rangoDeteccion = 10f;
+
+    [SerializeField] private float rangoAtaqueCorriendo = 2.2f;
+    [SerializeField] private float rangoAtaqueParado = 1.1f;
 
     [Header("Combate")]
     [SerializeField] private float tiempoEntreAtaques = 1.5f;
-    [SerializeField] private float velocidadEmbestida = 3.5f; // Impulso al atacar corriendo
+    [SerializeField] private float velocidadEmbestida = 3.5f;
+
+    [Header("Configuración de embestida")]
+    [SerializeField] private bool usarEmbestida = true;
+
+    [Header("Ataque a distancia")]
+    [SerializeField] private bool usarAtaqueDistancia = true;
+    [SerializeField] private GameObject esferaPrefab;
+    [SerializeField] private Transform puntoEsferaIzq;
+    [SerializeField] private Transform puntoEsferaDer;
+    [SerializeField] private float rangoDisparoEsferas = 7f;
+    [SerializeField] private float tiempoEntreDisparos = 3f;
+
+    private float tiempoUltimoDisparo = -10f;
     private float tiempoUltimoAtaque = -10f;
 
     private Transform jugador;
@@ -28,73 +45,169 @@ public class EnemyAI : MonoBehaviour
         {
             animator.SetFloat("Horizontal", 0f);
             animator.SetFloat("Vertical", -1f);
+            animator.SetBool("Moviendo", false);
+            animator.SetBool("Corriendo", false);
         }
     }
 
     private void Start()
     {
-        GameObject objetoJugador = GameObject.FindGameObjectWithTag("Player");
+        GameObject objetoJugador =
+            GameObject.FindGameObjectWithTag("Player");
+
         if (objetoJugador != null)
         {
             jugador = objetoJugador.transform;
+        }
+        else
+        {
+            Debug.LogWarning("No se encontró el objeto con Tag Player.");
         }
     }
 
     private void FixedUpdate()
     {
-        if (jugador == null || estaAturdido) return;
+        if (rb == null || jugador == null)
+            return;
 
-        AnimatorStateInfo estadoActual = animator.GetCurrentAnimatorStateInfo(0);
-
-        // Si está ejecutando el ataque parado, se queda quieto en el sitio
-        if (estadoActual.IsName("Attack") || estadoActual.IsName("Hurt"))
+        if (estaAturdido)
         {
-            rb.linearVelocity = Vector2.zero;
+            DetenerMovimiento();
             return;
         }
 
-        // Si está ejecutando el ataque corriendo, sigue avanzando un poco durante el tajo
-        if (estadoActual.IsName("RunAttack"))
+        // Comprobar animaciones actuales
+        if (animator != null)
         {
-            return;
+            AnimatorStateInfo estadoActual =
+                animator.GetCurrentAnimatorStateInfo(0);
+
+            // Esperar a que terminen los ataques
+            if (estadoActual.IsName("Attack") ||
+                (usarAtaqueDistancia &&
+                 estadoActual.IsName("RangedAttack")))
+            {
+                DetenerMovimiento();
+                return;
+            }
+
+            // Mantener la embestida
+            if (usarEmbestida &&
+                estadoActual.IsName("RunAttack"))
+            {
+                return;
+            }
         }
 
-        float distancia = Vector2.Distance(transform.position, jugador.position);
-        Vector2 direccion = ((Vector2)jugador.position - (Vector2)transform.position).normalized;
+        // Calcular distancia al jugador
+        float distancia = Vector2.Distance(
+            transform.position,
+            jugador.position
+        );
 
-        // 1. Muy cerca: Ataque parado
+        Vector2 direccion =
+            ((Vector2)jugador.position -
+            (Vector2)transform.position).normalized;
+
+        // 1. ATAQUE CUERPO A CUERPO
         if (distancia <= rangoAtaqueParado)
         {
-            rb.linearVelocity = Vector2.zero;
-            animator.SetBool("Moviendo", false);
+            DetenerMovimiento();
+
             ActualizarDireccion(direccion);
 
             if (Time.time >= tiempoUltimoAtaque + tiempoEntreAtaques)
             {
                 tiempoUltimoAtaque = Time.time;
-                animator.SetTrigger("Atacar");
+
+                if (animator != null)
+                    animator.SetTrigger("Atacar");
             }
         }
-        // 2. Media distancia mientras te persigue: Ataque corriendo
-        else if (distancia <= rangoAtaqueCorriendo && Time.time >= tiempoUltimoAtaque + tiempoEntreAtaques)
+
+        // 2. EMBESTIDA
+        else if (usarEmbestida &&
+                 distancia <= rangoAtaqueCorriendo &&
+                 Time.time >= tiempoUltimoAtaque + tiempoEntreAtaques)
         {
             tiempoUltimoAtaque = Time.time;
-            ActualizarDireccion(direccion);
+
             rb.linearVelocity = direccion * velocidadEmbestida;
-            animator.SetTrigger("AtacarCorriendo");
+
+            ActualizarDireccion(direccion);
+
+            if (animator != null)
+            {
+                animator.SetBool("Moviendo", false);
+                animator.SetBool("Corriendo", false);
+                animator.SetTrigger("AtacarCorriendo");
+            }
         }
-        // 3. Persecución normal
+
+        // 3. ATAQUE MÁGICO A DISTANCIA
+        else if (usarAtaqueDistancia &&
+                 distancia <= rangoDisparoEsferas &&
+                 distancia <= rangoDeteccion)
+        {
+            DetenerMovimiento();
+
+            ActualizarDireccion(direccion);
+
+            if (Time.time >= tiempoUltimoDisparo + tiempoEntreDisparos)
+            {
+                tiempoUltimoDisparo = Time.time;
+
+                if (animator != null)
+                    animator.SetTrigger("AtacarDistancia");
+
+                DispararEsferas();
+            }
+        }
+
+        // 4. PERSECUCIÓN CORRIENDO
+        else if (distancia >= distanciaParaCorrer &&
+                 distancia <= rangoDeteccion)
+        {
+            rb.linearVelocity = direccion * velocidadCorrer;
+
+            ActualizarDireccion(direccion);
+
+            if (animator != null)
+            {
+                animator.SetBool("Moviendo", true);
+                animator.SetBool("Corriendo", true);
+            }
+        }
+
+        // 5. PERSECUCIÓN CAMINANDO
         else if (distancia <= rangoDeteccion)
         {
             rb.linearVelocity = direccion * velocidad;
+
             ActualizarDireccion(direccion);
-            animator.SetBool("Moviendo", true);
+
+            if (animator != null)
+            {
+                animator.SetBool("Moviendo", true);
+                animator.SetBool("Corriendo", false);
+            }
         }
-        // 4. Fuera de rango
+
+        // 6. JUGADOR FUERA DEL RANGO: QUIETO
         else
         {
-            rb.linearVelocity = Vector2.zero;
+            DetenerMovimiento();
+        }
+    }
+
+    private void DetenerMovimiento()
+    {
+        rb.linearVelocity = Vector2.zero;
+
+        if (animator != null)
+        {
             animator.SetBool("Moviendo", false);
+            animator.SetBool("Corriendo", false);
         }
     }
 
@@ -109,20 +222,54 @@ public class EnemyAI : MonoBehaviour
 
     private void OnDrawGizmosSelected()
     {
-        // Punto blanco: posición real del Transform
         Gizmos.color = Color.white;
         Gizmos.DrawSphere(transform.position, 0.1f);
 
-        // Círculo de detección
+        // Detección
         Gizmos.color = Color.yellow;
         Gizmos.DrawWireSphere(transform.position, rangoDeteccion);
 
-        // Ataque corriendo
+        // Distancia para correr
+        Gizmos.color = Color.cyan;
+        Gizmos.DrawWireSphere(transform.position, distanciaParaCorrer);
+
+        // Embestida
         Gizmos.color = new Color(1f, 0.5f, 0f);
         Gizmos.DrawWireSphere(transform.position, rangoAtaqueCorriendo);
 
         // Ataque parado
         Gizmos.color = Color.red;
         Gizmos.DrawWireSphere(transform.position, rangoAtaqueParado);
+
+        // Ataque mágico
+        if (usarAtaqueDistancia)
+        {
+            Gizmos.color = Color.magenta;
+            Gizmos.DrawWireSphere(transform.position, rangoDisparoEsferas);
+        }
+    }
+
+    private void DispararEsferas()
+    {
+        if (!usarAtaqueDistancia || esferaPrefab == null)
+            return;
+
+        if (puntoEsferaIzq != null)
+        {
+            Instantiate(
+                esferaPrefab,
+                puntoEsferaIzq.position,
+                Quaternion.identity
+            );
+        }
+
+        if (puntoEsferaDer != null)
+        {
+            Instantiate(
+                esferaPrefab,
+                puntoEsferaDer.position,
+                Quaternion.identity
+            );
+        }
     }
 }

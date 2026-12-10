@@ -7,6 +7,7 @@ public class SwordHitbox : MonoBehaviour
     [SerializeField] private int dano = 20;
 
     public int Dano => dano;
+
     public void UpgradeDamage(int amount)
     {
         dano += amount;
@@ -15,13 +16,28 @@ public class SwordHitbox : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
+        // Romper esferas del jefe
+        HomingProjectile esfera =
+            collision.GetComponent<HomingProjectile>();
+
+        if (esfera != null)
+        {
+            esfera.DestruirEsfera();
+            return;
+        }
+
+        // Hacer daño a los enemigos
         if (collision.CompareTag("Enemy"))
         {
-            EnemyHealth saludEnemigo = collision.GetComponent<EnemyHealth>();
+            EnemyHealth saludEnemigo =
+                collision.GetComponent<EnemyHealth>();
 
             if (saludEnemigo != null)
             {
-                saludEnemigo.RecibirDano(dano, transform.parent.position);
+                saludEnemigo.RecibirDano(
+                    dano,
+                    transform.parent.position
+                );
             }
         }
     }
