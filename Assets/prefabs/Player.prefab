@@ -108,6 +108,8 @@ GameObject:
   - component: {fileID: 6547320241654628683}
   - component: {fileID: 7575494397702314498}
   - component: {fileID: 2407891850248247134}
+  - component: {fileID: 4295290231885885046}
+  - component: {fileID: 4454800281513052227}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -333,6 +335,37 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
   vidaMaxima: 100
+  barraVida: {fileID: 0}
   tiempoInvencible: 1
   fuerzaEmpuje: 5
   tiempoReinicio: 2
+--- !u!114 &4295290231885885046
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6406850630242118124}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23924ed0eb7c1b249a78d8fdfc9068b6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerCoins
+  coins: 100
+  coinsText: {fileID: 0}
+--- !u!114 &4454800281513052227
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6406850630242118124}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68ff2dad80a182d4aa04f00d143699ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerSaveLoader
+  playerHealth: {fileID: 2407891850248247134}
+  playerCoins: {fileID: 4295290231885885046}
+  swordHitbox: {fileID: 4476311708102496184}
+  shopUpgrades: {fileID: 0}

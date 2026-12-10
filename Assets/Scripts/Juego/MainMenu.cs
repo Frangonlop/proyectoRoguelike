@@ -10,17 +10,41 @@ public class MainMenu : MonoBehaviour
     [Header("Interfaz")]
     [SerializeField] private GameObject panelOpciones;
 
+    [SerializeField] private GameObject botonContinuar;
+
     private void Start()
     {
         Time.timeScale = 1f;
 
         if (panelOpciones != null)
             panelOpciones.SetActive(false);
+
+        if (botonContinuar != null)
+        {
+            botonContinuar.SetActive(
+                GameSaveManager.Instance != null &&
+                GameSaveManager.Instance.ExistePartida()
+            );
+        }
     }
 
     public void NuevaPartida()
     {
+        if (GameSaveManager.Instance != null)
+        {
+            GameSaveManager.Instance.BorrarPartida();
+        }
+
         SceneManager.LoadScene(nombreEscenaJuego);
+    }
+
+    public void ContinuarPartida()
+    {
+        if (GameSaveManager.Instance != null &&
+            GameSaveManager.Instance.ExistePartida())
+        {
+            SceneManager.LoadScene(nombreEscenaJuego);
+        }
     }
 
     public void AbrirOpciones()
