@@ -19,6 +19,9 @@ public class PlayerHealth : MonoBehaviour
     [SerializeField] private float tiempoReinicio = 2f;
 
     private bool esInvencible = false;
+
+    private bool invenciblePorDash = false;
+
     private bool estaMuerto = false;
 
     private SpriteRenderer spriteRenderer;
@@ -53,8 +56,7 @@ public class PlayerHealth : MonoBehaviour
 
     public void RecibirDano(int cantidad, Vector2 posicionAtacante)
     {
-        if (estaMuerto || esInvencible) return;
-
+        if (estaMuerto || esInvencible || invenciblePorDash) return;
         vidaActual -= cantidad;
         vidaActual = Mathf.Max(0, vidaActual);
 
@@ -80,6 +82,10 @@ public class PlayerHealth : MonoBehaviour
         StartCoroutine(AplicarEmpuje(posicionAtacante));
     }
 
+    public void EstablecerInvencibilidadDash(bool activar)
+    {
+        invenciblePorDash = activar;
+    }
     private IEnumerator ActivarInvencibilidad()
     {
         esInvencible = true;
