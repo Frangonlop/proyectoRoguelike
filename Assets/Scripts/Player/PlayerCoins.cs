@@ -14,6 +14,12 @@ public class PlayerCoins : MonoBehaviour
 
     private void Start()
     {
+        // Recuperar monedas guardadas
+        if (GameSaveManager.Instance != null)
+        {
+            coins = GameSaveManager.Instance.saveData.coins;
+        }
+
         ActualizarTextoMonedas();
     }
 
@@ -23,7 +29,9 @@ public class PlayerCoins : MonoBehaviour
             return false;
 
         coins -= amount;
+
         ActualizarTextoMonedas();
+        GuardarMonedas();
 
         return true;
     }
@@ -31,14 +39,23 @@ public class PlayerCoins : MonoBehaviour
     public void AddCoins(int amount)
     {
         coins += amount;
+
         ActualizarTextoMonedas();
+        GuardarMonedas();
     }
 
     private void ActualizarTextoMonedas()
     {
         if (coinsText != null)
-        {
             coinsText.text = coins.ToString();
+    }
+
+    private void GuardarMonedas()
+    {
+        if (GameSaveManager.Instance != null)
+        {
+            GameSaveManager.Instance.saveData.coins = coins;
+            GameSaveManager.Instance.GuardarPartida();
         }
     }
 }

@@ -6,6 +6,7 @@ public class SwordHitbox : MonoBehaviour
     [Header("Daño del arma")]
     [SerializeField] private int dano = 20;
 
+    public int Dano => dano;
     public void UpgradeDamage(int amount)
     {
         dano += amount;
@@ -23,5 +24,10 @@ public class SwordHitbox : MonoBehaviour
                 saludEnemigo.RecibirDano(dano, transform.parent.position);
             }
         }
+    }
+
+    public void CargarDano(int danoGuardado)
+    {
+        dano = danoGuardado;
     }
 }

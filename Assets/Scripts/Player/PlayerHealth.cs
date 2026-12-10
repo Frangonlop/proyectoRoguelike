@@ -26,6 +26,11 @@ public class PlayerHealth : MonoBehaviour
     private Animator animator;
     private PlayerController playerController;
 
+    public int VidaMaxima => vidaMaxima;
+    public int VidaActual => vidaActual;
+
+    [SerializeField] private DeathMenu deathMenu;
+
     private void Awake()
     {
         vidaActual = vidaMaxima;
@@ -54,6 +59,16 @@ public class PlayerHealth : MonoBehaviour
         vidaActual = Mathf.Max(0, vidaActual);
 
         ActualizarBarraVida();
+
+        if (GameSaveManager.Instance != null)
+        {
+            var datos = GameSaveManager.Instance.saveData;
+
+            datos.maxHealth = vidaMaxima;
+            datos.currentHealth = vidaActual;
+
+            GameSaveManager.Instance.GuardarPartida();
+        }
 
         if (vidaActual <= 0)
         {
@@ -155,7 +170,6 @@ public class PlayerHealth : MonoBehaviour
     {
         vidaMaxima += amount;
         vidaActual += amount;
-
         vidaActual = Mathf.Min(vidaActual, vidaMaxima);
 
         ActualizarBarraVida();
@@ -163,8 +177,28 @@ public class PlayerHealth : MonoBehaviour
         Debug.Log("Max health: " + vidaMaxima);
     }
 
+
     private void ReiniciarNivel()
     {
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        if (GameSaveManager.Instance != null)
+        {
+            GameSaveManager.Instance.BorrarPartida();
+        }
+
+        Time.timeScale = 0f;
+
+        if (deathMenu != null)
+        {
+            deathMenu.MostrarPantallaMuerte();
+        }
+    }
+
+
+    public void CargarDatos(int vidaMaximaGuardada, int vidaActualGuardada)
+    {
+        vidaMaxima = vidaMaximaGuardada;
+        vidaActual = Mathf.Clamp(vidaActualGuardada, 0, vidaMaxima);
+
+        ActualizarBarraVida();
     }
 }

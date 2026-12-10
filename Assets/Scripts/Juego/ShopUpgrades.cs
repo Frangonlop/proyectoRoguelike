@@ -57,6 +57,17 @@ public class ShopUpgrades : MonoBehaviour
                 currentHealthPrice += healthPriceIncrease;
 
             ActualizarPrecioVida();
+
+            if (GameSaveManager.Instance != null)
+            {
+                var datos = GameSaveManager.Instance.saveData;
+
+                datos.maxHealth = playerHealth.VidaMaxima;
+                datos.currentHealth = playerHealth.VidaActual;
+                datos.healthUpgrades = healthPurchases;
+
+                GameSaveManager.Instance.GuardarPartida();
+            }
         }
         else
         {
@@ -81,6 +92,16 @@ public class ShopUpgrades : MonoBehaviour
                 currentDamagePrice += damagePriceIncrease;
 
             ActualizarPrecioDano();
+
+            if (GameSaveManager.Instance != null)
+            {
+                var datos = GameSaveManager.Instance.saveData;
+
+                datos.swordDamage = swordHitbox.Dano;
+                datos.damageUpgrades = damagePurchases;
+
+                GameSaveManager.Instance.GuardarPartida();
+            }
             Debug.Log("¡Mejora de daño comprada!");
         }
         else
@@ -105,5 +126,17 @@ public class ShopUpgrades : MonoBehaviour
         damagePriceText.text = damagePurchases >= maxDamagePurchases
             ? "AGOTADO"
             : currentDamagePrice + " monedas";
+    }
+
+    public void CargarMejoras(int comprasVida, int comprasDano)
+    {
+        healthPurchases = Mathf.Clamp(comprasVida, 0, maxHealthPurchases);
+        damagePurchases = Mathf.Clamp(comprasDano, 0, maxDamagePurchases);
+
+        currentHealthPrice = healthPrice + healthPurchases * healthPriceIncrease;
+        currentDamagePrice = damagePrice + damagePurchases * damagePriceIncrease;
+
+        ActualizarPrecioVida();
+        ActualizarPrecioDano();
     }
 }

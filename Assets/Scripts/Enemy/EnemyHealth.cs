@@ -1,3 +1,4 @@
+
 using System.Collections;
 using UnityEngine;
 
@@ -51,17 +52,16 @@ public class EnemyHealth : MonoBehaviour
             StartCoroutine(nameof(EfectoParpadeo));
         }
 
-        // Si la vida llega a 0, ejecuta directamente la muerte (prioridad sobre Hurt)
         if (vidaActual <= 0)
         {
             Morir();
             return;
         }
 
-        // Si sigue vivo, reproducimos la animación de dolor/impacto
         if (animator != null)
         {
             Vector2 diferencia = posicionAtacante - (Vector2)transform.position;
+
             if (diferencia.sqrMagnitude > 0.001f)
             {
                 Vector2 dir = diferencia.normalized;
@@ -73,7 +73,6 @@ public class EnemyHealth : MonoBehaviour
             animator.SetTrigger("RecibirGolpe");
         }
 
-        // Aplicamos el empuje hacia atrás
         if (rb != null)
         {
             Vector2 direccionEmpuje = ((Vector2)transform.position - posicionAtacante).normalized;
@@ -104,16 +103,9 @@ public class EnemyHealth : MonoBehaviour
     {
         if (prefabPocion == null) return;
 
-        float probabilidad = Random.value;
-
-        if (probabilidad <= probabilidadDrop)
+        if (Random.value <= probabilidadDrop)
         {
-            Instantiate(
-                prefabPocion,
-                transform.position,
-                Quaternion.identity
-            );
-
+            Instantiate(prefabPocion, transform.position, Quaternion.identity);
             Debug.Log("¡El enemigo ha soltado una poción!");
         }
     }
@@ -122,14 +114,12 @@ public class EnemyHealth : MonoBehaviour
     {
         Debug.Log("EVENTO DE MUERTE EJECUTADO");
 
-        // Posibilidad de soltar una poción
         if (prefabPocion != null && Random.value <= probabilidadDrop)
         {
             Instantiate(prefabPocion, transform.position, Quaternion.identity);
             Debug.Log("¡Poción soltada!");
         }
 
-        // Posibilidad de soltar monedas
         if (prefabMoneda != null && Random.value <= probabilidadMoneda)
         {
             int cantidadDrops = Random.Range(1, 4);
@@ -137,7 +127,6 @@ public class EnemyHealth : MonoBehaviour
             for (int i = 0; i < cantidadDrops; i++)
             {
                 Vector2 posicion = (Vector2)transform.position + Random.insideUnitCircle * 0.3f;
-
                 Instantiate(prefabMoneda, posicion, Quaternion.identity);
             }
 
@@ -151,13 +140,18 @@ public class EnemyHealth : MonoBehaviour
     {
         if (estaMuerto) return;
 
-
         estaMuerto = true;
 
- 
+        // Registrar enemigo derrotado
+        PlayerKillCounter contador = FindFirstObjectByType<PlayerKillCounter>();
 
+        if (contador != null)
+        {
+            contador.RegistrarEnemigoDerrotado();
+        }
 
         if (enemyAI != null) enemyAI.enabled = false;
+
         if (rb != null)
         {
             rb.linearVelocity = Vector2.zero;
@@ -171,10 +165,9 @@ public class EnemyHealth : MonoBehaviour
 
         if (animator != null)
         {
-            // Limpiamos el trigger de dolor por si acaso y lanzamos el de muerte
             animator.ResetTrigger("RecibirGolpe");
             animator.SetTrigger("Morir");
         }
-
     }
 }
+
