@@ -1,0 +1,614 @@
+fileFormatVersion: 2
+guid: 3569e95af82184547bd89edfd02fdc5a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5975813609151017833
+    second: parryDownUp_0
+  - first:
+      213: -8480995647939555706
+    second: parryDownUp_1
+  - first:
+      213: -5915031083245567669
+    second: parryDownUp_2
+  - first:
+      213: 9135164002646973694
+    second: parryDownUp_3
+  - first:
+      213: -2017909439632898538
+    second: parryDownUp_4
+  - first:
+      213: -8441638585369885429
+    second: parryDownUp_5
+  - first:
+      213: -1462972024447350493
+    second: parryDownUp_6
+  - first:
+      213: -6945672229136366018
+    second: parryDownUp_7
+  - first:
+      213: 7203741425675537665
+    second: parryDownUp_8
+  - first:
+      213: -5748513065193116020
+    second: parryDownUp_9
+  - first:
+      213: -3884453602411483833
+    second: parryDownUp_10
+  - first:
+      213: 3910099919588795338
+    second: parryDownUp_11
+  - first:
+      213: -2733216668978550058
+    second: parryDownUp_12
+  - first:
+      213: -7740537798131970251
+    second: parryDownUp_13
+  - first:
+      213: -1543303997840030526
+    second: parryDownUp_14
+  - first:
+      213: 3060972464074337167
+    second: parryDownUp_15
+  - first:
+      213: 6329404155180456567
+    second: parryDownUp_16
+  - first:
+      213: 4795307601948301859
+    second: parryDownUp_17
+  - first:
+      213: -6145443523322138102
+    second: parryDownUp_18
+  - first:
+      213: 7405634335766527838
+    second: parryDownUp_19
+  - first:
+      213: 6648803841232889894
+    second: parryDownUp_20
+  - first:
+      213: -4913232255795906635
+    second: parryDownUp_21
+  - first:
+      213: -1789265478131538669
+    second: parryDownUp_22
+  - first:
+      213: -3165588275627458638
+    second: parryDownUp_23
+  - first:
+      213: 7236358716720323849
+    second: parryDownUp_24
+  - first:
+      213: 3862393640154855835
+    second: parryDownUp_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 350
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: parryDownUp_0
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 447
+        width: 65
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9633469f0da5ee250800000000000000
+      internalID: 5975813609151017833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parryDownUp_1
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 448
+        width: 77
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ecde674637d4a80800000000000000
+      internalID: -8480995647939555706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parryDownUp_2
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 451
+        width: 89
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4101c7a19699eda0800000000000000
+      internalID: -5915031083245567669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parryDownUp_4
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 451
+        width: 121
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61606c55e02fef3e0800000000000000
+      internalID: -2017909439632898538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parryDownUp_5
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 451
+        width: 156
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b050cccae6649da80800000000000000
+      internalID: -8441638585369885429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parryDownUp_6
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 454
+        width: 104
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3294b76e1ba72bbe0800000000000000
+      internalID: -1462972024447350493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parryDownUp_8
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 449
+        width: 93
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d082bd8a4d8f360800000000000000
+      internalID: 7203741425675537665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parryDownUp_9
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 450
+        width: 66
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ee87af2dd2930b0800000000000000
+      internalID: -5748513065193116020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parryDownUp_14
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 99
+        width: 80
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c40e44d035159ae0800000000000000
+      internalID: -1543303997840030526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parryDownUp_15
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 99
+        width: 125
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b27640d32ca7a20800000000000000
+      internalID: 3060972464074337167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parryDownUp_16
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 98
+        width: 83
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a99656b8f86d750800000000000000
+      internalID: 6329404155180456567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parryDownUp_17
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 99
+        width: 127
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32adbda7bda5c8240800000000000000
+      internalID: 4795307601948301859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parryDownUp_19
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 98
+        width: 163
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5fbccf013916c660800000000000000
+      internalID: 7405634335766527838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parryDownUp_20
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 99
+        width: 112
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62860f1eddb454c50800000000000000
+      internalID: 6648803841232889894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parryDownUp_21
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 98
+        width: 91
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b73b467b41b0dbb0800000000000000
+      internalID: -4913232255795906635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parryDownUp_22
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 98
+        width: 75
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315a91f07804b27e0800000000000000
+      internalID: -1789265478131538669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fef49eb16a0e1804fb5e45d8df2496de
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      parryDownUp_0: 5975813609151017833
+      parryDownUp_1: -8480995647939555706
+      parryDownUp_10: -3884453602411483833
+      parryDownUp_11: 3910099919588795338
+      parryDownUp_12: -2733216668978550058
+      parryDownUp_13: -7740537798131970251
+      parryDownUp_14: -1543303997840030526
+      parryDownUp_15: 3060972464074337167
+      parryDownUp_16: 6329404155180456567
+      parryDownUp_17: 4795307601948301859
+      parryDownUp_18: -6145443523322138102
+      parryDownUp_19: 7405634335766527838
+      parryDownUp_2: -5915031083245567669
+      parryDownUp_20: 6648803841232889894
+      parryDownUp_21: -4913232255795906635
+      parryDownUp_22: -1789265478131538669
+      parryDownUp_23: -3165588275627458638
+      parryDownUp_24: 7236358716720323849
+      parryDownUp_25: 3862393640154855835
+      parryDownUp_3: 9135164002646973694
+      parryDownUp_4: -2017909439632898538
+      parryDownUp_5: -8441638585369885429
+      parryDownUp_6: -1462972024447350493
+      parryDownUp_7: -6945672229136366018
+      parryDownUp_8: 7203741425675537665
+      parryDownUp_9: -5748513065193116020
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

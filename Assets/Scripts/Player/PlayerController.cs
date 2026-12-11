@@ -1,6 +1,8 @@
 
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
+using System.Collections;
 
 public class PlayerController : MonoBehaviour
 {
@@ -12,9 +14,28 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float dashDuration = 0.25f;
     [SerializeField] private float dashCooldown = 1f;
 
+    [Header("Estamina")]
+    [SerializeField] private float estaminaMaxima = 100f;
+    [SerializeField] private float costeDash = 25f;
+    [SerializeField] private float regeneracionEstamina = 20f;
+    [SerializeField] private Image barraEstamina;
+
+    [Header("Parry")]
+    [SerializeField] private int danoParry = 20;
+    [SerializeField] private float cooldownParry = 0.5f;
+    [SerializeField] private float duracionParry = 0.55f;
+
+    private float tiempoParryRestante = 0f;
+
+    [Header("Efectos del Parry")]
+    [SerializeField] private float duracionHitStop = 0.08f;
+    [SerializeField] private GameObject efectoParryPrefab;
+    [SerializeField] private AudioClip sonidoParry;
+
+    private float estaminaActual;
+
     private Rigidbody2D rb;
     private PlayerInput playerInput;
-    private SpriteRenderer rbSprite;
     private Animator animator;
     private PlayerHealth playerHealth;
 
@@ -26,16 +47,24 @@ public class PlayerController : MonoBehaviour
     private float tiempoDashRestante = 0f;
     private float tiempoRecarga = 0f;
 
+    private bool estaHaciendoParry = false;
+    private bool ventanaParryActiva = false;
+    private bool parryYaAcertado = false;
+    private float tiempoRecargaParry = 0f;
+
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         playerInput = GetComponent<PlayerInput>();
-        rbSprite = GetComponent<SpriteRenderer>();
         animator = GetComponent<Animator>();
         playerHealth = GetComponent<PlayerHealth>();
 
+        estaminaActual = estaminaMaxima;
+
         animator.SetFloat("Horizontal", 0f);
         animator.SetFloat("Vertical", -1f);
+
+        ActualizarBarraEstamina();
     }
 
     private void OnEnable()
@@ -51,6 +80,9 @@ public class PlayerController : MonoBehaviour
 
         if (playerHealth != null)
             playerHealth.EstablecerInvencibilidadDash(false);
+
+        ventanaParryActiva = false;
+        estaHaciendoParry = false;
     }
 
     private void OnActionTriggered(InputAction.CallbackContext context)
@@ -67,21 +99,36 @@ public class PlayerController : MonoBehaviour
         {
             IniciarDash();
         }
+        else if (context.action.name == "Parry" && context.performed)
+        {
+            IniciarParry();
+        }
     }
+
+    // -------------------------
+    // DASH
+    // -------------------------
 
     private void IniciarDash()
     {
-        if (estaHaciendoDash || tiempoRecarga > 0f)
+        if (estaHaciendoDash || estaHaciendoParry || tiempoRecarga > 0f)
             return;
 
         if (EstaAtacando())
             return;
 
-        // Dirección del dash
+        if (estaminaActual < costeDash)
+            return;
+
         if (movement.sqrMagnitude > 0.01f)
             direccionDash = movement.normalized;
         else
             direccionDash = ultimaDireccion.normalized;
+
+        estaminaActual -= costeDash;
+        estaminaActual = Mathf.Max(0f, estaminaActual);
+
+        ActualizarBarraEstamina();
 
         estaHaciendoDash = true;
         tiempoDashRestante = dashDuration;
@@ -94,9 +141,130 @@ public class PlayerController : MonoBehaviour
         animator.SetTrigger("Dash");
     }
 
+    private void TerminarDash()
+    {
+        estaHaciendoDash = false;
+        tiempoDashRestante = 0f;
+
+        if (playerHealth != null)
+            playerHealth.EstablecerInvencibilidadDash(false);
+
+        rb.linearVelocity = Vector2.zero;
+    }
+
+    // -------------------------
+    // PARRY
+    // -------------------------
+
+    private void IniciarParry()
+    {
+        if (estaHaciendoDash || estaHaciendoParry)
+            return;
+
+        if (EstaAtacando() || tiempoRecargaParry > 0f)
+            return;
+
+        estaHaciendoParry = true;
+        ventanaParryActiva = false;
+        parryYaAcertado = false;
+
+        tiempoRecargaParry = cooldownParry;
+        tiempoParryRestante = duracionParry;
+
+        animator.SetBool("Moviendo", false);
+        animator.SetTrigger("Parry");
+    }
+
+    // Animation Event: colocar en el cuarto sprite
+    public void AbrirVentanaParry()
+    {
+        if (!estaHaciendoParry)
+            return;
+
+        ventanaParryActiva = true;
+        parryYaAcertado = false;
+
+    }
+
+    // Animation Event: colocar al terminar la ventana de parry
+    public void CerrarVentanaParry()
+    {
+        ventanaParryActiva = false;
+
+    }
+
+    // Animation Event: colocar al final de la animación
+    public void TerminarParry()
+    {
+        ventanaParryActiva = false;
+        estaHaciendoParry = false;
+        tiempoParryRestante = 0f;
+
+        movement = Vector2.zero;
+        rb.linearVelocity = Vector2.zero;
+
+        animator.SetBool("Moviendo", false);
+    }
+
+    // Lo llama el hitbox del enemigo cuando toca al jugador
+    public bool IntentarParry(EnemyHealth enemigo)
+    {
+        if (!ventanaParryActiva || parryYaAcertado || enemigo == null)
+            return false;
+
+        parryYaAcertado = true;
+
+        enemigo.RecibirDano(danoParry, transform.position);
+
+        // Calcular el punto del choque entre jugador y enemigo.
+        Vector3 puntoImpacto = Vector3.Lerp(
+            transform.position,
+            enemigo.transform.position,
+            0.5f
+        );
+
+        // Efecto visual.
+        if (efectoParryPrefab != null)
+        {
+            Instantiate(
+                efectoParryPrefab,
+                puntoImpacto,
+                Quaternion.identity
+            );
+        }
+
+        // Sonido.
+        if (sonidoParry != null)
+        {
+            AudioSource.PlayClipAtPoint(sonidoParry, puntoImpacto);
+        }
+
+        // Congelar brevemente la acción.
+        StartCoroutine(HitStop());
+
+        Debug.Log("¡PARRY PERFECTO!");
+
+        return true;
+    }
+
+    private IEnumerator HitStop()
+    {
+        float escalaAnterior = Time.timeScale;
+
+        Time.timeScale = 0f;
+
+        yield return new WaitForSecondsRealtime(duracionHitStop);
+
+        Time.timeScale = escalaAnterior;
+    }
+
+    // -------------------------
+    // ATAQUE DEL JUGADOR
+    // -------------------------
+
     private void EjecutarAtaque()
     {
-        if (estaHaciendoDash)
+        if (estaHaciendoDash || estaHaciendoParry)
             return;
 
         AnimatorStateInfo estadoActual =
@@ -116,6 +284,10 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    // -------------------------
+    // UPDATE
+    // -------------------------
+
     private void Update()
     {
         if (Time.timeScale == 0f)
@@ -123,6 +295,18 @@ public class PlayerController : MonoBehaviour
 
         if (tiempoRecarga > 0f)
             tiempoRecarga -= Time.deltaTime;
+
+        if (tiempoRecargaParry > 0f)
+            tiempoRecargaParry -= Time.deltaTime;
+
+        // Regeneración de estamina
+        if (!estaHaciendoDash && estaminaActual < estaminaMaxima)
+        {
+            estaminaActual += regeneracionEstamina * Time.deltaTime;
+            estaminaActual = Mathf.Min(estaminaActual, estaminaMaxima);
+
+            ActualizarBarraEstamina();
+        }
 
         if (estaHaciendoDash)
         {
@@ -132,6 +316,19 @@ public class PlayerController : MonoBehaviour
                 TerminarDash();
 
             return;
+        }
+
+        if (estaHaciendoParry)
+        {
+            tiempoParryRestante -= Time.deltaTime;
+
+            if (tiempoParryRestante <= 0f)
+            {
+                TerminarParry();
+            }
+
+            if (estaHaciendoParry)
+                return;
         }
 
         bool estaAtacando = EstaAtacando();
@@ -153,6 +350,10 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    // -------------------------
+    // FÍSICAS
+    // -------------------------
+
     private void FixedUpdate()
     {
         if (estaHaciendoDash)
@@ -161,7 +362,7 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
-        if (EstaAtacando())
+        if (estaHaciendoParry || EstaAtacando())
         {
             rb.linearVelocity = Vector2.zero;
             return;
@@ -170,15 +371,17 @@ public class PlayerController : MonoBehaviour
         rb.linearVelocity = movement * speed;
     }
 
-    private void TerminarDash()
+    // -------------------------
+    // ESTAMINA
+    // -------------------------
+
+    private void ActualizarBarraEstamina()
     {
-        estaHaciendoDash = false;
-        tiempoDashRestante = 0f;
-
-        if (playerHealth != null)
-            playerHealth.EstablecerInvencibilidadDash(false);
-
-        rb.linearVelocity = Vector2.zero;
+        if (barraEstamina != null)
+        {
+            barraEstamina.fillAmount =
+                estaminaActual / estaminaMaxima;
+        }
     }
 
     private bool EstaAtacando()

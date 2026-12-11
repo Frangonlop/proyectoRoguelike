@@ -1,4 +1,3 @@
-
 using UnityEngine;
 
 public class EnemyHitbox : MonoBehaviour
@@ -28,17 +27,45 @@ public class EnemyHitbox : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (yaHaGolpeado) return;
+        ComprobarImpacto(collision);
+    }
 
-        if (collision.CompareTag("Player"))
+    private void OnTriggerStay2D(Collider2D collision)
+    {
+        ComprobarImpacto(collision);
+    }
+
+    private void ComprobarImpacto(Collider2D collision)
+    {
+        if (yaHaGolpeado)
+            return;
+
+        PlayerController jugador =
+            collision.GetComponentInParent<PlayerController>();
+
+        if (jugador == null)
+            return;
+
+        EnemyHealth enemigo =
+            GetComponentInParent<EnemyHealth>();
+
+        // Primero intentamos hacer parry.
+        if (jugador.IntentarParry(enemigo))
         {
-            PlayerHealth salud = collision.GetComponent<PlayerHealth>();
+            Debug.Log("PARRY DETECTADO: daño bloqueado.");
+            yaHaGolpeado = true;
+            return;
+        }
 
-            if (salud != null)
-            {
-                salud.RecibirDano(dano, transform.root.position);
-                yaHaGolpeado = true;
-            }
+        // Si no hay parry, aplicamos daño normal.
+        PlayerHealth salud =
+            collision.GetComponentInParent<PlayerHealth>();
+
+        if (salud != null)
+        {
+            Debug.Log("El enemigo ha golpeado al jugador.");
+            salud.RecibirDano(dano, transform.root.position);
+            yaHaGolpeado = true;
         }
     }
 }
