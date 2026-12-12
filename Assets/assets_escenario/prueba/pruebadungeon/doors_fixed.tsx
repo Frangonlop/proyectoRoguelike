@@ -26,9 +26,6 @@
    <frame tileid="72" duration="150"/>
    <frame tileid="102" duration="150"/>
    <frame tileid="132" duration="450"/>
-   <frame tileid="102" duration="150"/>
-   <frame tileid="72" duration="150"/>
-   <frame tileid="42" duration="150"/>
   </animation>
  </tile>
  <tile id="13">
@@ -38,9 +35,6 @@
    <frame tileid="73" duration="150"/>
    <frame tileid="103" duration="150"/>
    <frame tileid="133" duration="450"/>
-   <frame tileid="103" duration="150"/>
-   <frame tileid="73" duration="150"/>
-   <frame tileid="43" duration="150"/>
   </animation>
  </tile>
  <tile id="20">
@@ -68,9 +62,6 @@
    <frame tileid="82" duration="150"/>
    <frame tileid="112" duration="150"/>
    <frame tileid="142" duration="450"/>
-   <frame tileid="112" duration="150"/>
-   <frame tileid="82" duration="150"/>
-   <frame tileid="52" duration="150"/>
   </animation>
  </tile>
  <tile id="23">
@@ -80,9 +71,6 @@
    <frame tileid="83" duration="150"/>
    <frame tileid="113" duration="150"/>
    <frame tileid="143" duration="450"/>
-   <frame tileid="113" duration="150"/>
-   <frame tileid="83" duration="150"/>
-   <frame tileid="53" duration="150"/>
   </animation>
  </tile>
 </tileset>
