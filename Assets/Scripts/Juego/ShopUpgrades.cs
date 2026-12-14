@@ -8,10 +8,12 @@ public class ShopUpgrades : MonoBehaviour
     [SerializeField] private PlayerCoins playerCoins;
     [SerializeField] private PlayerHealth playerHealth;
     [SerializeField] private SwordHitbox swordHitbox;
+    [SerializeField] private PlayerController playerController;
 
     [Header("UI")]
     [SerializeField] private TMP_Text healthPriceText;
     [SerializeField] private TMP_Text damagePriceText;
+    [SerializeField] private TMP_Text speedPriceText;
 
     [Header("Health Upgrade")]
     [SerializeField] private int healthPrice = 100;
@@ -25,19 +27,36 @@ public class ShopUpgrades : MonoBehaviour
     [SerializeField] private int damagePriceIncrease = 50;
     [SerializeField] private int maxDamagePurchases = 4;
 
+    [Header("Wind Boots Upgrade")]
+    [SerializeField] private int speedPrice = 150;
+    [SerializeField] private int speedPriceIncrease = 50;
+    [SerializeField] private float speedIncrease = 0.10f;
+    [SerializeField] private int maxSpeedPurchases = 3;
+
+    [Header("Shop Buttons")]
+    [SerializeField] private GameObject healthBuyButton;
+    [SerializeField] private GameObject damageBuyButton;
+    [SerializeField] private GameObject speedBuyButton;
+
     private int currentHealthPrice;
     private int currentDamagePrice;
+    private int currentSpeedPrice;
 
     private int healthPurchases = 0;
     private int damagePurchases = 0;
+    private int speedPurchases = 0;
 
     private void Start()
     {
         currentHealthPrice = healthPrice;
         currentDamagePrice = damagePrice;
+        currentSpeedPrice = speedPrice;
 
         ActualizarPrecioVida();
         ActualizarPrecioDano();
+        ActualizarPrecioVelocidad();
+
+        ActualizarBotonesCompra();
     }
 
     public void BuyMaxHealth()
@@ -57,6 +76,7 @@ public class ShopUpgrades : MonoBehaviour
                 currentHealthPrice += healthPriceIncrease;
 
             ActualizarPrecioVida();
+            ActualizarBotonesCompra();
 
             if (GameSaveManager.Instance != null)
             {
@@ -92,6 +112,7 @@ public class ShopUpgrades : MonoBehaviour
                 currentDamagePrice += damagePriceIncrease;
 
             ActualizarPrecioDano();
+            ActualizarBotonesCompra();
 
             if (GameSaveManager.Instance != null)
             {
@@ -102,7 +123,40 @@ public class ShopUpgrades : MonoBehaviour
 
                 GameSaveManager.Instance.GuardarPartida();
             }
+
             Debug.Log("¡Mejora de daño comprada!");
+        }
+        else
+        {
+            Debug.Log("¡No tienes suficientes monedas!");
+        }
+    }
+
+    public void BuyWindBoots()
+    {
+        if (speedPurchases >= maxSpeedPurchases)
+            return;
+
+        if (playerCoins == null || playerController == null)
+            return;
+
+        if (playerCoins.SpendCoins(currentSpeedPrice))
+        {
+            speedPurchases++;
+
+            playerController.AplicarNivelBotas(
+                speedPurchases,
+                speedIncrease
+            );
+
+            if (speedPurchases < maxSpeedPurchases)
+                currentSpeedPrice += speedPriceIncrease;
+
+            ActualizarPrecioVelocidad();
+            ActualizarBotonesCompra();
+
+            Debug.Log("¡Botas del Viento nivel " +
+                      speedPurchases + " compradas!");
         }
         else
         {
@@ -128,15 +182,65 @@ public class ShopUpgrades : MonoBehaviour
             : currentDamagePrice + " monedas";
     }
 
+    private void ActualizarPrecioVelocidad()
+    {
+        if (speedPriceText == null) return;
+
+        speedPriceText.text = speedPurchases >= maxSpeedPurchases
+            ? "AGOTADO"
+            : currentSpeedPrice + " monedas";
+    }
+
     public void CargarMejoras(int comprasVida, int comprasDano)
     {
-        healthPurchases = Mathf.Clamp(comprasVida, 0, maxHealthPurchases);
-        damagePurchases = Mathf.Clamp(comprasDano, 0, maxDamagePurchases);
+        CargarMejoras(comprasVida, comprasDano, 0);
+    }
 
-        currentHealthPrice = healthPrice + healthPurchases * healthPriceIncrease;
-        currentDamagePrice = damagePrice + damagePurchases * damagePriceIncrease;
+    public void CargarMejoras(
+        int comprasVida,
+        int comprasDano,
+        int comprasVelocidad)
+    {
+        healthPurchases = Mathf.Clamp(
+            comprasVida, 0, maxHealthPurchases);
+
+        damagePurchases = Mathf.Clamp(
+            comprasDano, 0, maxDamagePurchases);
+
+        speedPurchases = Mathf.Clamp(
+            comprasVelocidad, 0, maxSpeedPurchases);
+
+        currentHealthPrice =
+            healthPrice + healthPurchases * healthPriceIncrease;
+
+        currentDamagePrice =
+            damagePrice + damagePurchases * damagePriceIncrease;
+
+        currentSpeedPrice =
+            speedPrice + speedPurchases * speedPriceIncrease;
+
+        if (playerController != null)
+        {
+            playerController.AplicarNivelBotas(
+                speedPurchases,
+                speedIncrease
+            );
+        }
 
         ActualizarPrecioVida();
         ActualizarPrecioDano();
+        ActualizarPrecioVelocidad();
+        ActualizarBotonesCompra();
+    }
+    private void ActualizarBotonesCompra()
+    {
+        if (healthBuyButton != null)
+            healthBuyButton.SetActive(healthPurchases < maxHealthPurchases);
+
+        if (damageBuyButton != null)
+            damageBuyButton.SetActive(damagePurchases < maxDamagePurchases);
+
+        if (speedBuyButton != null)
+            speedBuyButton.SetActive(speedPurchases < maxSpeedPurchases);
     }
 }
