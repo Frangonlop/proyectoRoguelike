@@ -15,16 +15,35 @@ public class PlayerSaveLoader : MonoBehaviour
 
         GameSaveData datos = GameSaveManager.Instance.saveData;
 
-        playerHealth.CargarDatos(
-            datos.maxHealth,
-            datos.currentHealth
-        );
+        if (playerHealth != null)
+        {
+            playerHealth.CargarDatos(
+                datos.maxHealth,
+                datos.currentHealth
+            );
+        }
 
-        swordHitbox.CargarDano(datos.swordDamage);
+        if (swordHitbox != null)
+            swordHitbox.CargarDano(datos.swordDamage);
 
-        shopUpgrades.CargarMejoras(
-            datos.healthUpgrades,
-            datos.damageUpgrades
-        );
+        if (shopUpgrades != null)
+        {
+            shopUpgrades.CargarMejoras(
+                datos.healthUpgrades,
+                datos.damageUpgrades,
+                datos.speedUpgrades
+            );
+        }
+
+        // Recuperar posición del jugador
+        if (!string.IsNullOrEmpty(datos.currentScene) &&
+            datos.currentScene == UnityEngine.SceneManagement.SceneManager.GetActiveScene().name)
+        {
+            transform.position = new Vector3(
+                datos.playerPositionX,
+                datos.playerPositionY,
+                transform.position.z
+            );
+        }
     }
 }

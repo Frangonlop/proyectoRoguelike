@@ -17,8 +17,15 @@ public class GameSaveData
     public int swordDamage = 20;
     public int damageUpgrades = 0;
 
+    [Header("Velocidad")]
+    public int speedUpgrades = 0;
+
     [Header("Progreso")]
     public float bestTime = 0f;
     public int unlockedLevel = 1;
+
+    [Header("Continuar partida")]
     public string currentScene = "";
+    public float playerPositionX;
+    public float playerPositionY;
 }

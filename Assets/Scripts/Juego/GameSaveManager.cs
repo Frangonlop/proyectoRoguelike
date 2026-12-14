@@ -1,5 +1,6 @@
 
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using System.IO;
 
 public class GameSaveManager : MonoBehaviour
@@ -32,10 +33,23 @@ public class GameSaveManager : MonoBehaviour
     public void GuardarPartida()
     {
         string json = JsonUtility.ToJson(saveData, true);
-
         File.WriteAllText(savePath, json);
 
         Debug.Log("Partida guardada en: " + savePath);
+    }
+
+    public void GuardarEstadoJugador(Transform jugador)
+    {
+        if (jugador == null) return;
+
+        saveData.currentScene = SceneManager.GetActiveScene().name;
+        saveData.playerPositionX = jugador.position.x;
+        saveData.playerPositionY = jugador.position.y;
+
+        GuardarPartida();
+
+        Debug.Log("Escena guardada: " + saveData.currentScene);
+        Debug.Log("Posición guardada: " + jugador.position);
     }
 
     public void CargarPartida()
@@ -48,8 +62,10 @@ public class GameSaveManager : MonoBehaviour
         }
 
         string json = File.ReadAllText(savePath);
-
         saveData = JsonUtility.FromJson<GameSaveData>(json);
+
+        if (saveData == null)
+            saveData = new GameSaveData();
 
         Debug.Log("Partida cargada correctamente.");
     }
@@ -62,9 +78,7 @@ public class GameSaveManager : MonoBehaviour
     public void BorrarPartida()
     {
         if (File.Exists(savePath))
-        {
             File.Delete(savePath);
-        }
 
         saveData = new GameSaveData();
 

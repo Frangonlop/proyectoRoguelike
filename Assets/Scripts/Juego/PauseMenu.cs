@@ -8,6 +8,9 @@ public class PauseMenu : MonoBehaviour
     [Header("Interfaz")]
     [SerializeField] private GameObject panelPausa;
 
+    [Header("Jugador")]
+    [SerializeField] private Transform jugador;
+
     private bool estaPausado = false;
     private float escalaTiempoAnterior = 1f;
 
@@ -57,12 +60,22 @@ public class PauseMenu : MonoBehaviour
 
     public void VolverAlMenu()
     {
+        if (GameSaveManager.Instance != null && jugador != null)
+        {
+            GameSaveManager.Instance.GuardarEstadoJugador(jugador);
+        }
+
         Time.timeScale = 1f;
         SceneManager.LoadScene("MainMenu");
     }
 
     public void SalirDelJuego()
     {
+        if (GameSaveManager.Instance != null && jugador != null)
+        {
+            GameSaveManager.Instance.GuardarEstadoJugador(jugador);
+        }
+
         Time.timeScale = 1f;
         Application.Quit();
     }

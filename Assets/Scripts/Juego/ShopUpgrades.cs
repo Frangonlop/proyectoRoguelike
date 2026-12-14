@@ -152,6 +152,12 @@ public class ShopUpgrades : MonoBehaviour
             if (speedPurchases < maxSpeedPurchases)
                 currentSpeedPrice += speedPriceIncrease;
 
+            if (GameSaveManager.Instance != null)
+            {
+                GameSaveManager.Instance.saveData.speedUpgrades = speedPurchases;
+                GameSaveManager.Instance.GuardarPartida();
+            }
+
             ActualizarPrecioVelocidad();
             ActualizarBotonesCompra();
 
