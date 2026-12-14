@@ -4410,8 +4410,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 0
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 2698dca299907a6458640095f7fbf33f, type: 2}
+  m_sharedMaterial: {fileID: 5463897652031606815, guid: 2698dca299907a6458640095f7fbf33f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4962,8 +4962,10 @@ MonoBehaviour:
   playerCoins: {fileID: 2089584091}
   playerHealth: {fileID: 2089584084}
   swordHitbox: {fileID: 422658643}
+  playerController: {fileID: 0}
   healthPriceText: {fileID: 139716435}
   damagePriceText: {fileID: 453463166}
+  speedPriceText: {fileID: 0}
   healthPrice: 100
   healthAmount: 20
   healthPriceIncrease: 50
@@ -4972,6 +4974,13 @@ MonoBehaviour:
   damageAmount: 5
   damagePriceIncrease: 50
   maxDamagePurchases: 4
+  speedPrice: 150
+  speedPriceIncrease: 50
+  speedIncrease: 0.1
+  maxSpeedPurchases: 3
+  healthBuyButton: {fileID: 0}
+  damageBuyButton: {fileID: 0}
+  speedBuyButton: {fileID: 0}
 --- !u!1 &1870507046
 GameObject:
   m_ObjectHideFlags: 0
@@ -5512,7 +5521,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 2407891850248247134, guid: b25965d6987474a4b8430211837178f9, type: 3}
   m_PrefabInstance: {fileID: 5222532128486970999}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5222532128486971000}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1e2ea5a79ed588c45895a5060b81c961, type: 3}
@@ -5523,7 +5532,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4295290231885885046, guid: b25965d6987474a4b8430211837178f9, type: 3}
   m_PrefabInstance: {fileID: 5222532128486970999}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5222532128486971000}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 23924ed0eb7c1b249a78d8fdfc9068b6, type: 3}
@@ -5778,10 +5787,6 @@ PrefabInstance:
       propertyPath: barraEstamina
       value: 
       objectReference: {fileID: 516667370}
-    - target: {fileID: 1345013470306617217, guid: b25965d6987474a4b8430211837178f9, type: 3}
-      propertyPath: efectoParryPrefab
-      value: 
-      objectReference: {fileID: 8267006841392115107, guid: df3a27eb368bc2d48be45d8f67b4af48, type: 3}
     - target: {fileID: 2407891850248247134, guid: b25965d6987474a4b8430211837178f9, type: 3}
       propertyPath: barraVida
       value: 
@@ -5798,10 +5803,6 @@ PrefabInstance:
       propertyPath: shopUpgrades
       value: 
       objectReference: {fileID: 1857057150}
-    - target: {fileID: 4616695239947240699, guid: b25965d6987474a4b8430211837178f9, type: 3}
-      propertyPath: m_SortingOrder
-      value: 50
-      objectReference: {fileID: 0}
     - target: {fileID: 6406850630242118124, guid: b25965d6987474a4b8430211837178f9, type: 3}
       propertyPath: m_Name
       value: Player
@@ -5809,177 +5810,8 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 6406850630242118124, guid: b25965d6987474a4b8430211837178f9, type: 3}
-      insertIndex: 9
-      addedObject: {fileID: 5222532128486971001}
-    - targetCorrespondingSourceObject: {fileID: 6406850630242118124, guid: b25965d6987474a4b8430211837178f9, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 5222532128486971004}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b25965d6987474a4b8430211837178f9, type: 3}
---- !u!1 &5222532128486971000 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6406850630242118124, guid: b25965d6987474a4b8430211837178f9, type: 3}
-  m_PrefabInstance: {fileID: 5222532128486970999}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &5222532128486971001
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5222532128486971000}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2bb1c12ce6bc8ed49b515a9f40ec67c7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerKillCounter
---- !u!70 &5222532128486971002 stripped
-CapsuleCollider2D:
-  m_CorrespondingSourceObject: {fileID: 2286875729038725346, guid: b25965d6987474a4b8430211837178f9, type: 3}
-  m_PrefabInstance: {fileID: 5222532128486970999}
-  m_PrefabAsset: {fileID: 0}
---- !u!212 &5222532128486971003 stripped
-SpriteRenderer:
-  m_CorrespondingSourceObject: {fileID: 4616695239947240699, guid: b25965d6987474a4b8430211837178f9, type: 3}
-  m_PrefabInstance: {fileID: 5222532128486970999}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &5222532128486971004
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5222532128486971000}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.ShadowCaster2D
-  m_ShadowGroup: 0
-  m_Priority: 50
-  m_ComponentVersion: 6
-  m_HasRenderer: 1
-  m_UseRendererSilhouette: 1
-  m_CastsShadows: 1
-  m_SelfShadows: 0
-  m_AlphaCutoff: 0.1
-  m_ApplyToSortingLayers: 00000000i
-  m_ShapePath:
-  - {x: -0.105, y: -0.18, z: 0}
-  - {x: -0.105, y: 0.18, z: 0}
-  - {x: 0.105, y: 0.18, z: 0}
-  - {x: 0.105, y: -0.18, z: 0}
-  m_ShapePathHash: 0
-  m_InstanceId: 0
-  m_ShadowShape2DComponent: {fileID: 5222532128486971003}
-  m_ShadowShape2DProvider:
-    rid: 2492742628366090351
-  m_ShadowCastingSource: 2
-  m_ShadowMesh:
-    rid: 2492742628366090352
-  m_CastingOption: 0
-  m_PreviousTrimEdge: 0.05
-  m_PreviousEdgeProcessing: 1
-  m_PreviousShadowCastingSource: 2
-  m_PreviousShadowShape2DSource: {fileID: 5222532128486971003}
-  m_PreviousShadowShape2DProviderHash: -646221079
-  m_SelectionSources:
-    rid: 2492742628366090353
-  references:
-    version: 2
-    RefIds:
-    - rid: -2
-      type: {class: , ns: , asm: }
-    - rid: 2492742628366090351
-      type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
-      data: 
-    - rid: 2492742628366090352
-      type: {class: ShadowMesh2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
-      data:
-        m_Vertices:
-        - position: {x: 0.054992676, y: 0.12998962, z: 0}
-          tangent: {x: -1, y: 0, z: -0.054992676, w: 0.12998962}
-        - position: {x: -0.054992676, y: 0.12998962, z: 0}
-          tangent: {x: -1, y: 0, z: -0.054992676, w: -0.12998962}
-        - position: {x: -0.054992676, y: -0.12998962, z: 0}
-          tangent: {x: -1, y: 0, z: 0.054992676, w: -0.12998962}
-        - position: {x: 0.054992676, y: -0.12998962, z: 0}
-          tangent: {x: -1, y: 0, z: 0.054992676, w: 0.12998962}
-        - position: {x: 0.054992676, y: 0.12998962, z: 0}
-          tangent: {x: 0, y: 0, z: -0.054992676, w: 0.12998962}
-        - position: {x: -0.054992676, y: 0.12998962, z: 0}
-          tangent: {x: 0, y: 0, z: 0.054992676, w: 0.12998962}
-        - position: {x: 0.054992676, y: 0.12998962, z: 0}
-          tangent: {x: 1, y: 0, z: 0.054992676, w: -0.12998962}
-        - position: {x: 0.054992676, y: 0.12998962, z: 0}
-          tangent: {x: 3, y: 0, z: -0.054992676, w: -0.12998962}
-        - position: {x: -0.054992676, y: 0.12998962, z: 0}
-          tangent: {x: 0, y: 0, z: -0.054992676, w: -0.12998962}
-        - position: {x: -0.054992676, y: -0.12998962, z: 0}
-          tangent: {x: 0, y: 0, z: -0.054992676, w: 0.12998962}
-        - position: {x: -0.054992676, y: 0.12998962, z: 0}
-          tangent: {x: 1, y: 0, z: 0.054992676, w: 0.12998962}
-        - position: {x: -0.054992676, y: 0.12998962, z: 0}
-          tangent: {x: 3, y: 0, z: 0.054992676, w: -0.12998962}
-        - position: {x: -0.054992676, y: -0.12998962, z: 0}
-          tangent: {x: 0, y: 0, z: 0.054992676, w: -0.12998962}
-        - position: {x: 0.054992676, y: -0.12998962, z: 0}
-          tangent: {x: 0, y: 0, z: -0.054992676, w: -0.12998962}
-        - position: {x: -0.054992676, y: -0.12998962, z: 0}
-          tangent: {x: 1, y: 0, z: -0.054992676, w: 0.12998962}
-        - position: {x: -0.054992676, y: -0.12998962, z: 0}
-          tangent: {x: 3, y: 0, z: 0.054992676, w: 0.12998962}
-        - position: {x: 0.054992676, y: -0.12998962, z: 0}
-          tangent: {x: 0, y: 0, z: 0.054992676, w: 0.12998962}
-        - position: {x: 0.054992676, y: 0.12998962, z: 0}
-          tangent: {x: 0, y: 0, z: 0.054992676, w: -0.12998962}
-        - position: {x: 0.054992676, y: -0.12998962, z: 0}
-          tangent: {x: 1, y: 0, z: -0.054992676, w: -0.12998962}
-        - position: {x: 0.054992676, y: -0.12998962, z: 0}
-          tangent: {x: 3, y: 0, z: -0.054992676, w: 0.12998962}
-        m_Indices: 000000000400000005000000050000000100000000000000010000000800000009000000090000000200000001000000020000000c0000000d0000000d0000000300000002000000030000001000000011000000110000000000000003000000000000000600000007000000010000000a0000000b000000020000000e0000000f000000030000001200000013000000i
-        m_IsTransformable: 1
-        m_LocalBounds:
-          m_Center: {x: 0, y: 0, z: 0}
-          m_Extent: {x: 0.054992676, y: 0.12998962, z: 0}
-        m_EdgeProcessing: 1
-        m_TrimEdge: 0.05
-        m_FlipX: 0
-        m_FlipY: 0
-        m_InitialTrim: 0.05
-    - rid: 2492742628366090353
-      type: {class: Shadow2DProviderSources, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
-      data:
-        m_SelectedHashCode: 0
-        m_SelectedSource:
-          rid: -2
-        m_Provider2DCache:
-          rid: 2492742628366090354
-    - rid: 2492742628366090354
-      type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.ShadowShape2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
-      data:
-        m_Cache:
-        - m_Key:
-            m_TypeName: ShadowShape2DProvider_Collider2D
-            m_Component: {fileID: 5222532128486971002}
-            m_UsesComponent: 1
-          m_Value:
-            m_Provider:
-              rid: 2492742628366090355
-        - m_Key:
-            m_TypeName: ShadowShape2DProvider_SpriteRenderer
-            m_Component: {fileID: 5222532128486971003}
-            m_UsesComponent: 1
-          m_Value:
-            m_Provider:
-              rid: 2492742628366090356
-    - rid: 2492742628366090355
-      type: {class: ShadowShape2DProvider_Collider2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
-      data: 
-    - rid: 2492742628366090356
-      type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
-      data: 
 --- !u!1001 &5493258050962267577
 PrefabInstance:
   m_ObjectHideFlags: 0

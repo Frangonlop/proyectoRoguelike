@@ -33,6 +33,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private AudioClip sonidoParry;
 
     private float estaminaActual;
+    private float velocidadBase;
 
     private Rigidbody2D rb;
     private PlayerInput playerInput;
@@ -58,6 +59,7 @@ public class PlayerController : MonoBehaviour
         playerInput = GetComponent<PlayerInput>();
         animator = GetComponent<Animator>();
         playerHealth = GetComponent<PlayerHealth>();
+        velocidadBase = speed;
 
         estaminaActual = estaminaMaxima;
 
@@ -391,5 +393,13 @@ public class PlayerController : MonoBehaviour
 
         return estadoActual.IsName("Attack1") ||
                estadoActual.IsName("Attack2");
+    }
+
+    public void AplicarNivelBotas(int nivel, float porcentajePorNivel)
+    {
+        speed = velocidadBase * (1f + nivel * porcentajePorNivel);
+
+        Debug.Log("Nivel de botas: " + nivel +
+                  " | Velocidad actual: " + speed);
     }
 }
