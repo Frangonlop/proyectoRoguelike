@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: 5d07d309554e74e4db6aeeaa4589ec2e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -64726677755875349
+    second: Emblema pixelado de pentagrama rojo_0
+  - first:
+      213: 3893746875851958786
+    second: Emblema pixelado de pentagrama rojo_1
+  - first:
+      213: -3408094401646597093
+    second: Emblema pixelado de pentagrama rojo_2
+  - first:
+      213: 8031344985231671819
+    second: Emblema pixelado de pentagrama rojo_3
+  - first:
+      213: -6244261651353382052
+    second: Emblema pixelado de pentagrama rojo_4
+  - first:
+      213: 8858432467631620987
+    second: Emblema pixelado de pentagrama rojo_5
+  - first:
+      213: 2458687809742643239
+    second: Emblema pixelado de pentagrama rojo_6
+  - first:
+      213: -3684681398987175052
+    second: Emblema pixelado de pentagrama rojo_7
+  - first:
+      213: -7724683783507359169
+    second: Emblema pixelado de pentagrama rojo_8
+  - first:
+      213: -3358850509408841230
+    second: Emblema pixelado de pentagrama rojo_9
+  - first:
+      213: 351897607078973570
+    second: Emblema pixelado de pentagrama rojo_10
+  - first:
+      213: 2379530204069615047
+    second: Emblema pixelado de pentagrama rojo_11
+  - first:
+      213: -2345363845318707016
+    second: Emblema pixelado de pentagrama rojo_12
+  - first:
+      213: 1135660472579041584
+    second: Emblema pixelado de pentagrama rojo_13
+  - first:
+      213: -1860103357673955500
+    second: Emblema pixelado de pentagrama rojo_14
+  - first:
+      213: 1450902556931640890
+    second: Emblema pixelado de pentagrama rojo_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Emblema pixelado de pentagrama rojo_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 14
+        width: 1293
+        height: 1169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: befaed4fd6b0a1ff0800000000000000
+      internalID: -64726677755875349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emblema pixelado de pentagrama rojo_1
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 912
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a6174572e590630800000000000000
+      internalID: 3893746875851958786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emblema pixelado de pentagrama rojo_2
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 848
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c6bd4d23404b0d0800000000000000
+      internalID: -3408094401646597093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emblema pixelado de pentagrama rojo_3
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 809
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02495156b1157f60800000000000000
+      internalID: 8031344985231671819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emblema pixelado de pentagrama rojo_4
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 712
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53dc729c1de759a0800000000000000
+      internalID: -6244261651353382052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emblema pixelado de pentagrama rojo_5
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 659
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7348f335697fea70800000000000000
+      internalID: 8858432467631620987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emblema pixelado de pentagrama rojo_6
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 515
+        width: 7
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7202b4949830f1220800000000000000
+      internalID: 2458687809742643239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emblema pixelado de pentagrama rojo_7
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 574
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b41e63ac16ddcc0800000000000000
+      internalID: -3684681398987175052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emblema pixelado de pentagrama rojo_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 354
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ac2d9a6096cc490800000000000000
+      internalID: -7724683783507359169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emblema pixelado de pentagrama rojo_9
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 173
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1db05f147f261d0800000000000000
+      internalID: -3358850509408841230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emblema pixelado de pentagrama rojo_10
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 66
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280904b520132e400800000000000000
+      internalID: 351897607078973570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emblema pixelado de pentagrama rojo_11
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 74
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5d1e10d1ac50120800000000000000
+      internalID: 2379530204069615047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emblema pixelado de pentagrama rojo_12
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 23
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8fbba4208937fd0800000000000000
+      internalID: -2345363845318707016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emblema pixelado de pentagrama rojo_13
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 20
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039a68dce2da2cf00800000000000000
+      internalID: 1135660472579041584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emblema pixelado de pentagrama rojo_14
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 21
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f1558f9d59f26e0800000000000000
+      internalID: -1860103357673955500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Emblema pixelado de pentagrama rojo_15
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 27
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ecd953034a22410800000000000000
+      internalID: 1450902556931640890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Emblema pixelado de pentagrama rojo_0: -64726677755875349
+      Emblema pixelado de pentagrama rojo_1: 3893746875851958786
+      Emblema pixelado de pentagrama rojo_10: 351897607078973570
+      Emblema pixelado de pentagrama rojo_11: 2379530204069615047
+      Emblema pixelado de pentagrama rojo_12: -2345363845318707016
+      Emblema pixelado de pentagrama rojo_13: 1135660472579041584
+      Emblema pixelado de pentagrama rojo_14: -1860103357673955500
+      Emblema pixelado de pentagrama rojo_15: 1450902556931640890
+      Emblema pixelado de pentagrama rojo_2: -3408094401646597093
+      Emblema pixelado de pentagrama rojo_3: 8031344985231671819
+      Emblema pixelado de pentagrama rojo_4: -6244261651353382052
+      Emblema pixelado de pentagrama rojo_5: 8858432467631620987
+      Emblema pixelado de pentagrama rojo_6: 2458687809742643239
+      Emblema pixelado de pentagrama rojo_7: -3684681398987175052
+      Emblema pixelado de pentagrama rojo_8: -7724683783507359169
+      Emblema pixelado de pentagrama rojo_9: -3358850509408841230
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
