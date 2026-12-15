@@ -30,7 +30,6 @@ public class PlayerController : MonoBehaviour
     [Header("Efectos del Parry")]
     [SerializeField] private float duracionHitStop = 0.08f;
     [SerializeField] private GameObject efectoParryPrefab;
-    [SerializeField] private AudioClip sonidoParry;
 
     private float estaminaActual;
     private float velocidadBase;
@@ -59,8 +58,8 @@ public class PlayerController : MonoBehaviour
         playerInput = GetComponent<PlayerInput>();
         animator = GetComponent<Animator>();
         playerHealth = GetComponent<PlayerHealth>();
-        velocidadBase = speed;
 
+        velocidadBase = speed;
         estaminaActual = estaminaMaxima;
 
         animator.SetFloat("Horizontal", 0f);
@@ -108,6 +107,27 @@ public class PlayerController : MonoBehaviour
     }
 
     // -------------------------
+    // SONIDOS DEL JUGADOR
+    // -------------------------
+
+    // Animation Event: momento del impacto de espada.
+    public void SonidoGolpeEspada()
+    {
+        if (AudioManager.Instance != null)
+            AudioManager.Instance.ReproducirGolpeEspada();
+    }
+
+    // Animation Event: contacto del pie con el suelo.
+    public void SonidoPasos()
+    {
+        if (estaHaciendoDash || estaHaciendoParry)
+            return;
+
+        if (AudioManager.Instance != null)
+            AudioManager.Instance.ReproducirPasos();
+    }
+
+    // -------------------------
     // DASH
     // -------------------------
 
@@ -138,6 +158,9 @@ public class PlayerController : MonoBehaviour
 
         if (playerHealth != null)
             playerHealth.EstablecerInvencibilidadDash(true);
+
+        if (AudioManager.Instance != null)
+            AudioManager.Instance.ReproducirDash();
 
         animator.SetBool("Moviendo", false);
         animator.SetTrigger("Dash");
@@ -177,7 +200,7 @@ public class PlayerController : MonoBehaviour
         animator.SetTrigger("Parry");
     }
 
-    // Animation Event: colocar en el cuarto sprite
+    // Animation Event: abrir ventana de parry.
     public void AbrirVentanaParry()
     {
         if (!estaHaciendoParry)
@@ -185,17 +208,15 @@ public class PlayerController : MonoBehaviour
 
         ventanaParryActiva = true;
         parryYaAcertado = false;
-
     }
 
-    // Animation Event: colocar al terminar la ventana de parry
+    // Animation Event: cerrar ventana de parry.
     public void CerrarVentanaParry()
     {
         ventanaParryActiva = false;
-
     }
 
-    // Animation Event: colocar al final de la animación
+    // Animation Event: terminar animación de parry.
     public void TerminarParry()
     {
         ventanaParryActiva = false;
@@ -208,7 +229,7 @@ public class PlayerController : MonoBehaviour
         animator.SetBool("Moviendo", false);
     }
 
-    // Lo llama el hitbox del enemigo cuando toca al jugador
+    // Lo llama EnemyHitbox cuando toca al jugador.
     public bool IntentarParry(EnemyHealth enemigo)
     {
         if (!ventanaParryActiva || parryYaAcertado || enemigo == null)
@@ -218,7 +239,6 @@ public class PlayerController : MonoBehaviour
 
         enemigo.RecibirDano(danoParry, transform.position);
 
-        // Calcular el punto del choque entre jugador y enemigo.
         Vector3 puntoImpacto = Vector3.Lerp(
             transform.position,
             enemigo.transform.position,
@@ -235,11 +255,9 @@ public class PlayerController : MonoBehaviour
             );
         }
 
-        // Sonido.
-        if (sonidoParry != null)
-        {
-            AudioSource.PlayClipAtPoint(sonidoParry, puntoImpacto);
-        }
+        // Sonido de parry perfecto.
+        if (AudioManager.Instance != null)
+            AudioManager.Instance.ReproducirParry();
 
         // Congelar brevemente la acción.
         StartCoroutine(HitStop());
@@ -301,7 +319,7 @@ public class PlayerController : MonoBehaviour
         if (tiempoRecargaParry > 0f)
             tiempoRecargaParry -= Time.deltaTime;
 
-        // Regeneración de estamina
+        // Regeneración de estamina.
         if (!estaHaciendoDash && estaminaActual < estaminaMaxima)
         {
             estaminaActual += regeneracionEstamina * Time.deltaTime;
@@ -325,9 +343,7 @@ public class PlayerController : MonoBehaviour
             tiempoParryRestante -= Time.deltaTime;
 
             if (tiempoParryRestante <= 0f)
-            {
                 TerminarParry();
-            }
 
             if (estaHaciendoParry)
                 return;
@@ -336,9 +352,7 @@ public class PlayerController : MonoBehaviour
         bool estaAtacando = EstaAtacando();
 
         if (movement.sqrMagnitude > 0.01f)
-        {
             ultimaDireccion = movement.normalized;
-        }
 
         bool estaMoviendo =
             movement.sqrMagnitude > 0.01f && !estaAtacando;
@@ -394,6 +408,10 @@ public class PlayerController : MonoBehaviour
         return estadoActual.IsName("Attack1") ||
                estadoActual.IsName("Attack2");
     }
+
+    // -------------------------
+    // MEJORAS
+    // -------------------------
 
     public void AplicarNivelBotas(int nivel, float porcentajePorNivel)
     {

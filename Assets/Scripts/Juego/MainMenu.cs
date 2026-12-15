@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -9,7 +8,6 @@ public class MainMenu : MonoBehaviour
 
     [Header("Interfaz")]
     [SerializeField] private GameObject panelOpciones;
-
     [SerializeField] private GameObject botonContinuar;
 
     private void Start()
@@ -19,32 +17,40 @@ public class MainMenu : MonoBehaviour
         if (panelOpciones != null)
             panelOpciones.SetActive(false);
 
+        ActualizarBotonContinuar();
+    }
+
+    private void ActualizarBotonContinuar()
+    {
+        bool existePartida =
+            GameSaveManager.Instance != null &&
+            GameSaveManager.Instance.ExistePartida();
+
         if (botonContinuar != null)
-        {
-            botonContinuar.SetActive(
-                GameSaveManager.Instance != null &&
-                GameSaveManager.Instance.ExistePartida()
-            );
-        }
+            botonContinuar.SetActive(existePartida);
     }
 
     public void NuevaPartida()
     {
         if (GameSaveManager.Instance != null)
-        {
             GameSaveManager.Instance.BorrarPartida();
-        }
 
         SceneManager.LoadScene(nombreEscenaJuego);
     }
 
     public void ContinuarPartida()
     {
-        if (GameSaveManager.Instance != null &&
-            GameSaveManager.Instance.ExistePartida())
-        {
-            SceneManager.LoadScene(nombreEscenaJuego);
-        }
+        if (GameSaveManager.Instance == null ||
+            !GameSaveManager.Instance.ExistePartida())
+            return;
+
+        string escenaGuardada =
+            GameSaveManager.Instance.saveData.currentScene;
+
+        if (string.IsNullOrEmpty(escenaGuardada))
+            escenaGuardada = nombreEscenaJuego;
+
+        SceneManager.LoadScene(escenaGuardada);
     }
 
     public void AbrirOpciones()

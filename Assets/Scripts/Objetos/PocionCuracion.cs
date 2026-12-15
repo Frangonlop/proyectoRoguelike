@@ -16,6 +16,12 @@ public class PocionCuracion : MonoBehaviour
 
         saludJugador.Curar(cantidadCuracion);
 
+        // Sonido al recoger la poción
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.ReproducirPocion();
+        }
+
         Destroy(gameObject);
     }
 }

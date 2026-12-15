@@ -128,7 +128,7 @@ Transform:
   m_GameObject: {fileID: 6406850630242118124}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 52.06, y: 8.54, z: 0}
+  m_LocalPosition: {x: 48.97665, y: 7.64494, z: 0}
   m_LocalScale: {x: 5.1370273, y: 5.1370273, z: 5.1370273}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -207,9 +207,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3d067e445762b9345bbff2c98433c154, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  speed: 5
-  dashSpeed: 12
-  dashDuration: 0.25
+  speed: 10
+  dashSpeed: 20
+  dashDuration: 0.12
   dashCooldown: 1
   estaminaMaxima: 100
   costeDash: 25
@@ -220,7 +220,6 @@ MonoBehaviour:
   duracionParry: 0.55
   duracionHitStop: 0.08
   efectoParryPrefab: {fileID: 8267006841392115107, guid: df3a27eb368bc2d48be45d8f67b4af48, type: 3}
-  sonidoParry: {fileID: 0}
 --- !u!50 &5601531262822177617
 Rigidbody2D:
   serializedVersion: 5

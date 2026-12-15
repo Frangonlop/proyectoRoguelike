@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using System.IO;
@@ -10,6 +9,11 @@ public class GameSaveManager : MonoBehaviour
     private string savePath;
 
     public GameSaveData saveData = new GameSaveData();
+
+    [Header("Autoguardado")]
+    [SerializeField] private float intervaloAutoguardado = 2f;
+
+    private float temporizadorAutoguardado;
 
     private void Awake()
     {
@@ -30,6 +34,43 @@ public class GameSaveManager : MonoBehaviour
         CargarPartida();
     }
 
+    private void Update()
+    {
+        temporizadorAutoguardado += Time.unscaledDeltaTime;
+
+        if (temporizadorAutoguardado >= intervaloAutoguardado)
+        {
+            temporizadorAutoguardado = 0f;
+            AutoguardarEstadoJugador();
+        }
+    }
+
+    private void AutoguardarEstadoJugador()
+    {
+        GameObject objetoJugador = GameObject.FindGameObjectWithTag("Player");
+
+        if (objetoJugador == null)
+            return;
+
+        Transform jugador = objetoJugador.transform;
+
+        string escenaActual = SceneManager.GetActiveScene().name;
+
+        bool haCambiado =
+            saveData.currentScene != escenaActual ||
+            !Mathf.Approximately(saveData.playerPositionX, jugador.position.x) ||
+            !Mathf.Approximately(saveData.playerPositionY, jugador.position.y);
+
+        if (!haCambiado)
+            return;
+
+        saveData.currentScene = escenaActual;
+        saveData.playerPositionX = jugador.position.x;
+        saveData.playerPositionY = jugador.position.y;
+
+        GuardarPartida();
+    }
+
     public void GuardarPartida()
     {
         string json = JsonUtility.ToJson(saveData, true);
@@ -40,7 +81,8 @@ public class GameSaveManager : MonoBehaviour
 
     public void GuardarEstadoJugador(Transform jugador)
     {
-        if (jugador == null) return;
+        if (jugador == null)
+            return;
 
         saveData.currentScene = SceneManager.GetActiveScene().name;
         saveData.playerPositionX = jugador.position.x;
@@ -87,12 +129,16 @@ public class GameSaveManager : MonoBehaviour
 
     private void OnApplicationQuit()
     {
+        AutoguardarEstadoJugador();
         GuardarPartida();
     }
 
     private void OnApplicationPause(bool pausado)
     {
         if (pausado)
+        {
+            AutoguardarEstadoJugador();
             GuardarPartida();
+        }
     }
 }

@@ -38,6 +38,12 @@ public class SwordHitbox : MonoBehaviour
                     dano,
                     transform.parent.position
                 );
+
+                // Sonido al impactar contra un enemigo
+                if (AudioManager.Instance != null)
+                {
+                    AudioManager.Instance.ReproducirImpactoEspada();
+                }
             }
         }
     }

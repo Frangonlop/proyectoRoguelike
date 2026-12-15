@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class CoinPickup : MonoBehaviour
@@ -21,6 +22,13 @@ public class CoinPickup : MonoBehaviour
             if (monedasJugador != null)
             {
                 monedasJugador.AddCoins(cantidadMonedas);
+
+                // Sonido al recoger monedas
+                if (AudioManager.Instance != null)
+                {
+                    AudioManager.Instance.ReproducirMoneda();
+                }
+
                 Debug.Log("Has recogido " + cantidadMonedas + " monedas");
                 Destroy(gameObject);
             }

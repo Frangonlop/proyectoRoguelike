@@ -172,7 +172,7 @@
                 {
                     "name": "",
                     "id": "f1c619e7-5c3a-4dee-a9e7-4d7723fdc0a8",
-                    "path": "<Keyboard>/z",
+                    "path": "<Mouse>/leftButton",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -206,6 +206,17 @@
                     "name": "",
                     "id": "0d71e743-270f-4697-a12c-b1547df45ddf",
                     "path": "<Keyboard>/q",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Parry",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "dbdb9793-2de9-4205-97b7-4f5bc5374b90",
+                    "path": "<Mouse>/rightButton",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
