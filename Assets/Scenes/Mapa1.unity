@@ -14370,7 +14370,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2847179491578981634, guid: 00f82dd8f9926fd4384e280c5c5422f8, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3885632511236185644, guid: 00f82dd8f9926fd4384e280c5c5422f8, type: 3}
       propertyPath: m_SortingOrder
