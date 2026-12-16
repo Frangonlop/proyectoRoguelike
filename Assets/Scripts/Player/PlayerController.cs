@@ -25,11 +25,11 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float cooldownParry = 0.5f;
     [SerializeField] private float duracionParry = 0.55f;
 
-    private float tiempoParryRestante = 0f;
-
     [Header("Efectos del Parry")]
     [SerializeField] private float duracionHitStop = 0.08f;
     [SerializeField] private GameObject efectoParryPrefab;
+
+    private float tiempoParryRestante = 0f;
 
     private float estaminaActual;
     private float velocidadBase;
@@ -51,6 +51,9 @@ public class PlayerController : MonoBehaviour
     private bool ventanaParryActiva = false;
     private bool parryYaAcertado = false;
     private float tiempoRecargaParry = 0f;
+
+    // NUEVO: bloqueo de controles durante los menús.
+    private bool controlesBloqueados = false;
 
     private void Awake()
     {
@@ -86,8 +89,35 @@ public class PlayerController : MonoBehaviour
         estaHaciendoParry = false;
     }
 
+    // NUEVO: permite bloquear y desbloquear los controles desde otros scripts.
+    public void BloquearControles(bool bloquear)
+    {
+        controlesBloqueados = bloquear;
+
+        if (bloquear)
+        {
+            movement = Vector2.zero;
+
+            if (rb != null)
+                rb.linearVelocity = Vector2.zero;
+
+            if (estaHaciendoDash)
+                TerminarDash();
+
+            if (estaHaciendoParry)
+                TerminarParry();
+
+            if (animator != null)
+                animator.SetBool("Moviendo", false);
+        }
+    }
+
     private void OnActionTriggered(InputAction.CallbackContext context)
     {
+        // Si hay un menú abierto, ignoramos todas las acciones del jugador.
+        if (controlesBloqueados)
+            return;
+
         if (context.action.name == "Move")
         {
             movement = context.ReadValue<Vector2>();
@@ -110,17 +140,18 @@ public class PlayerController : MonoBehaviour
     // SONIDOS DEL JUGADOR
     // -------------------------
 
-    // Animation Event: momento del impacto de espada.
     public void SonidoGolpeEspada()
     {
+        if (controlesBloqueados)
+            return;
+
         if (AudioManager.Instance != null)
             AudioManager.Instance.ReproducirGolpeEspada();
     }
 
-    // Animation Event: contacto del pie con el suelo.
     public void SonidoPasos()
     {
-        if (estaHaciendoDash || estaHaciendoParry)
+        if (estaHaciendoDash || estaHaciendoParry || controlesBloqueados)
             return;
 
         if (AudioManager.Instance != null)
@@ -133,6 +164,9 @@ public class PlayerController : MonoBehaviour
 
     private void IniciarDash()
     {
+        if (controlesBloqueados)
+            return;
+
         if (estaHaciendoDash || estaHaciendoParry || tiempoRecarga > 0f)
             return;
 
@@ -174,7 +208,8 @@ public class PlayerController : MonoBehaviour
         if (playerHealth != null)
             playerHealth.EstablecerInvencibilidadDash(false);
 
-        rb.linearVelocity = Vector2.zero;
+        if (rb != null)
+            rb.linearVelocity = Vector2.zero;
     }
 
     // -------------------------
@@ -183,6 +218,9 @@ public class PlayerController : MonoBehaviour
 
     private void IniciarParry()
     {
+        if (controlesBloqueados)
+            return;
+
         if (estaHaciendoDash || estaHaciendoParry)
             return;
 
@@ -200,23 +238,20 @@ public class PlayerController : MonoBehaviour
         animator.SetTrigger("Parry");
     }
 
-    // Animation Event: abrir ventana de parry.
     public void AbrirVentanaParry()
     {
-        if (!estaHaciendoParry)
+        if (!estaHaciendoParry || controlesBloqueados)
             return;
 
         ventanaParryActiva = true;
         parryYaAcertado = false;
     }
 
-    // Animation Event: cerrar ventana de parry.
     public void CerrarVentanaParry()
     {
         ventanaParryActiva = false;
     }
 
-    // Animation Event: terminar animación de parry.
     public void TerminarParry()
     {
         ventanaParryActiva = false;
@@ -224,12 +259,14 @@ public class PlayerController : MonoBehaviour
         tiempoParryRestante = 0f;
 
         movement = Vector2.zero;
-        rb.linearVelocity = Vector2.zero;
 
-        animator.SetBool("Moviendo", false);
+        if (rb != null)
+            rb.linearVelocity = Vector2.zero;
+
+        if (animator != null)
+            animator.SetBool("Moviendo", false);
     }
 
-    // Lo llama EnemyHitbox cuando toca al jugador.
     public bool IntentarParry(EnemyHealth enemigo)
     {
         if (!ventanaParryActiva || parryYaAcertado || enemigo == null)
@@ -245,7 +282,6 @@ public class PlayerController : MonoBehaviour
             0.5f
         );
 
-        // Efecto visual.
         if (efectoParryPrefab != null)
         {
             Instantiate(
@@ -255,11 +291,9 @@ public class PlayerController : MonoBehaviour
             );
         }
 
-        // Sonido de parry perfecto.
         if (AudioManager.Instance != null)
             AudioManager.Instance.ReproducirParry();
 
-        // Congelar brevemente la acción.
         StartCoroutine(HitStop());
 
         Debug.Log("¡PARRY PERFECTO!");
@@ -279,11 +313,14 @@ public class PlayerController : MonoBehaviour
     }
 
     // -------------------------
-    // ATAQUE DEL JUGADOR
+    // ATAQUE
     // -------------------------
 
     private void EjecutarAtaque()
     {
+        if (controlesBloqueados)
+            return;
+
         if (estaHaciendoDash || estaHaciendoParry)
             return;
 
@@ -310,7 +347,7 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
-        if (Time.timeScale == 0f)
+        if (controlesBloqueados || Time.timeScale == 0f)
             return;
 
         if (tiempoRecarga > 0f)
@@ -319,7 +356,6 @@ public class PlayerController : MonoBehaviour
         if (tiempoRecargaParry > 0f)
             tiempoRecargaParry -= Time.deltaTime;
 
-        // Regeneración de estamina.
         if (!estaHaciendoDash && estaminaActual < estaminaMaxima)
         {
             estaminaActual += regeneracionEstamina * Time.deltaTime;
@@ -372,6 +408,12 @@ public class PlayerController : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (controlesBloqueados)
+        {
+            rb.linearVelocity = Vector2.zero;
+            return;
+        }
+
         if (estaHaciendoDash)
         {
             rb.linearVelocity = direccionDash * dashSpeed;
