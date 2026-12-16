@@ -135,7 +135,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HomingProjectile
   velocidad: 1
-  tiempoVida: 8
+  tiempoVida: 3
   velocidadRotacion: 360
   dano: 30
 --- !u!58 &6572752589605102863
