@@ -9,6 +9,7 @@ public class MainMenu : MonoBehaviour
 
     [Header("Interfaz")]
     [SerializeField] private GameObject panelOpciones;
+    [SerializeField] private GameObject panelComoJugar;
     [SerializeField] private GameObject botonContinuar;
     [SerializeField] private GameObject botonPuntoControl;
 
@@ -18,6 +19,9 @@ public class MainMenu : MonoBehaviour
 
         if (panelOpciones != null)
             panelOpciones.SetActive(false);
+
+        if (panelComoJugar != null)
+            panelComoJugar.SetActive(false);
 
         ActualizarBotones();
     }
@@ -85,7 +89,6 @@ public class MainMenu : MonoBehaviour
             return;
 
         Time.timeScale = 1f;
-
         SceneManager.LoadScene(escenaGuardada);
     }
 
@@ -99,6 +102,18 @@ public class MainMenu : MonoBehaviour
     {
         if (panelOpciones != null)
             panelOpciones.SetActive(false);
+    }
+
+    public void AbrirComoJugar()
+    {
+        if (panelComoJugar != null)
+            panelComoJugar.SetActive(true);
+    }
+
+    public void CerrarComoJugar()
+    {
+        if (panelComoJugar != null)
+            panelComoJugar.SetActive(false);
     }
 
     public void SalirDelJuego()
