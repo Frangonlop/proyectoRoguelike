@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using System.IO;
@@ -7,6 +8,7 @@ public class GameSaveManager : MonoBehaviour
     public static GameSaveManager Instance;
 
     private string savePath;
+    private string checkpointPath;
 
     public GameSaveData saveData = new GameSaveData();
 
@@ -31,6 +33,11 @@ public class GameSaveManager : MonoBehaviour
             "savegame.json"
         );
 
+        checkpointPath = Path.Combine(
+            Application.persistentDataPath,
+            "checkpoint.json"
+        );
+
         CargarPartida();
     }
 
@@ -47,14 +54,16 @@ public class GameSaveManager : MonoBehaviour
 
     private void AutoguardarEstadoJugador()
     {
-        GameObject objetoJugador = GameObject.FindGameObjectWithTag("Player");
+        GameObject objetoJugador =
+            GameObject.FindGameObjectWithTag("Player");
 
         if (objetoJugador == null)
             return;
 
         Transform jugador = objetoJugador.transform;
 
-        string escenaActual = SceneManager.GetActiveScene().name;
+        string escenaActual =
+            SceneManager.GetActiveScene().name;
 
         bool haCambiado =
             saveData.currentScene != escenaActual ||
@@ -75,8 +84,6 @@ public class GameSaveManager : MonoBehaviour
     {
         string json = JsonUtility.ToJson(saveData, true);
         File.WriteAllText(savePath, json);
-
-        Debug.Log("Partida guardada en: " + savePath);
     }
 
     public void GuardarEstadoJugador(Transform jugador)
@@ -84,14 +91,99 @@ public class GameSaveManager : MonoBehaviour
         if (jugador == null)
             return;
 
-        saveData.currentScene = SceneManager.GetActiveScene().name;
+        saveData.currentScene =
+            SceneManager.GetActiveScene().name;
+
         saveData.playerPositionX = jugador.position.x;
         saveData.playerPositionY = jugador.position.y;
 
         GuardarPartida();
+    }
 
-        Debug.Log("Escena guardada: " + saveData.currentScene);
-        Debug.Log("Posición guardada: " + jugador.position);
+    // CREAR PUNTO DE CONTROL
+    public void CrearPuntoControl(
+        Transform jugador,
+        PlayerHealth salud,
+        PlayerCoins monedas,
+        SwordHitbox espada)
+    {
+        if (jugador == null)
+            return;
+
+        GameSaveData checkpoint = JsonUtility.FromJson<GameSaveData>(
+            JsonUtility.ToJson(saveData)
+        );
+
+        checkpoint.currentScene =
+            SceneManager.GetActiveScene().name;
+
+        checkpoint.playerPositionX = jugador.position.x;
+        checkpoint.playerPositionY = jugador.position.y;
+
+        if (salud != null)
+        {
+            checkpoint.maxHealth = salud.VidaMaxima;
+            checkpoint.currentHealth = salud.VidaActual;
+        }
+
+        if (monedas != null)
+            checkpoint.coins = monedas.Coins;
+
+        if (espada != null)
+            checkpoint.swordDamage = espada.Dano;
+
+        string json = JsonUtility.ToJson(checkpoint, true);
+
+        File.WriteAllText(checkpointPath, json);
+
+        Debug.Log(
+            "Punto de control creado en: " +
+            checkpoint.currentScene
+        );
+    }
+
+    // COMPROBAR SI EXISTE UN PUNTO DE CONTROL
+    public bool ExistePuntoControl()
+    {
+        return File.Exists(checkpointPath);
+    }
+
+    // CARGAR PUNTO DE CONTROL
+    public bool CargarPuntoControl()
+    {
+        if (!ExistePuntoControl())
+        {
+            Debug.Log("No existe ningún punto de control.");
+            return false;
+        }
+
+        string json = File.ReadAllText(checkpointPath);
+
+        GameSaveData checkpoint =
+            JsonUtility.FromJson<GameSaveData>(json);
+
+        if (checkpoint == null ||
+            string.IsNullOrEmpty(checkpoint.currentScene))
+        {
+            Debug.LogWarning("El punto de control no es válido.");
+            return false;
+        }
+
+        saveData = checkpoint;
+
+        GuardarPartida();
+
+        Debug.Log("Punto de control recuperado correctamente.");
+
+        return true;
+    }
+
+    public void BorrarPuntoControl()
+    {
+        if (File.Exists(checkpointPath))
+            File.Delete(checkpointPath);
+
+        Debug.Log("Punto de control eliminado.");
     }
 
     public void CargarPartida()
@@ -104,6 +196,7 @@ public class GameSaveManager : MonoBehaviour
         }
 
         string json = File.ReadAllText(savePath);
+
         saveData = JsonUtility.FromJson<GameSaveData>(json);
 
         if (saveData == null)
@@ -117,6 +210,7 @@ public class GameSaveManager : MonoBehaviour
         return File.Exists(savePath);
     }
 
+    // BORRAR SOLO LA PARTIDA NORMAL
     public void BorrarPartida()
     {
         if (File.Exists(savePath))
@@ -124,7 +218,7 @@ public class GameSaveManager : MonoBehaviour
 
         saveData = new GameSaveData();
 
-        Debug.Log("Partida eliminada.");
+        Debug.Log("Partida normal eliminada.");
     }
 
     private void OnApplicationQuit()

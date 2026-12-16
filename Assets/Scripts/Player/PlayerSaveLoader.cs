@@ -1,5 +1,6 @@
 
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PlayerSaveLoader : MonoBehaviour
 {
@@ -13,8 +14,18 @@ public class PlayerSaveLoader : MonoBehaviour
         if (GameSaveManager.Instance == null)
             return;
 
-        GameSaveData datos = GameSaveManager.Instance.saveData;
+        GameSaveData datos =
+            GameSaveManager.Instance.saveData;
 
+        string escenaActual =
+            SceneManager.GetActiveScene().name;
+
+        // Detectar si entramos en una escena diferente
+        bool escenaNueva =
+            string.IsNullOrEmpty(datos.currentScene) ||
+            datos.currentScene != escenaActual;
+
+        // Recuperar vida
         if (playerHealth != null)
         {
             playerHealth.CargarDatos(
@@ -23,9 +34,19 @@ public class PlayerSaveLoader : MonoBehaviour
             );
         }
 
-        if (swordHitbox != null)
-            swordHitbox.CargarDano(datos.swordDamage);
+        // Recuperar monedas
+        if (playerCoins != null)
+        {
+            playerCoins.CargarMonedas(datos.coins);
+        }
 
+        // Recuperar daño
+        if (swordHitbox != null)
+        {
+            swordHitbox.CargarDano(datos.swordDamage);
+        }
+
+        // Recuperar mejoras
         if (shopUpgrades != null)
         {
             shopUpgrades.CargarMejoras(
@@ -35,14 +56,24 @@ public class PlayerSaveLoader : MonoBehaviour
             );
         }
 
-        // Recuperar posición del jugador
-        if (!string.IsNullOrEmpty(datos.currentScene) &&
-            datos.currentScene == UnityEngine.SceneManagement.SceneManager.GetActiveScene().name)
+        // Recuperar posición si continuamos en la misma escena
+        if (!escenaNueva)
         {
             transform.position = new Vector3(
                 datos.playerPositionX,
                 datos.playerPositionY,
                 transform.position.z
+            );
+        }
+
+        // Crear punto de control al entrar en una escena nueva
+        if (escenaNueva)
+        {
+            GameSaveManager.Instance.CrearPuntoControl(
+                transform,
+                playerHealth,
+                playerCoins,
+                swordHitbox
             );
         }
     }

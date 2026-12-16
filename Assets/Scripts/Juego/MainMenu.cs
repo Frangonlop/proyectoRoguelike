@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -9,6 +10,7 @@ public class MainMenu : MonoBehaviour
     [Header("Interfaz")]
     [SerializeField] private GameObject panelOpciones;
     [SerializeField] private GameObject botonContinuar;
+    [SerializeField] private GameObject botonPuntoControl;
 
     private void Start()
     {
@@ -17,24 +19,35 @@ public class MainMenu : MonoBehaviour
         if (panelOpciones != null)
             panelOpciones.SetActive(false);
 
-        ActualizarBotonContinuar();
+        ActualizarBotones();
     }
 
-    private void ActualizarBotonContinuar()
+    private void ActualizarBotones()
     {
         bool existePartida =
             GameSaveManager.Instance != null &&
             GameSaveManager.Instance.ExistePartida();
 
+        bool existeCheckpoint =
+            GameSaveManager.Instance != null &&
+            GameSaveManager.Instance.ExistePuntoControl();
+
         if (botonContinuar != null)
             botonContinuar.SetActive(existePartida);
+
+        if (botonPuntoControl != null)
+            botonPuntoControl.SetActive(existeCheckpoint);
     }
 
     public void NuevaPartida()
     {
         if (GameSaveManager.Instance != null)
+        {
             GameSaveManager.Instance.BorrarPartida();
+            GameSaveManager.Instance.BorrarPuntoControl();
+        }
 
+        Time.timeScale = 1f;
         SceneManager.LoadScene(nombreEscenaJuego);
     }
 
@@ -49,6 +62,29 @@ public class MainMenu : MonoBehaviour
 
         if (string.IsNullOrEmpty(escenaGuardada))
             escenaGuardada = nombreEscenaJuego;
+
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(escenaGuardada);
+    }
+
+    public void CargarUltimoPuntoControl()
+    {
+        if (GameSaveManager.Instance == null)
+            return;
+
+        bool cargado =
+            GameSaveManager.Instance.CargarPuntoControl();
+
+        if (!cargado)
+            return;
+
+        string escenaGuardada =
+            GameSaveManager.Instance.saveData.currentScene;
+
+        if (string.IsNullOrEmpty(escenaGuardada))
+            return;
+
+        Time.timeScale = 1f;
 
         SceneManager.LoadScene(escenaGuardada);
     }

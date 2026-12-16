@@ -14,12 +14,19 @@ public class PlayerCoins : MonoBehaviour
 
     private void Start()
     {
-        // Recuperar monedas guardadas
         if (GameSaveManager.Instance != null)
         {
-            coins = GameSaveManager.Instance.saveData.coins;
+            CargarMonedas(
+                GameSaveManager.Instance.saveData.coins
+            );
         }
 
+        ActualizarTextoMonedas();
+    }
+
+    public void CargarMonedas(int cantidad)
+    {
+        coins = cantidad;
         ActualizarTextoMonedas();
     }
 

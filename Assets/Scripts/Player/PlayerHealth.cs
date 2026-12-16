@@ -50,12 +50,28 @@ public class PlayerHealth : MonoBehaviour
             barraVida.fillAmount = (float)vidaActual / vidaMaxima;
     }
 
+    private void GuardarVida()
+    {
+        if (GameSaveManager.Instance == null)
+            return;
+
+        var datos = GameSaveManager.Instance.saveData;
+
+        datos.maxHealth = vidaMaxima;
+        datos.currentHealth = vidaActual;
+
+        GameSaveManager.Instance.GuardarPartida();
+    }
+
     public void RecibirDano(int cantidad, Vector2 posicionAtacante)
     {
         RecibirDano(cantidad, posicionAtacante, fuerzaEmpuje);
     }
 
-    public void RecibirDano(int cantidad, Vector2 posicionAtacante, float empujePersonalizado)
+    public void RecibirDano(
+        int cantidad,
+        Vector2 posicionAtacante,
+        float empujePersonalizado)
     {
         if (estaMuerto || esInvencible || invenciblePorDash)
             return;
@@ -64,16 +80,7 @@ public class PlayerHealth : MonoBehaviour
         vidaActual = Mathf.Max(0, vidaActual);
 
         ActualizarBarraVida();
-
-        if (GameSaveManager.Instance != null)
-        {
-            var datos = GameSaveManager.Instance.saveData;
-
-            datos.maxHealth = vidaMaxima;
-            datos.currentHealth = vidaActual;
-
-            GameSaveManager.Instance.GuardarPartida();
-        }
+        GuardarVida();
 
         if (vidaActual <= 0)
         {
@@ -82,7 +89,9 @@ public class PlayerHealth : MonoBehaviour
         }
 
         StartCoroutine(ActivarInvencibilidad());
-        StartCoroutine(AplicarEmpuje(posicionAtacante, empujePersonalizado));
+        StartCoroutine(
+            AplicarEmpuje(posicionAtacante, empujePersonalizado)
+        );
     }
 
     public void EstablecerInvencibilidadDash(bool activar)
@@ -117,7 +126,9 @@ public class PlayerHealth : MonoBehaviour
         esInvencible = false;
     }
 
-    private IEnumerator AplicarEmpuje(Vector2 posicionAtacante, float fuerza)
+    private IEnumerator AplicarEmpuje(
+        Vector2 posicionAtacante,
+        float fuerza)
     {
         if (playerController != null)
             playerController.enabled = false;
@@ -141,6 +152,9 @@ public class PlayerHealth : MonoBehaviour
     private void Morir()
     {
         estaMuerto = true;
+
+        if (AudioManager.Instance != null)
+            AudioManager.Instance.ReproducirGameOver();
 
         float horizontal = 0f;
 
@@ -167,12 +181,14 @@ public class PlayerHealth : MonoBehaviour
 
     public void Curar(int cantidad)
     {
-        if (estaMuerto) return;
+        if (estaMuerto)
+            return;
 
         vidaActual += cantidad;
         vidaActual = Mathf.Min(vidaActual, vidaMaxima);
 
         ActualizarBarraVida();
+        GuardarVida();
     }
 
     public void UpgradeMaxHealth(int amount)
@@ -182,12 +198,15 @@ public class PlayerHealth : MonoBehaviour
         vidaActual = Mathf.Min(vidaActual, vidaMaxima);
 
         ActualizarBarraVida();
+        GuardarVida();
 
         Debug.Log("Max health: " + vidaMaxima);
     }
 
     private void ReiniciarNivel()
     {
+        // Solo se borra la partida normal.
+        // El punto de control permanece guardado.
         if (GameSaveManager.Instance != null)
             GameSaveManager.Instance.BorrarPartida();
 
@@ -197,10 +216,17 @@ public class PlayerHealth : MonoBehaviour
             deathMenu.MostrarPantallaMuerte();
     }
 
-    public void CargarDatos(int vidaMaximaGuardada, int vidaActualGuardada)
+    public void CargarDatos(
+        int vidaMaximaGuardada,
+        int vidaActualGuardada)
     {
         vidaMaxima = vidaMaximaGuardada;
-        vidaActual = Mathf.Clamp(vidaActualGuardada, 0, vidaMaxima);
+
+        vidaActual = Mathf.Clamp(
+            vidaActualGuardada,
+            0,
+            vidaMaxima
+        );
 
         ActualizarBarraVida();
     }

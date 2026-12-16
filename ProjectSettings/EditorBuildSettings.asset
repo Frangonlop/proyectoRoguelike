@@ -17,5 +17,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Shop.unity
     guid: 62908e4653ec48e4aad58c40a58a75dc
+  - enabled: 1
+    path: Assets/Scenes/Bossfight.unity
+    guid: bb321adeeaee7a64e88a48456c3fccb9
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
