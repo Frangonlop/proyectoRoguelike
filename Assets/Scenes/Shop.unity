@@ -2776,6 +2776,7 @@ RectTransform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 654333454}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -2897,7 +2898,6 @@ MonoBehaviour:
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: 0}
     m_HighlightedSprite: {fileID: 2496813482840603335, guid: 576e57ee6e2c41f4293b989e1ed7fe29, type: 3}
     m_PressedSprite: {fileID: 8331502391518718162, guid: f0ac3d12f88149f48b82ecc775ee400d, type: 3}
     m_SelectedSprite: {fileID: 0}
@@ -7520,6 +7520,8 @@ PrefabInstance:
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6381c82697a77e84483292a7da010c95, type: 3}
 --- !u!1 &1674168383
+GameObject:
+  m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
