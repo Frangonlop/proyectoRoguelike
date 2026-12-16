@@ -137,7 +137,7 @@ MonoBehaviour:
   velocidad: 1
   tiempoVida: 3
   velocidadRotacion: 360
-  dano: 30
+  dano: 10
 --- !u!58 &6572752589605102863
 CircleCollider2D:
   m_ObjectHideFlags: 0
