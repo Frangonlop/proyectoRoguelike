@@ -886,7 +886,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MainMenu
   nombreEscenaJuego: Mapa1
   panelOpciones: {fileID: 271624324}
-  panelComoJugar: {fileID: 0}
+  panelComoJugar: {fileID: 1520080119}
   botonContinuar: {fileID: 793006136}
   botonPuntoControl: {fileID: 0}
 --- !u!114 &308885424
@@ -4235,10 +4235,10 @@ RectTransform:
   m_LocalScale: {x: 17.395575, y: 9.015123, z: 10.158}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1475196441}
   - {fileID: 1538094854}
   - {fileID: 782196565}
   - {fileID: 1422718345}
+  - {fileID: 1475196441}
   m_Father: {fileID: 1892599900}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
