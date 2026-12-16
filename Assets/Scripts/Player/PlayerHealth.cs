@@ -82,6 +82,10 @@ public class PlayerHealth : MonoBehaviour
         ActualizarBarraVida();
         GuardarVida();
 
+        // Sonido al recibir daño.
+        if (AudioManager.Instance != null)
+            AudioManager.Instance.ReproducirDanoJugador();
+
         if (vidaActual <= 0)
         {
             Morir();
@@ -153,8 +157,9 @@ public class PlayerHealth : MonoBehaviour
     {
         estaMuerto = true;
 
-        if (AudioManager.Instance != null)
-            AudioManager.Instance.ReproducirGameOver();
+        // Cambiar a la musica de Game Over.
+        if (MusicManager.Instance != null)
+            MusicManager.Instance.ReproducirMusicaGameOver();
 
         float horizontal = 0f;
 
@@ -178,7 +183,6 @@ public class PlayerHealth : MonoBehaviour
 
         Invoke(nameof(ReiniciarNivel), tiempoReinicio);
     }
-
     public void Curar(int cantidad)
     {
         if (estaMuerto)

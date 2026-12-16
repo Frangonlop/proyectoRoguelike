@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using System.Collections;
@@ -14,6 +15,7 @@ public class MusicManager : MonoBehaviour
     [SerializeField] private AudioClip musicaMapa;
     [SerializeField] private AudioClip musicaTienda;
     [SerializeField] private AudioClip musicaJefe;
+    [SerializeField] private AudioClip musicaGameOver;
 
     [Header("Transiciones")]
     [SerializeField] private float duracionFade = 1f;
@@ -84,6 +86,11 @@ public class MusicManager : MonoBehaviour
     public void ReproducirMusicaJefe()
     {
         ReproducirMusica(musicaJefe);
+    }
+
+    public void ReproducirMusicaGameOver()
+    {
+        ReproducirMusica(musicaGameOver);
     }
 
     private void ReproducirMusica(AudioClip nuevaMusica)

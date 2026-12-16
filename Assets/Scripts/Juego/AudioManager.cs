@@ -18,6 +18,7 @@ public class AudioManager : MonoBehaviour
 
     [Header("Jugador")]
     [SerializeField] private AudioClip gameOver;
+    [SerializeField] private AudioClip sonidoDanoJugador;
 
     [Header("Interfaz")]
     [SerializeField] private AudioClip sonidoBoton;
@@ -98,5 +99,11 @@ public class AudioManager : MonoBehaviour
     public void ReproducirPocion()
     {
         ReproducirSonido(recogerPocion);
+    }
+
+    public void ReproducirDanoJugador()
+    {
+        if (sonidoDanoJugador != null && audioSource != null)
+            audioSource.PlayOneShot(sonidoDanoJugador);
     }
 }

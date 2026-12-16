@@ -124,8 +124,8 @@ Transform:
   m_GameObject: {fileID: 6197766494750604369}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 4.3, y: 1.91, z: 0}
-  m_LocalScale: {x: 5.137027, y: 5.137027, z: 5.137027}
+  m_LocalPosition: {x: 50.22, y: 11.15, z: 0}
+  m_LocalScale: {x: 1.8, y: 1.8, z: 1.8}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 7175798228426311896}
@@ -178,7 +178,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 50
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4721047674451074081, guid: 34ce99c897b6ed64a9cc4117bb08a9a2, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -246,12 +246,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a36f9813ab55c442a3659f8a24671e2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
-  velocidad: 2.5
-  velocidadCorrer: 4
-  distanciaParaCorrer: 4
-  rangoDeteccion: 6
-  rangoAtaqueCorriendo: 1.7
-  rangoAtaqueParado: 1.7
+  velocidad: 2
+  velocidadCorrer: 2.3
+  distanciaParaCorrer: 3
+  rangoDeteccion: 2
+  rangoAtaqueCorriendo: 0.6
+  rangoAtaqueParado: 0.6
   tiempoEntreAtaques: 1.5
   velocidadEmbestida: 3.5
   usarEmbestida: 0

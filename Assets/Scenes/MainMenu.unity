@@ -308,6 +308,7 @@ MonoBehaviour:
   musicaMapa: {fileID: 8300000, guid: 55e3cc35ccc75214aa3f23734688a332, type: 3}
   musicaTienda: {fileID: 8300000, guid: 606ecf6619507904fba9afa1a78e34c6, type: 3}
   musicaJefe: {fileID: 8300000, guid: a9d3729ef087d2e499463913c907ab63, type: 3}
+  musicaGameOver: {fileID: 8300000, guid: 7fa6fa66600bb734086e4b06748ffc56, type: 3}
   duracionFade: 1
 --- !u!4 &124198195
 Transform:
@@ -886,6 +887,7 @@ MonoBehaviour:
   nombreEscenaJuego: Mapa1
   panelOpciones: {fileID: 271624324}
   botonContinuar: {fileID: 793006136}
+  botonPuntoControl: {fileID: 0}
 --- !u!114 &308885424
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3303,6 +3305,7 @@ MonoBehaviour:
   parry: {fileID: 8300000, guid: c4f010678250acd4aad726cd8bd0f230, type: 3}
   pasos: {fileID: 8300000, guid: 05d207c77a803034da18d7c0bebbdc10, type: 3}
   gameOver: {fileID: 8300000, guid: 08856a961791619418ec2eb52c9ab630, type: 3}
+  sonidoDanoJugador: {fileID: 8300000, guid: 714d9d19e3d18274bb583d456a4b072d, type: 3}
   sonidoBoton: {fileID: 8300000, guid: e3e82ce05f8f2e044af440bc832f61e0, type: 3}
   comprarMejora: {fileID: 8300000, guid: 88837f4530e37c648842d92aed773902, type: 3}
   recogerMoneda: {fileID: 8300000, guid: 2372b3af10d37ba4497a832f48073d41, type: 3}

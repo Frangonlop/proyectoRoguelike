@@ -1,5 +1,6 @@
 
 using System.Collections;
+using System;
 using UnityEngine;
 
 public class EnemyHealth : MonoBehaviour
@@ -27,6 +28,9 @@ public class EnemyHealth : MonoBehaviour
     private Animator animator;
     private Color colorOriginal;
     private bool estaMuerto = false;
+
+    // Aviso al spawner cuando el enemigo muere.
+    public event Action AlMorir;
 
     private void Awake()
     {
@@ -103,7 +107,7 @@ public class EnemyHealth : MonoBehaviour
     {
         if (prefabPocion == null) return;
 
-        if (Random.value <= probabilidadDrop)
+        if (UnityEngine.Random.value <= probabilidadDrop)
         {
             Instantiate(prefabPocion, transform.position, Quaternion.identity);
             Debug.Log("¡El enemigo ha soltado una poción!");
@@ -114,19 +118,21 @@ public class EnemyHealth : MonoBehaviour
     {
         Debug.Log("EVENTO DE MUERTE EJECUTADO");
 
-        if (prefabPocion != null && Random.value <= probabilidadDrop)
+        if (prefabPocion != null && UnityEngine.Random.value <= probabilidadDrop)
         {
             Instantiate(prefabPocion, transform.position, Quaternion.identity);
             Debug.Log("¡Poción soltada!");
         }
 
-        if (prefabMoneda != null && Random.value <= probabilidadMoneda)
+        if (prefabMoneda != null && UnityEngine.Random.value <= probabilidadMoneda)
         {
-            int cantidadDrops = Random.Range(1, 4);
+            int cantidadDrops = UnityEngine.Random.Range(1, 4);
 
             for (int i = 0; i < cantidadDrops; i++)
             {
-                Vector2 posicion = (Vector2)transform.position + Random.insideUnitCircle * 0.3f;
+                Vector2 posicion = (Vector2)transform.position +
+                                   UnityEngine.Random.insideUnitCircle * 0.3f;
+
                 Instantiate(prefabMoneda, posicion, Quaternion.identity);
             }
 
@@ -142,7 +148,10 @@ public class EnemyHealth : MonoBehaviour
 
         estaMuerto = true;
 
-        // Registrar enemigo derrotado
+        // Avisar al punto de spawn de que su enemigo ha muerto.
+        AlMorir?.Invoke();
+
+        // Registrar enemigo derrotado.
         PlayerKillCounter contador = FindFirstObjectByType<PlayerKillCounter>();
 
         if (contador != null)
@@ -170,4 +179,3 @@ public class EnemyHealth : MonoBehaviour
         }
     }
 }
-
