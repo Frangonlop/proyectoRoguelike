@@ -1062,9 +1062,9 @@ RectTransform:
   - {fileID: 516667372}
   m_Father: {fileID: 1821468338}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 1, y: 1}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -2202, y: -418}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: -300, y: -418}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &86439120
@@ -1580,7 +1580,7 @@ MonoBehaviour:
   cofre: {fileID: 266841237}
   textoInteraccion: {fileID: 1648143714}
   textoSinLlave: {fileID: 679953406}
-  cantidadMonedas: 100
+  cantidadMonedas: 200
   sonidoApertura: {fileID: 0}
   fuenteAudio: {fileID: 0}
   volumenSonido: 1
@@ -2492,7 +2492,7 @@ MonoBehaviour:
   cofre: {fileID: 202965025}
   textoInteraccion: {fileID: 1648143714}
   textoSinLlave: {fileID: 679953406}
-  cantidadMonedas: 100
+  cantidadMonedas: 200
   sonidoApertura: {fileID: 0}
   fuenteAudio: {fileID: 0}
   volumenSonido: 1
@@ -3922,7 +3922,7 @@ MonoBehaviour:
   cofre: {fileID: 51761800}
   textoInteraccion: {fileID: 1648143714}
   textoSinLlave: {fileID: 679953406}
-  cantidadMonedas: 100
+  cantidadMonedas: 200
   sonidoApertura: {fileID: 0}
   fuenteAudio: {fileID: 0}
   volumenSonido: 1
@@ -4408,7 +4408,7 @@ MonoBehaviour:
   cofre: {fileID: 1082369764}
   textoInteraccion: {fileID: 1648143714}
   textoSinLlave: {fileID: 679953406}
-  cantidadMonedas: 100
+  cantidadMonedas: 200
   sonidoApertura: {fileID: 0}
   fuenteAudio: {fileID: 0}
   volumenSonido: 1
@@ -9500,7 +9500,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: -476}
-  m_SizeDelta: {x: 303.8, y: 50}
+  m_SizeDelta: {x: 383.7, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1104199376
 MonoBehaviour:
@@ -9522,7 +9522,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: (E) - ACCIONAR
+  m_text: "( \u0394 / E ) - ACCIONAR"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: bc49f25617d91c644b22b25321ee97f1, type: 2}
   m_sharedMaterial: {fileID: -8890329777977750099, guid: bc49f25617d91c644b22b25321ee97f1, type: 2}
@@ -12291,6 +12291,8 @@ MonoBehaviour:
   panelPausa: {fileID: 400390807}
   jugador: {fileID: 0}
   merchant: {fileID: 0}
+  nombreAccionPausa: Pause
+  nombreAccionVolver: Back
 --- !u!4 &1404723952
 Transform:
   m_ObjectHideFlags: 0
@@ -14285,7 +14287,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: (E) - ABRIR COFRE
+  m_text: "( \u0394 / E ) - ABRIR COFRE"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: bc49f25617d91c644b22b25321ee97f1, type: 2}
   m_sharedMaterial: {fileID: -8890329777977750099, guid: bc49f25617d91c644b22b25321ee97f1, type: 2}
@@ -14382,7 +14384,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: -476}
-  m_SizeDelta: {x: 400, y: 50}
+  m_SizeDelta: {x: 430, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1667311509
 GameObject:
@@ -16199,7 +16201,7 @@ Transform:
   m_GameObject: {fileID: 1825244647}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 5.290001, y: -0.9499998, z: 0}
+  m_LocalPosition: {x: 4.758, y: -0.673, z: 0}
   m_LocalScale: {x: 1.6524264, y: 1.8679453, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -18714,7 +18716,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: -476}
-  m_SizeDelta: {x: 400, y: 50}
+  m_SizeDelta: {x: 470, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2122778960
 MonoBehaviour:
@@ -18736,7 +18738,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: (E) - RECOGER LLAVE
+  m_text: "( \u0394 / E ) - RECOGER LLAVE"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: bc49f25617d91c644b22b25321ee97f1, type: 2}
   m_sharedMaterial: {fileID: -8890329777977750099, guid: bc49f25617d91c644b22b25321ee97f1, type: 2}

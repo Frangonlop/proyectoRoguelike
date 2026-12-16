@@ -20,6 +20,9 @@ public class SistemaPalancaPuerta : MonoBehaviour
     [SerializeField] private float duracionPalanca = 1f;
     [SerializeField] private float duracionPuerta = 1.5f;
 
+    private PlayerInput playerInput;
+    private InputAction accionInteraccion;
+
     private bool jugadorCerca;
     private bool activado;
 
@@ -35,18 +38,15 @@ public class SistemaPalancaPuerta : MonoBehaviour
             textoInteraccion.SetActive(false);
     }
 
-    private void Update()
+    private void OnInteractionPerformed(InputAction.CallbackContext context)
     {
-        if (Keyboard.current == null) return;
+        if (!jugadorCerca || activado)
+            return;
 
-        if (jugadorCerca && !activado &&
-            Keyboard.current.eKey.wasPressedThisFrame)
-        {
-            if (textoInteraccion != null)
-                textoInteraccion.SetActive(false);
+        if (textoInteraccion != null)
+            textoInteraccion.SetActive(false);
 
-            StartCoroutine(SecuenciaApertura());
-        }
+        StartCoroutine(SecuenciaApertura());
     }
 
     private IEnumerator SecuenciaApertura()
@@ -123,23 +123,70 @@ public class SistemaPalancaPuerta : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("Player") && !activado)
-        {
-            jugadorCerca = true;
+        if (!other.CompareTag("Player") || activado)
+            return;
 
-            if (textoInteraccion != null)
-                textoInteraccion.SetActive(true);
+        playerInput = other.GetComponent<PlayerInput>();
+
+        if (playerInput == null)
+        {
+            Debug.LogError(
+                "No se ha encontrado PlayerInput en el jugador.",
+                this
+            );
+            return;
         }
+
+        accionInteraccion = playerInput.actions.FindAction("Interaction");
+
+        if (accionInteraccion == null)
+        {
+            Debug.LogError(
+                "No se ha encontrado la accion Interaction.",
+                this
+            );
+            return;
+        }
+
+        accionInteraccion.performed -= OnInteractionPerformed;
+        accionInteraccion.performed += OnInteractionPerformed;
+
+        jugadorCerca = true;
+
+        if (textoInteraccion != null)
+            textoInteraccion.SetActive(true);
     }
 
     private void OnTriggerExit2D(Collider2D other)
     {
-        if (other.CompareTag("Player"))
-        {
-            jugadorCerca = false;
+        if (!other.CompareTag("Player"))
+            return;
 
-            if (textoInteraccion != null)
-                textoInteraccion.SetActive(false);
+        if (accionInteraccion != null)
+        {
+            accionInteraccion.performed -= OnInteractionPerformed;
+            accionInteraccion = null;
         }
+
+        jugadorCerca = false;
+
+        if (textoInteraccion != null)
+            textoInteraccion.SetActive(false);
+
+        playerInput = null;
+    }
+
+    private void OnDisable()
+    {
+        if (accionInteraccion != null)
+        {
+            accionInteraccion.performed -= OnInteractionPerformed;
+            accionInteraccion = null;
+        }
+
+        jugadorCerca = false;
+
+        if (textoInteraccion != null)
+            textoInteraccion.SetActive(false);
     }
 }
