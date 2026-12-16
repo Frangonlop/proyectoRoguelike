@@ -19,9 +19,7 @@ public class PlayerHealth : MonoBehaviour
     [SerializeField] private float tiempoReinicio = 2f;
 
     private bool esInvencible = false;
-
     private bool invenciblePorDash = false;
-
     private bool estaMuerto = false;
 
     private SpriteRenderer spriteRenderer;
@@ -49,14 +47,19 @@ public class PlayerHealth : MonoBehaviour
     private void ActualizarBarraVida()
     {
         if (barraVida != null)
-        {
             barraVida.fillAmount = (float)vidaActual / vidaMaxima;
-        }
     }
 
     public void RecibirDano(int cantidad, Vector2 posicionAtacante)
     {
-        if (estaMuerto || esInvencible || invenciblePorDash) return;
+        RecibirDano(cantidad, posicionAtacante, fuerzaEmpuje);
+    }
+
+    public void RecibirDano(int cantidad, Vector2 posicionAtacante, float empujePersonalizado)
+    {
+        if (estaMuerto || esInvencible || invenciblePorDash)
+            return;
+
         vidaActual -= cantidad;
         vidaActual = Mathf.Max(0, vidaActual);
 
@@ -79,13 +82,14 @@ public class PlayerHealth : MonoBehaviour
         }
 
         StartCoroutine(ActivarInvencibilidad());
-        StartCoroutine(AplicarEmpuje(posicionAtacante));
+        StartCoroutine(AplicarEmpuje(posicionAtacante, empujePersonalizado));
     }
 
     public void EstablecerInvencibilidadDash(bool activar)
     {
         invenciblePorDash = activar;
     }
+
     private IEnumerator ActivarInvencibilidad()
     {
         esInvencible = true;
@@ -113,7 +117,7 @@ public class PlayerHealth : MonoBehaviour
         esInvencible = false;
     }
 
-    private IEnumerator AplicarEmpuje(Vector2 posicionAtacante)
+    private IEnumerator AplicarEmpuje(Vector2 posicionAtacante, float fuerza)
     {
         if (playerController != null)
             playerController.enabled = false;
@@ -123,7 +127,7 @@ public class PlayerHealth : MonoBehaviour
             Vector2 direccion =
                 ((Vector2)transform.position - posicionAtacante).normalized;
 
-            rb.linearVelocity = direccion * fuerzaEmpuje;
+            rb.linearVelocity = direccion * fuerza;
 
             yield return new WaitForSeconds(0.15f);
 
@@ -161,7 +165,6 @@ public class PlayerHealth : MonoBehaviour
         Invoke(nameof(ReiniciarNivel), tiempoReinicio);
     }
 
-
     public void Curar(int cantidad)
     {
         if (estaMuerto) return;
@@ -183,22 +186,16 @@ public class PlayerHealth : MonoBehaviour
         Debug.Log("Max health: " + vidaMaxima);
     }
 
-
     private void ReiniciarNivel()
     {
         if (GameSaveManager.Instance != null)
-        {
             GameSaveManager.Instance.BorrarPartida();
-        }
 
         Time.timeScale = 0f;
 
         if (deathMenu != null)
-        {
             deathMenu.MostrarPantallaMuerte();
-        }
     }
-
 
     public void CargarDatos(int vidaMaximaGuardada, int vidaActualGuardada)
     {
