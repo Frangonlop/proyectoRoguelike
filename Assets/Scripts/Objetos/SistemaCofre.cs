@@ -19,6 +19,7 @@ public class SistemaCofre : MonoBehaviour
     [Header("Sonido de apertura")]
     [SerializeField] private AudioClip sonidoApertura;
     [SerializeField] private AudioSource fuenteAudio;
+
     [Range(0f, 1f)]
     [SerializeField] private float volumenSonido = 1f;
 
@@ -27,6 +28,9 @@ public class SistemaCofre : MonoBehaviour
 
     private InventarioLlaves inventario;
     private PlayerCoins monedasJugador;
+
+    private PlayerInput playerInput;
+    private InputAction accionInteraccion;
 
     private bool jugadorCerca;
     private bool abierto;
@@ -45,36 +49,40 @@ public class SistemaCofre : MonoBehaviour
         if (jugadorCerca && !abierto && !abriendo)
         {
             ActualizarTexto();
-
-            if (Keyboard.current == null)
-                return;
-
-            if (Keyboard.current.eKey.wasPressedThisFrame)
-            {
-                if (inventario == null || inventario.Llaves <= 0)
-                {
-                    Debug.Log("Necesitas una llave para abrir este cofre.");
-                    return;
-                }
-
-                if (monedasJugador == null)
-                {
-                    Debug.LogError(
-                        "No se ha encontrado PlayerCoins en el jugador."
-                    );
-                    return;
-                }
-
-                if (inventario.UsarLlave())
-                {
-                    OcultarTextos();
-                    StartCoroutine(AbrirCofre());
-                }
-            }
         }
     }
 
-    private IEnumerator AbrirCofre()
+    private void OnInteractionPerformed(InputAction.CallbackContext context)
+    {
+        if (!jugadorCerca || abierto || abriendo)
+            return;
+
+        if (inventario == null || inventario.Llaves <= 0)
+        {
+            Debug.Log("Necesitas una llave para abrir este cofre.");
+            return;
+        }
+
+        if (monedasJugador == null)
+        {
+            Debug.LogError(
+                "No se ha encontrado PlayerCoins en el jugador."
+            );
+            return;
+        }
+
+        if (inventario.UsarLlave())
+        {
+            // Guardar una referencia independiente al jugador
+            PlayerCoins jugadorRecompensa = monedasJugador;
+
+            OcultarTextos();
+
+            StartCoroutine(AbrirCofre(jugadorRecompensa));
+        }
+    }
+
+    private IEnumerator AbrirCofre(PlayerCoins jugadorRecompensa)
     {
         abriendo = true;
 
@@ -91,12 +99,25 @@ public class SistemaCofre : MonoBehaviour
         abierto = true;
         abriendo = false;
 
-        // Entregar recompensa
-        monedasJugador.AddCoins(cantidadMonedas);
+        // Entregar recompensa al jugador que abrio el cofre
+        if (jugadorRecompensa != null)
+        {
+            jugadorRecompensa.AddCoins(cantidadMonedas);
+
+            Debug.Log(
+                "Cofre abierto. Has conseguido " +
+                cantidadMonedas + " monedas."
+            );
+        }
+        else
+        {
+            Debug.LogError(
+                "No se ha podido entregar la recompensa: " +
+                "el jugador ya no existe."
+            );
+        }
 
         OcultarTextos();
-
-        Debug.Log("Cofre abierto. Has conseguido " + cantidadMonedas + " monedas.");
     }
 
     private void ReproducirSonidoApertura()
@@ -177,9 +198,31 @@ public class SistemaCofre : MonoBehaviour
 
         inventario = other.GetComponent<InventarioLlaves>();
         monedasJugador = other.GetComponent<PlayerCoins>();
+        playerInput = other.GetComponent<PlayerInput>();
 
         if (inventario == null)
             return;
+
+        if (playerInput == null)
+        {
+            Debug.LogError(
+                "No se ha encontrado PlayerInput en el jugador."
+            );
+            return;
+        }
+
+        accionInteraccion = playerInput.actions.FindAction("Interaction");
+
+        if (accionInteraccion == null)
+        {
+            Debug.LogError(
+                "No se ha encontrado la accion Interaction."
+            );
+            return;
+        }
+
+        accionInteraccion.performed -= OnInteractionPerformed;
+        accionInteraccion.performed += OnInteractionPerformed;
 
         jugadorCerca = true;
 
@@ -191,16 +234,29 @@ public class SistemaCofre : MonoBehaviour
         if (!other.CompareTag("Player"))
             return;
 
+        if (accionInteraccion != null)
+        {
+            accionInteraccion.performed -= OnInteractionPerformed;
+            accionInteraccion = null;
+        }
+
         jugadorCerca = false;
 
         OcultarTextos();
 
         inventario = null;
         monedasJugador = null;
+        playerInput = null;
     }
 
     private void OnDisable()
     {
+        if (accionInteraccion != null)
+        {
+            accionInteraccion.performed -= OnInteractionPerformed;
+            accionInteraccion = null;
+        }
+
         jugadorCerca = false;
 
         OcultarTextos();

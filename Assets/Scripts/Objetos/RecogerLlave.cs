@@ -13,6 +13,9 @@ public class RecogerLlave : MonoBehaviour
 
     private InventarioLlaves inventario;
 
+    private PlayerInput playerInput;
+    private InputAction accionInteraccion;
+
     private bool jugadorCerca;
     private bool recogida;
 
@@ -74,15 +77,12 @@ public class RecogerLlave : MonoBehaviour
             textoInteraccion.SetActive(false);
     }
 
-    private void Update()
+    private void OnInteractionPerformed(InputAction.CallbackContext context)
     {
-        if (Keyboard.current == null) return;
+        if (!jugadorCerca || recogida)
+            return;
 
-        if (jugadorCerca && !recogida &&
-            Keyboard.current.eKey.wasPressedThisFrame)
-        {
-            Recoger();
-        }
+        Recoger();
     }
 
     private void Recoger()
@@ -92,7 +92,7 @@ public class RecogerLlave : MonoBehaviour
 
         recogida = true;
 
-        // Anadir llave al inventario
+        // Añadir llave al inventario
         inventario.AnadirLlave();
 
         // Eliminar solamente el tile de esta llave
@@ -113,9 +113,33 @@ public class RecogerLlave : MonoBehaviour
             return;
 
         inventario = other.GetComponent<InventarioLlaves>();
+        playerInput = other.GetComponent<PlayerInput>();
 
         if (inventario == null)
             return;
+
+        if (playerInput == null)
+        {
+            Debug.LogError(
+                "No se ha encontrado PlayerInput en el jugador.",
+                this
+            );
+            return;
+        }
+
+        accionInteraccion = playerInput.actions.FindAction("Interaction");
+
+        if (accionInteraccion == null)
+        {
+            Debug.LogError(
+                "No se ha encontrado la accion Interaction en el Input Actions.",
+                this
+            );
+            return;
+        }
+
+        accionInteraccion.performed -= OnInteractionPerformed;
+        accionInteraccion.performed += OnInteractionPerformed;
 
         jugadorCerca = true;
 
@@ -127,6 +151,29 @@ public class RecogerLlave : MonoBehaviour
     {
         if (!other.CompareTag("Player"))
             return;
+
+        if (accionInteraccion != null)
+        {
+            accionInteraccion.performed -= OnInteractionPerformed;
+            accionInteraccion = null;
+        }
+
+        jugadorCerca = false;
+
+        if (textoInteraccion != null)
+            textoInteraccion.SetActive(false);
+
+        inventario = null;
+        playerInput = null;
+    }
+
+    private void OnDisable()
+    {
+        if (accionInteraccion != null)
+        {
+            accionInteraccion.performed -= OnInteractionPerformed;
+            accionInteraccion = null;
+        }
 
         jugadorCerca = false;
 
