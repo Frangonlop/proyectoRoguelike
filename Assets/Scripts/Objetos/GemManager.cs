@@ -1,5 +1,7 @@
 
+using System.Collections;
 using UnityEngine;
+using UnityEngine.Tilemaps;
 
 public enum TipoGema
 {
@@ -12,10 +14,13 @@ public class GemManager : MonoBehaviour
 {
     [Header("Puerta final")]
     [SerializeField] private DoorSceneTransition puertaFinal;
-    [SerializeField] private Animator animatorPuerta;
+    [SerializeField] private Tilemap tilemapPuerta;
 
-    [Header("Animación")]
-    [SerializeField] private string triggerAbrirPuerta = "Abrir";
+    [Header("Colision de la puerta")]
+    [SerializeField] private Collider2D colisionPuerta;
+
+    [Header("Animacion de la puerta")]
+    [SerializeField] private float duracionAnimacion = 1.5f;
 
     private bool tieneAzul = false;
     private bool tieneRoja = false;
@@ -28,10 +33,19 @@ public class GemManager : MonoBehaviour
     private int gemasColocadas = 0;
     private const int TOTAL_GEMAS = 3;
 
+    private bool puertaAbriendose = false;
+
     private void Start()
     {
+        // Desactivar la transición hasta abrir la puerta.
         if (puertaFinal != null)
             puertaFinal.enabled = false;
+
+        // Mantener la puerta bloqueada.
+        if (colisionPuerta != null)
+            colisionPuerta.enabled = true;
+
+        PausarAnimacionPuerta();
     }
 
     public bool RecogerGema(TipoGema tipo)
@@ -93,12 +107,74 @@ public class GemManager : MonoBehaviour
 
     private void AbrirPuerta()
     {
-        Debug.Log("¡Las tres gemas están colocadas!");
+        if (puertaAbriendose)
+            return;
 
-        if (animatorPuerta != null)
-            animatorPuerta.SetTrigger(triggerAbrirPuerta);
+        puertaAbriendose = true;
 
+        Debug.Log("¡Las tres gemas están colocadas! Abriendo puerta.");
+
+        ReproducirAnimacionPuerta();
+
+        StartCoroutine(EsperarAperturaPuerta());
+    }
+
+    private IEnumerator EsperarAperturaPuerta()
+    {
+        yield return new WaitForSeconds(duracionAnimacion);
+
+        // Desbloquear el paso cuando termine la animación.
+        if (colisionPuerta != null)
+            colisionPuerta.enabled = false;
+
+        // Activar la transición de la puerta.
         if (puertaFinal != null)
             puertaFinal.enabled = true;
+
+        Debug.Log("Puerta abierta. Colisión desactivada y transición activada.");
+    }
+
+    private void PausarAnimacionPuerta()
+    {
+        if (tilemapPuerta == null)
+        {
+            Debug.LogWarning("No se ha asignado el Tilemap de la puerta.");
+            return;
+        }
+
+        BoundsInt limites = tilemapPuerta.cellBounds;
+
+        foreach (Vector3Int posicion in limites.allPositionsWithin)
+        {
+            if (tilemapPuerta.GetTile(posicion) != null)
+            {
+                tilemapPuerta.SetTileAnimationFlags(
+                    posicion,
+                    TileAnimationFlags.PauseAnimation
+                );
+            }
+        }
+    }
+
+    private void ReproducirAnimacionPuerta()
+    {
+        if (tilemapPuerta == null)
+        {
+            Debug.LogError("No se ha asignado el Tilemap de la puerta.");
+            return;
+        }
+
+        BoundsInt limites = tilemapPuerta.cellBounds;
+
+        foreach (Vector3Int posicion in limites.allPositionsWithin)
+        {
+            if (tilemapPuerta.GetTile(posicion) != null)
+            {
+                tilemapPuerta.SetTileAnimationFlags(
+                    posicion,
+                    TileAnimationFlags.LoopOnce
+                );
+            }
+        }
     }
 }
