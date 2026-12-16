@@ -9,6 +9,9 @@ public class EnemyHealth : MonoBehaviour
     [SerializeField] private int vidaMaxima = 60;
     private int vidaActual;
 
+    [Header("Jefe final")]
+    [SerializeField] private bool esJefeFinal = false;
+
     [Header("Feedback Visual y Físico")]
     [SerializeField] private float fuerzaEmpuje = 6f;
     [SerializeField] private float duracionParpadeo = 0.12f;
@@ -29,7 +32,6 @@ public class EnemyHealth : MonoBehaviour
     private Color colorOriginal;
     private bool estaMuerto = false;
 
-    // Aviso al spawner cuando el enemigo muere.
     public event Action AlMorir;
 
     private void Awake()
@@ -79,7 +81,9 @@ public class EnemyHealth : MonoBehaviour
 
         if (rb != null)
         {
-            Vector2 direccionEmpuje = ((Vector2)transform.position - posicionAtacante).normalized;
+            Vector2 direccionEmpuje =
+                ((Vector2)transform.position - posicionAtacante).normalized;
+
             StopCoroutine(nameof(AplicarEmpuje));
             StartCoroutine(nameof(AplicarEmpuje), direccionEmpuje);
         }
@@ -94,13 +98,17 @@ public class EnemyHealth : MonoBehaviour
 
     private IEnumerator AplicarEmpuje(Vector2 direccion)
     {
-        if (enemyAI != null) enemyAI.estaAturdido = true;
+        if (enemyAI != null)
+            enemyAI.estaAturdido = true;
 
         rb.linearVelocity = direccion * fuerzaEmpuje;
+
         yield return new WaitForSeconds(0.15f);
+
         rb.linearVelocity = Vector2.zero;
 
-        if (enemyAI != null) enemyAI.estaAturdido = false;
+        if (enemyAI != null)
+            enemyAI.estaAturdido = false;
     }
 
     private void SoltarPocion()
@@ -118,26 +126,48 @@ public class EnemyHealth : MonoBehaviour
     {
         Debug.Log("EVENTO DE MUERTE EJECUTADO");
 
-        if (prefabPocion != null && UnityEngine.Random.value <= probabilidadDrop)
+        if (prefabPocion != null &&
+            UnityEngine.Random.value <= probabilidadDrop)
         {
             Instantiate(prefabPocion, transform.position, Quaternion.identity);
             Debug.Log("¡Poción soltada!");
         }
 
-        if (prefabMoneda != null && UnityEngine.Random.value <= probabilidadMoneda)
+        if (prefabMoneda != null &&
+            UnityEngine.Random.value <= probabilidadMoneda)
         {
             int cantidadDrops = UnityEngine.Random.Range(1, 4);
 
             for (int i = 0; i < cantidadDrops; i++)
             {
                 Vector2 posicion = (Vector2)transform.position +
-                                   UnityEngine.Random.insideUnitCircle * 0.3f;
+                    UnityEngine.Random.insideUnitCircle * 0.3f;
 
                 Instantiate(prefabMoneda, posicion, Quaternion.identity);
             }
 
             Debug.Log("¡Se han soltado " + cantidadDrops + " monedas!");
         }
+        // Si es el jefe final, iniciar la transición de victoria.
+        if (esJefeFinal)
+        {
+            VictoryMenu menuVictoria =
+                FindFirstObjectByType<VictoryMenu>();
+
+            if (menuVictoria != null)
+            {
+                menuVictoria.MostrarVictoria();
+            }
+            else
+            {
+                Debug.LogWarning("No se encuentra VictoryMenu en la escena.");
+            }
+
+            // No destruir todavía al jefe.
+            // Se quedará visible en el suelo.
+            return;
+        }
+
 
         Destroy(gameObject);
     }
@@ -148,18 +178,16 @@ public class EnemyHealth : MonoBehaviour
 
         estaMuerto = true;
 
-        // Avisar al punto de spawn de que su enemigo ha muerto.
         AlMorir?.Invoke();
 
-        // Registrar enemigo derrotado.
-        PlayerKillCounter contador = FindFirstObjectByType<PlayerKillCounter>();
+        PlayerKillCounter contador =
+            FindFirstObjectByType<PlayerKillCounter>();
 
         if (contador != null)
-        {
             contador.RegistrarEnemigoDerrotado();
-        }
 
-        if (enemyAI != null) enemyAI.enabled = false;
+        if (enemyAI != null)
+            enemyAI.enabled = false;
 
         if (rb != null)
         {
