@@ -9,10 +9,6 @@ public class MerchantInteraction : MonoBehaviour
     [SerializeField] private GameObject panelDialogo;
     [SerializeField] private GameObject panelTienda;
 
-    [Header("Input")]
-    [SerializeField] private string nombreAccionInteraccion = "Interaction";
-    [SerializeField] private string nombreAccionVolver = "Back";
-
     private bool jugadorCerca = false;
     private bool dialogoAbierto = false;
     private bool tiendaAbierta = false;
@@ -21,46 +17,12 @@ public class MerchantInteraction : MonoBehaviour
 
     private float escalaTiempoAnterior = 1f;
 
-    private PlayerInput playerInput;
-    private InputAction accionInteraccion;
-    private InputAction accionVolver;
-
-    private void Awake()
-    {
-        playerInput = FindFirstObjectByType<PlayerInput>();
-
-        if (playerInput != null)
-        {
-            accionInteraccion = playerInput.actions.FindAction(
-                nombreAccionInteraccion, false
-            );
-
-            accionVolver = playerInput.actions.FindAction(
-                nombreAccionVolver, false
-            );
-        }
-    }
-
-    private void OnEnable()
-    {
-        if (accionInteraccion != null)
-            accionInteraccion.performed += OnInteraccionPerformed;
-
-        if (accionVolver != null)
-            accionVolver.performed += OnVolverPerformed;
-    }
-
-    private void OnDisable()
-    {
-        if (accionInteraccion != null)
-            accionInteraccion.performed -= OnInteraccionPerformed;
-
-        if (accionVolver != null)
-            accionVolver.performed -= OnVolverPerformed;
-    }
+    private PlayerController jugador;
 
     private void Start()
     {
+        jugador = FindFirstObjectByType<PlayerController>();
+
         if (textoInteraccion != null)
             textoInteraccion.SetActive(false);
 
@@ -69,28 +31,28 @@ public class MerchantInteraction : MonoBehaviour
 
         if (panelTienda != null)
             panelTienda.SetActive(false);
-
-        if (accionInteraccion == null)
-            Debug.LogError("No se ha encontrado la acción Interaction.");
-
-        if (accionVolver == null)
-            Debug.LogError("No se ha encontrado la acción Back.");
     }
 
-    private void OnInteraccionPerformed(InputAction.CallbackContext context)
+    private void Update()
     {
-        if (!jugadorCerca || dialogoAbierto || tiendaAbierta)
-            return;
+        if (jugadorCerca && !dialogoAbierto && !tiendaAbierta)
+        {
+            if (Keyboard.current != null &&
+                Keyboard.current.eKey.wasPressedThisFrame)
+            {
+                AbrirDialogo();
+            }
+        }
 
-        AbrirDialogo();
-    }
-
-    private void OnVolverPerformed(InputAction.CallbackContext context)
-    {
-        if (tiendaAbierta)
-            CerrarTienda();
-        else if (dialogoAbierto)
-            CerrarDialogo();
+        // Cerrar diálogo o tienda con ESC.
+        if (Keyboard.current != null &&
+            Keyboard.current.escapeKey.wasPressedThisFrame)
+        {
+            if (tiendaAbierta)
+                CerrarTienda();
+            else if (dialogoAbierto)
+                CerrarDialogo();
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -119,6 +81,15 @@ public class MerchantInteraction : MonoBehaviour
             CerrarDialogo();
     }
 
+    private void BloquearJugador(bool bloquear)
+    {
+        if (jugador == null)
+            jugador = FindFirstObjectByType<PlayerController>();
+
+        if (jugador != null)
+            jugador.BloquearControles(bloquear);
+    }
+
     private void PausarJuego()
     {
         escalaTiempoAnterior = Time.timeScale;
@@ -132,11 +103,11 @@ public class MerchantInteraction : MonoBehaviour
 
     public void AbrirDialogo()
     {
-        if (panelDialogo == null || dialogoAbierto || tiendaAbierta)
-            return;
+        if (panelDialogo == null) return;
 
         dialogoAbierto = true;
 
+        BloquearJugador(true);
         PausarJuego();
 
         if (textoInteraccion != null)
@@ -147,11 +118,13 @@ public class MerchantInteraction : MonoBehaviour
 
     public void AbrirTienda()
     {
-        if (panelTienda == null || panelDialogo == null)
-            return;
+        if (panelTienda == null || panelDialogo == null) return;
 
         dialogoAbierto = false;
         tiendaAbierta = true;
+
+        // Los controles siguen bloqueados al pasar a la tienda.
+        BloquearJugador(true);
 
         panelDialogo.SetActive(false);
         panelTienda.SetActive(true);
@@ -159,14 +132,13 @@ public class MerchantInteraction : MonoBehaviour
 
     public void CerrarDialogo()
     {
-        if (!dialogoAbierto) return;
-
         dialogoAbierto = false;
 
         if (panelDialogo != null)
             panelDialogo.SetActive(false);
 
         ReanudarJuego();
+        BloquearJugador(false);
 
         if (jugadorCerca && textoInteraccion != null)
             textoInteraccion.SetActive(true);
@@ -174,14 +146,15 @@ public class MerchantInteraction : MonoBehaviour
 
     public void CerrarTienda()
     {
-        if (!tiendaAbierta) return;
-
         tiendaAbierta = false;
 
         if (panelTienda != null)
             panelTienda.SetActive(false);
 
         ReanudarJuego();
+
+        // Reactivar los controles al cerrar la tienda.
+        BloquearJugador(false);
 
         if (jugadorCerca && textoInteraccion != null)
             textoInteraccion.SetActive(true);
