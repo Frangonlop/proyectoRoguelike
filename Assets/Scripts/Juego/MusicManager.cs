@@ -67,6 +67,14 @@ public class MusicManager : MonoBehaviour
         {
             ReproducirMusica(musicaMenu);
         }
+        else if (nombreEscena == "Shop")
+        {
+            ReproducirMusica(musicaTienda);
+        }
+        else if (nombreEscena == "Bossfight")
+        {
+            ReproducirMusicaJefe();
+        }
         else
         {
             ReproducirMusica(musicaMapa);

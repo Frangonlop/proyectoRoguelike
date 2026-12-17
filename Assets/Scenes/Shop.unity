@@ -1790,7 +1790,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -307, y: 208}
+  m_AnchoredPosition: {x: -436, y: 146}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &518242138
@@ -3818,7 +3818,7 @@ MonoBehaviour:
   m_text: 0
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2698dca299907a6458640095f7fbf33f, type: 2}
-  m_sharedMaterial: {fileID: 5463897652031606815, guid: 2698dca299907a6458640095f7fbf33f, type: 2}
+  m_sharedMaterial: {fileID: -4011372736178879226, guid: 2698dca299907a6458640095f7fbf33f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -6889,7 +6889,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -522, y: -130}
+  m_AnchoredPosition: {x: -522, y: -189}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1578313390
@@ -7553,7 +7553,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -391, y: 70}
+  m_AnchoredPosition: {x: -391, y: 11}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1674168385
@@ -8037,7 +8037,7 @@ MonoBehaviour:
   m_text: "Pulsa \u0394 / E para hablar"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2698dca299907a6458640095f7fbf33f, type: 2}
-  m_sharedMaterial: {fileID: 5463897652031606815, guid: 2698dca299907a6458640095f7fbf33f, type: 2}
+  m_sharedMaterial: {fileID: -4011372736178879226, guid: 2698dca299907a6458640095f7fbf33f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

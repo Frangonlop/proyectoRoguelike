@@ -225,7 +225,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8321c287a8571fb4099f1637bf9f46d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  vidaMaxima: 60
+  vidaMaxima: 40
+  esJefeFinal: 0
   fuerzaEmpuje: 6
   duracionParpadeo: 0.12
   tiempoDesaparecer: 1.2
