@@ -61,7 +61,8 @@ Third-party assets, sound effects and resources will be credited here according 
 
 ## Author
 
-Developed independently as a personal game development project.
+Developed by Fran González and Iván Aguirre as an academic project for educational purposes.
+Created as part of a game development course.
 
 ---
 
